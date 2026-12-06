@@ -1,0 +1,110 @@
+{
+  "slug": "comment-lire-un-devis-de-garage",
+  "titre": "Devis de garage : ce qu’il doit contenir",
+  "description": "Main-d’œuvre, pièces, TVA, validité : ce qu’un devis de garage doit contenir et les points à vérifier avant de dire oui.",
+  "categorie": "Devis et factures",
+  "motCle": "devis garage",
+  "publieLe": "2026-12-06T08:00:00+01:00",
+  "image": {
+    "fichier": "comment-lire-un-devis-de-garage.svg",
+    "alt": "Illustration : devis de garage détaillé avec des lignes de main-d’œuvre et de pièces, une loupe et une clé plate.",
+    "type": "illustration"
+  },
+  "resume": "Un devis de garage détaille la main-d’œuvre (temps prévu multiplié par le taux horaire), les pièces (désignation, quantité, prix), la TVA et le total TTC, ainsi que sa durée de validité. Une fois signé, il engage le garage sur le prix et les travaux décrits : toute réparation supplémentaire doit recevoir votre accord avant d’être faite.",
+  "sections": [
+    {
+      "titre": "Pourquoi demander un devis avant les travaux ?",
+      "paragraphes": [
+        "Le devis est une proposition écrite et chiffrée. Il vous permet de savoir exactement ce que le garage va faire et combien cela coûtera, avant de vous engager. Il sert aussi à comparer plusieurs garages pour une même intervention, et à vérifier ensuite que la facture correspond à ce qui était prévu.",
+        "Pour un simple entretien au forfait, l’affichage des prix au garage suffit souvent. Mais dès que l’intervention est importante ou mal définie, par exemple après un bruit suspect ou un voyant allumé, demandez un devis écrit."
+      ]
+    },
+    {
+      "titre": "Que doit contenir un devis de garage ?",
+      "paragraphes": [
+        "Un devis clair permet de comparer et d’éviter les mauvaises surprises. Vérifiez qu’il indique au minimum :"
+      ],
+      "liste": [
+        "le nom, l’adresse et les coordonnées du garage ;",
+        "la date du devis et sa durée de validité ;",
+        "votre véhicule : immatriculation, modèle et kilométrage ;",
+        "la description précise de chaque intervention ;",
+        "la main-d’œuvre : le temps prévu et le taux horaire appliqué ;",
+        "les pièces : désignation, quantité et prix unitaire ;",
+        "les éventuels frais annexes, comme un déplacement ou un remorquage ;",
+        "les totaux hors taxes, le montant de la TVA et le total TTC ;",
+        "le délai prévu pour réaliser les travaux ;",
+        "la signature du professionnel."
+      ]
+    },
+    {
+      "titre": "Comment est calculée la main-d’œuvre ?",
+      "paragraphes": [
+        "La main-d’œuvre se calcule en multipliant le temps de travail par le taux horaire du garage. Les garages doivent afficher leurs taux horaires TTC et les prix TTC de leurs prestations forfaitaires à l’entrée de l’établissement et à l’accueil des clients.",
+        "Le temps facturé peut correspondre au temps réellement passé, ou à un barème de temps par opération fourni par le constructeur. Dans ce second cas, vous pouvez demander à consulter le barème. Pour un forfait, vous pouvez aussi demander la liste des opérations et des pièces qu’il comprend.",
+        "Les taux horaires varient d’un garage à l’autre, et parfois selon le type de travail (mécanique, carrosserie, électronique). Un taux plus bas n’est pas toujours synonyme de facture plus légère : comparez le total, à travaux identiques."
+      ]
+    },
+    {
+      "titre": "Pièces neuves, d’origine ou de réemploi : que choisir ?",
+      "paragraphes": [
+        "Le devis doit préciser les pièces utilisées. Pour certaines pièces, comme les éléments de carrosserie amovibles, les optiques, les vitrages non collés, les garnitures intérieures ou certaines pièces mécaniques et électroniques, le garage doit vous proposer des pièces issues de l’économie circulaire. Ce sont des pièces de réemploi, récupérées sur des véhicules hors d’usage, souvent moins chères.",
+        "Cette obligation connaît des exceptions : réparation gratuite ou prise en charge par une garantie, pièces indisponibles pendant la durée d’immobilisation de la voiture, ou risque important pour l’environnement, la santé ou la sécurité routière. Dans tous les cas, vous restez libre de choisir des pièces neuves."
+      ]
+    },
+    {
+      "titre": "Le devis est-il gratuit ?",
+      "paragraphes": [
+        "Pas forcément. Un garage peut faire payer son devis, notamment lorsqu’il demande un démontage ou un diagnostic. Il doit alors vous l’annoncer avant de l’établir. Le montant du devis est souvent déduit de la facture si vous acceptez les travaux : posez la question.",
+        "Méfiez-vous d’un devis très vague, avec une seule ligne « réparation » et un total : vous ne pourrez ni le comparer ni contrôler la facture."
+      ]
+    },
+    {
+      "titre": "Que se passe-t-il une fois le devis signé ?",
+      "paragraphes": [
+        "En signant le devis, vous l’acceptez : il devient un engagement pour les deux parties. Le garage réalise les travaux décrits au prix indiqué. Avant toute intervention, un ordre de réparation, daté et signé par vous et par le garage, décrit la nature des travaux, l’état du véhicule et le coût estimé.",
+        "Si le garage découvre en cours de route une autre réparation nécessaire, il doit vous prévenir et obtenir votre accord avant de la faire. Sans votre accord, ces travaux supplémentaires ne devraient pas vous être facturés.",
+        "À la fin, le garage vous remet une facture, obligatoire dès 25 € TTC. Elle reprend le kilométrage, le détail de chaque prestation et les montants hors taxes et TTC. Comparez-la ligne par ligne avec le devis. Vous pouvez aussi demander à récupérer les pièces remplacées."
+      ]
+    },
+    {
+      "titre": "Quels points vérifier avant d’accepter ?",
+      "paragraphes": [
+        "Avant de dire oui, prenez une minute pour contrôler :"
+      ],
+      "liste": [
+        "que chaque intervention correspond bien à ce que vous avez demandé ou à un défaut constaté avec vous ;",
+        "que les quantités de pièces et les temps de main-d’œuvre semblent cohérents ;",
+        "que les totaux sont justes : total hors taxes plus TVA égale total TTC ;",
+        "si le devis est payant, et s’il est déduit de la facture en cas d’acceptation ;",
+        "la date limite de validité et le délai annoncé pour les travaux."
+      ]
+    }
+  ],
+  "aRetenir": [
+    "Un devis détaille main-d’œuvre, pièces, total hors taxes, TVA et total TTC.",
+    "Les garages affichent leurs taux horaires TTC et leurs forfaits.",
+    "Signé, le devis engage le garage sur le prix et les travaux décrits.",
+    "Toute réparation supplémentaire demande votre accord préalable.",
+    "Comparez la facture avec le devis, ligne par ligne."
+  ],
+  "faq": [
+    {
+      "q": "Un garage peut-il refuser de me faire un devis ?",
+      "r": "Un garage peut ne pas proposer de devis pour des prestations dont les prix sont affichés au forfait. Pour une réparation importante ou mal définie, demandez-le par écrit : un professionnel sérieux vous le fournira, éventuellement contre paiement annoncé à l’avance."
+    },
+    {
+      "q": "Puis-je valider un devis à distance ?",
+      "r": "Oui, si le garage le propose. Sur Garalib, le garage peut vous envoyer son devis dans la messagerie : vous l’acceptez ou le refusez en ligne, et il est prévenu aussitôt."
+    },
+    {
+      "q": "Le prix final peut-il dépasser le devis ?",
+      "r": "Pas pour les travaux décrits dans le devis signé. Un dépassement n’est possible que pour des travaux supplémentaires que vous avez acceptés au préalable."
+    }
+  ],
+  "sources": [
+    { "titre": "DGCCRF : véhicule automobile, l’ordre de réparation", "url": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques-et-les-faq/vehicule-automobile-lordre-de-reparation-decrit-la-nature" },
+    { "titre": "DGCCRF : fiche pratique sur le devis", "url": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/devis" },
+    { "titre": "Service-Public : demander au garagiste la restitution des pièces usagées", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/R31641" }
+  ]
+}

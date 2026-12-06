@@ -1,0 +1,37 @@
+# Blog Garalib — contenu
+
+Articles et images du blog de [garalib.fr](https://garalib.fr/blog). Ce dépôt ne contient **que du contenu** : le site (dev, recette et production) lit `index.json`, `articles/*.json` et `images/*` directement ici, toutes les 15 minutes environ. **Publier un article = le pousser sur `main`** : il apparaît sur les trois environnements, sans déploiement.
+
+## Ajouter un article
+
+1. Créer `articles/<slug>.json` (format ci-dessous) et son image dans `images/`.
+2. Lancer `node scripts/verifier.mjs` : vérifie tous les articles et régénère `index.json`.
+3. Pousser sur `main`.
+
+Un article dont `publieLe` est dans le futur est **programmé** : le site ne l'affiche qu'à partir de cette date et heure.
+Pour retirer un article : supprimer son fichier, relancer le script, pousser.
+
+## Format d'un article
+
+| Champ | Règle |
+|---|---|
+| `slug` | identique au nom du fichier, minuscules, chiffres et tirets |
+| `titre` | 60 caractères au plus, contient le mot-clé |
+| `description` | 160 caractères au plus (affichée par Google) |
+| `categorie` | Entretien, Pannes et voyants, Devis et factures, Contrôle technique, Pneus et freins, Budget, Réglementation, Pour les garages |
+| `motCle` | la recherche visée |
+| `publieLe` / `misAJourLe` | ISO avec fuseau, ex. `2026-12-08T08:00:00+01:00` |
+| `image` | `{ fichier, alt, type }` ; `type` = `illustration` (SVG dans la charte) ou `photo` (webp/jpg) ; 1200 × 630 |
+| `resume` | la réponse directe, 2 ou 3 phrases |
+| `sections` | 4 au moins : `{ titre, paragraphes[], liste? }`, titres sous forme de questions |
+| `aRetenir` | 3 points au moins |
+| `faq` | 2 questions au moins : `{ q, r }` |
+| `sources` | `{ titre, url }` officielles (Service-Public, DGCCRF, Légifrance…) |
+
+**Longueur : 900 à 1 200 mots** (résumé, sections, « À retenir » et FAQ), contrôlée par le script et par GitHub Actions.
+
+Texte brut uniquement (pas de HTML ni de Markdown) : le site l'affiche tel quel.
+
+## Charte des illustrations
+
+Fond `#F0FDFA`, formes `#CCFBF1`, canard `#0F766E` / `#115E59`, nuit `#0F172A`, turquoise `#5EEAD4`. Style plat, sans dégradé, lisible en vignette.

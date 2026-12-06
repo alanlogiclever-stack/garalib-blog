@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "articles": [
+    {
+      "slug": "comment-lire-un-devis-de-garage",
+      "titre": "Devis de garage : ce qu’il doit contenir",
+      "description": "Main-d’œuvre, pièces, TVA, validité : ce qu’un devis de garage doit contenir et les points à vérifier avant de dire oui.",
+      "categorie": "Devis et factures",
+      "publieLe": "2026-12-06T08:00:00+01:00",
+      "image": {
+        "fichier": "comment-lire-un-devis-de-garage.svg",
+        "alt": "Illustration : devis de garage détaillé avec des lignes de main-d’œuvre et de pièces, une loupe et une clé plate.",
+        "type": "illustration"
+      },
+      "tempsLecture": 4
+    },
+    {
+      "slug": "quand-faire-la-vidange",
+      "titre": "Vidange : tous les combien de km et de mois ?",
+      "description": "Kilométrage, délai, signes d’alerte : comment savoir quand faire la vidange de votre voiture, et pourquoi il ne faut pas la repousser.",
+      "categorie": "Entretien",
+      "publieLe": "2026-12-06T08:00:00+01:00",
+      "image": {
+        "fichier": "quand-faire-la-vidange.svg",
+        "alt": "Illustration : bidon d’huile moteur versant une goutte, à côté d’un compteur kilométrique et d’un calendrier.",
+        "type": "illustration"
+      },
+      "tempsLecture": 5
+    },
+    {
+      "slug": "que-verifier-avant-le-controle-technique",
+      "titre": "Contrôle technique : les points à vérifier avant",
+      "description": "Éclairage, pneus, essuie-glaces, voyants : la liste des vérifications simples à faire avant le contrôle technique pour éviter une contre-visite.",
+      "categorie": "Contrôle technique",
+      "publieLe": "2026-12-06T08:00:00+01:00",
+      "image": {
+        "fichier": "que-verifier-avant-le-controle-technique.svg",
+        "alt": "Illustration : voiture vue de face avec une liste de contrôle cochée, un phare allumé et un pneu.",
+        "type": "illustration"
+      },
+      "tempsLecture": 4
+    }
+  ]
+}

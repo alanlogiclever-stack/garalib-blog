@@ -1,0 +1,99 @@
+{
+  "slug": "quand-faire-la-vidange",
+  "titre": "Vidange : tous les combien de km et de mois ?",
+  "description": "Kilométrage, délai, signes d’alerte : comment savoir quand faire la vidange de votre voiture, et pourquoi il ne faut pas la repousser.",
+  "categorie": "Entretien",
+  "motCle": "quand faire la vidange",
+  "publieLe": "2026-12-06T08:00:00+01:00",
+  "image": {
+    "fichier": "quand-faire-la-vidange.svg",
+    "alt": "Illustration : bidon d’huile moteur versant une goutte, à côté d’un compteur kilométrique et d’un calendrier.",
+    "type": "illustration"
+  },
+  "resume": "La vidange se fait à l’intervalle prévu par le constructeur, indiqué dans le carnet d’entretien : selon le moteur, c’est le plus souvent entre 10 000 et 30 000 km, et au moins une fois tous les un à deux ans, même en roulant peu. Le premier des deux seuils atteint, kilomètres ou temps, déclenche la vidange.",
+  "sections": [
+    {
+      "titre": "À quoi sert la vidange ?",
+      "paragraphes": [
+        "L’huile moteur a trois rôles. Elle lubrifie les pièces en mouvement pour éviter qu’elles ne frottent directement les unes contre les autres. Elle participe au refroidissement du moteur en évacuant une partie de la chaleur. Enfin, elle retient les poussières, les particules métalliques et les résidus de combustion, qui sont ensuite piégés par le filtre à huile.",
+        "Avec le temps et les kilomètres, l’huile perd ses qualités : elle s’oxyde, se charge d’impuretés et protège moins bien le moteur. La vidange consiste à vider cette huile usagée et à la remplacer par une huile neuve, de la qualité exigée par le constructeur. Le filtre à huile est en général changé en même temps.",
+        "C’est l’opération d’entretien la plus courante, et l’une des plus importantes : un moteur mal lubrifié s’use plus vite, consomme davantage et peut, dans les cas extrêmes, casser."
+      ]
+    },
+    {
+      "titre": "Tous les combien de kilomètres faire la vidange ?",
+      "paragraphes": [
+        "Il n’existe pas de règle unique valable pour toutes les voitures. L’intervalle dépend du type de moteur, essence ou diesel, de sa conception, de l’huile utilisée et des préconisations du constructeur. Certains moteurs anciens demandaient une vidange tous les 10 000 km environ ; beaucoup de moteurs récents, avec des huiles dites « longue durée », acceptent des intervalles bien plus longs.",
+        "La seule référence fiable est le carnet d’entretien de votre véhicule, ou l’application et le site du constructeur. Vous y trouverez l’intervalle exact, la norme d’huile à respecter et la liste des opérations à faire à chaque échéance.",
+        "Beaucoup de voitures affichent aussi l’échéance au tableau de bord, en kilomètres ou en jours restants. Ce rappel est calculé par l’ordinateur de bord ; il est utile, mais pensez à le faire remettre à zéro après chaque vidange, sinon il ne veut plus rien dire."
+      ]
+    },
+    {
+      "titre": "Faut-il faire la vidange si je roule peu ?",
+      "paragraphes": [
+        "Oui. L’huile vieillit même quand la voiture roule peu. Les petits trajets en ville sont même les plus exigeants : le moteur n’a pas le temps d’atteindre sa température normale, l’humidité et le carburant imbrûlé se mélangent à l’huile et la dégradent plus vite.",
+        "C’est pourquoi le carnet d’entretien fixe aussi un délai maximum entre deux vidanges, souvent d’un ou deux ans. Ce délai s’applique même si le kilométrage prévu n’est pas atteint. Une voiture qui fait 4 000 km par an doit donc tout de même passer au garage régulièrement.",
+        "Certains constructeurs prévoient un programme d’entretien « conditions sévères », avec des intervalles plus courts, pour les voitures qui font surtout de petits trajets, roulent en montagne, tractent une remorque ou circulent dans des zones très poussiéreuses. Vérifiez si votre usage correspond à ce cas."
+      ]
+    },
+    {
+      "titre": "Quels signes doivent vous alerter ?",
+      "paragraphes": [
+        "Entre deux vidanges, quelques signes doivent vous pousser à faire vérifier votre voiture sans attendre l’échéance :"
+      ],
+      "liste": [
+        "le voyant de pression d’huile allumé : arrêtez-vous dès que possible, en sécurité, et coupez le moteur, car continuer à rouler peut l’endommager gravement ;",
+        "un niveau d’huile sous le repère minimum de la jauge ;",
+        "un niveau qui baisse vite d’un contrôle à l’autre, signe d’une consommation ou d’une fuite ;",
+        "des taches d’huile sous la voiture, à l’endroit où elle stationne ;",
+        "une odeur d’huile brûlée ou une fumée bleutée à l’échappement ;",
+        "un moteur plus bruyant qu’à l’habitude, notamment au démarrage."
+      ]
+    },
+    {
+      "titre": "Comment vérifier le niveau d’huile soi-même ?",
+      "paragraphes": [
+        "Contrôler le niveau entre deux vidanges est simple et prend deux minutes. Garez la voiture sur un sol plat, moteur arrêté depuis quelques minutes pour que l’huile redescende. Sortez la jauge, essuyez-la avec un chiffon, replongez-la à fond, puis ressortez-la : le niveau doit se situer entre les repères minimum et maximum.",
+        "Sur certaines voitures récentes, il n’y a plus de jauge : le niveau se consulte dans un menu du tableau de bord. Le manuel du véhicule explique la marche à suivre.",
+        "Si le niveau est bas, faites l’appoint avec une huile de la norme indiquée dans le carnet, sans dépasser le repère maximum : trop d’huile est aussi néfaste que pas assez. Un contrôle par mois, et avant un long trajet, est une bonne habitude."
+      ]
+    },
+    {
+      "titre": "Combien de temps dure une vidange au garage ?",
+      "paragraphes": [
+        "C’est une intervention courte, souvent moins d’une heure, que la plupart des garages réalisent sur rendez-vous. Elle est souvent couplée à une révision, qui comprend d’autres contrôles et remplacements prévus par le constructeur : filtres, liquides, freins, pneus, éclairage.",
+        "Le prix dépend de la quantité et du type d’huile exigés par votre moteur, du filtre à remplacer et du temps de main-d’œuvre. Demandez le détail : un garage doit afficher ses taux horaires et ses prix forfaitaires, et vous remettre un devis si vous le demandez.",
+        "Gardez la facture : elle prouve que l’entretien a été fait dans les règles, ce qui compte pour la garantie et pour la revente."
+      ]
+    },
+    {
+      "titre": "Peut-on faire sa vidange soi-même ?",
+      "paragraphes": [
+        "C’est possible si vous êtes équipé et à l’aise en mécanique, mais l’opération est plus délicate qu’elle n’en a l’air : il faut lever la voiture en sécurité, connaître la bonne huile et la bonne quantité, serrer correctement le bouchon de vidange et remplacer le filtre.",
+        "Surtout, l’huile usagée est un déchet dangereux : elle ne doit jamais être jetée à l’égout, dans la nature ou à la poubelle. Rapportez-la dans une déchetterie ou un point de collecte qui l’accepte. Au garage, ce traitement est pris en charge par le professionnel."
+      ]
+    }
+  ],
+  "aRetenir": [
+    "Suivez l’intervalle du carnet d’entretien, en kilomètres et en temps : le premier seuil atteint déclenche la vidange.",
+    "Rouler peu ne dispense pas de vidange, au contraire pour les petits trajets.",
+    "Voyant d’huile allumé : arrêtez-vous en sécurité et faites contrôler la voiture.",
+    "Vérifiez le niveau d’huile environ une fois par mois et avant un long trajet.",
+    "Gardez toutes vos factures d’entretien."
+  ],
+  "faq": [
+    {
+      "q": "Puis-je faire la vidange dans n’importe quel garage sans perdre la garantie constructeur ?",
+      "r": "En règle générale, oui : l’entretien peut être fait dans un garage indépendant, à condition de respecter le programme et les préconisations du constructeur, avec une huile et des pièces adaptées, et de garder les factures. Vérifiez les conditions de votre garantie."
+    },
+    {
+      "q": "Faut-il changer le filtre à huile à chaque vidange ?",
+      "r": "C’est ce que prévoient la plupart des programmes d’entretien. Le carnet de votre voiture indique ce qui doit être remplacé à chaque échéance."
+    },
+    {
+      "q": "Que faire si j’ai dépassé la date de vidange ?",
+      "r": "Prenez rendez-vous rapidement, sans paniquer : un léger dépassement n’abîme pas le moteur du jour au lendemain. En attendant, vérifiez le niveau d’huile et évitez les longs trajets à vive allure."
+    }
+  ],
+  "sources": []
+}
