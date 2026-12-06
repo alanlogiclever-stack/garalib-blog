@@ -178,9 +178,13 @@ function trouver(mots) {
 
 const [commande, ...args] = process.argv.slice(2);
 if (commande === "chercher") {
+  // node scripts/images.mjs chercher "<requête>" [nombre] [--theme devis] [--mots "devis,facture,garage"]
+  const option = (nom) => { const i = args.indexOf(nom); return i >= 0 ? args.splice(i, 2)[1] : undefined; };
+  const theme = option("--theme");
+  const mots = option("--mots");
   const [requete, nombre] = args;
-  const theme = requete.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 24);
-  await chercher(requete, theme, requete.split(/\s+/), Number(nombre) || 12);
+  const nomTheme = (theme ?? requete).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 24);
+  await chercher(requete, nomTheme, mots ? mots.split(",").map((m) => m.trim()) : requete.split(/\s+/), Number(nombre) || 12);
   await planches();
 } else if (commande === "collecter") {
   for (const [requete, theme, motsCles] of THEMES) {

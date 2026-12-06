@@ -84,8 +84,8 @@ if (erreurs.length) {
 function avecCredit(image) {
   const photo = CATALOGUE.find((i) => `bibliotheque/${i.fichier}` === image.fichier);
   if (!photo) return image;
-  const { auteur, auteurUrl, licence, licenceUrl, source, sourceUrl } = photo;
-  return { ...image, credit: { auteur, ...(auteurUrl ? { auteurUrl } : {}), licence, licenceUrl, source, sourceUrl } };
+  const { auteur, auteurUrl, licence, licenceUrl, source, sourceUrl, modification } = photo;
+  return { ...image, credit: { auteur, ...(auteurUrl ? { auteurUrl } : {}), licence, licenceUrl, source, sourceUrl, ...(modification ? { modification } : {}) } };
 }
 
 // Index lu par le site : du plus récent au plus ancien, articles programmés compris (le site masque ceux à venir)

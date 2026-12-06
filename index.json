@@ -8,8 +8,8 @@
       "categorie": "Devis et factures",
       "publieLe": "2026-12-06T08:00:00+01:00",
       "image": {
-        "fichier": "bibliotheque/cric-19a538f7.webp",
-        "alt": "Outils d’atelier posés au sol devant des pneus : cric rouge, gants, clé en croix et gonfleur à manomètre.",
+        "fichier": "bibliotheque/devis-montage-1.webp",
+        "alt": "Devis de garage détaillé posé au premier plan, dans un atelier avec une voiture sur le pont élévateur.",
         "type": "photo",
         "credit": {
           "auteur": "Ivan Radic",
@@ -17,7 +17,8 @@
           "licence": "CC BY 2.0",
           "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
           "source": "flickr",
-          "sourceUrl": "https://www.flickr.com/photos/26344495@N05/49964221066"
+          "sourceUrl": "https://www.flickr.com/photos/26344495@N05/51316529244",
+          "modification": "montage : devis fictif ajouté"
         }
       },
       "tempsLecture": 4

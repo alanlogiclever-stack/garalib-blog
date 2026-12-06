@@ -40,6 +40,8 @@ Texte brut uniquement (pas de HTML ni de Markdown) : le site l'affiche tel quel.
 - `node scripts/images.mjs chercher "brake pads" 12` : nouveaux candidats dans `.candidats/` (planche de vignettes à contrôler) ;
 - `node scripts/images.mjs ajouter <fichier>…` : ajouter les candidats retenus.
 
+Photos de devis : `node scripts/montage-devis.mjs` pose un devis fictif (sans marque ni donnée personnelle) sur une photo d'atelier CC BY ; le crédit mentionne le montage.
+
 Refusées : personnes reconnaissables, plaques lisibles, logos et marques, noms d'entreprises réelles, scènes sans rapport.
 
 ## Charte des illustrations
