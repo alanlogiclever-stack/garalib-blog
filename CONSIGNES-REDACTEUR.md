@@ -91,11 +91,19 @@ Pas de contradiction avec un article existant (même délai, même règle). Si u
 
 1. `node scripts/verifier.mjs`
 2. Mets à jour `CALENDRIER.md` : sujet passé en « publié » avec la date.
-3. Un seul commit : `Article : <titre> (publié le <date>)`, puis pousse sur `main`.
+3. Écris `rapports/dernier-passage.json` : `{ "date": "<AAAA-MM-JJ du jour>", "statut": "publie", "sujet": "<titre>", "publieLe": "<date de publication>" }`.
+4. Un seul commit : `Article : <titre> (publié le <date>)`, puis pousse sur `main`.
+
+## 6. Si le contrôle échoue
+
+- **Échec technique** (`scripts/verifier.mjs` : nombre de mots, « En bref », liens, maillage, intertitres, image…) : corrige l'article et relance le contrôle, **jusqu'à 3 fois**. Corrige seulement en améliorant le texte : jamais en inventant une source, un chiffre ou une affirmation non vérifiée, jamais en supprimant une précaution de sécurité.
+- **Échec de fond** (règle impossible à vérifier sur une source officielle, source injoignable, doute sur ce que propose Garalib, contradiction avec un autre article non résolue) : **ne publie pas l'article**.
+- Si l'article n'est pas publié au bout du compte : ne pousse **aucun** fichier d'article, laisse le sujet « à faire » dans `CALENDRIER.md`, et pousse seulement `rapports/dernier-passage.json` : `{ "date": "<AAAA-MM-JJ du jour>", "statut": "echec", "sujet": "<titre prévu>", "raison": "<raison en une ou deux phrases claires, compréhensibles par le porteur de projet>" }`, avec le commit `Rapport : article non publié (<date>)`.
+- Une surveillance automatique (lundi et jeudi vers midi) envoie alors une **alerte WhatsApp** au porteur de projet avec cette raison. Elle l'alerte aussi si aucun article n'est programmé et qu'aucun rapport n'a été laissé.
 
 ## Interdits
 
-Inventer un chiffre, une étude, un témoignage, un avis ou une source ; copier un texte existant ; dénigrer un garage, une marque ou un concurrent ; citer une marque de voiture ou de pièces en mal ; promettre un prix ; donner un avis juridique personnalisé ; modifier autre chose que `articles/`, `images/`, `bibliotheque/`, `catalogue.json`, `index.json` et `CALENDRIER.md` ; toucher au dépôt `Garalib` (lecture seule).
+Inventer un chiffre, une étude, un témoignage, un avis ou une source ; copier un texte existant ; dénigrer un garage, une marque ou un concurrent ; citer une marque de voiture ou de pièces en mal ; promettre un prix ; donner un avis juridique personnalisé ; modifier autre chose que `articles/`, `images/`, `bibliotheque/`, `catalogue.json`, `creations.json`, `index.json`, `CALENDRIER.md` et `rapports/dernier-passage.json` ; toucher au dépôt `Garalib` (lecture seule).
 
 ## Compte rendu
 
