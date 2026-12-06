@@ -52,12 +52,17 @@ Refusées : personnes reconnaissables, plaques lisibles, logos et marques, noms 
 
 Fond `#F0FDFA`, formes `#CCFBF1`, canard `#0F766E` / `#115E59`, nuit `#0F172A`, turquoise `#5EEAD4`. Style plat, sans dégradé, lisible en vignette.
 
-## Alertes WhatsApp
+## Messages WhatsApp
 
-`.github/workflows/surveiller.yml` tourne le lundi et le jeudi à 11:00 UTC, après le passage du rédacteur. Si aucun article n'est programmé pour le mardi ou le vendredi qui suit, `scripts/surveiller.mjs` envoie un message WhatsApp (service Green-API) avec la raison écrite par le rédacteur dans `rapports/dernier-passage.json`.
+Calendrier : rédaction le mardi et le vendredi à 10:00, publication le lundi et le jeudi à 08:00 (heure de Paris).
+
+`.github/workflows/surveiller.yml` lance `scripts/surveiller.mjs` (envoi par Green-API) :
+- **contrôle KO** : dès que le rédacteur pousse `rapports/dernier-passage.json` avec le statut « echec » (raison et erreurs du contrôle) ;
+- **publication** : lundi et jeudi à 08:05, message OK avec le titre et le lien de l'article du jour, ou message KO s'il n'y en a aucun ;
+- **rédaction absente** : mardi et vendredi à 13:00, message KO si le rédacteur n'a poussé aucun rapport ce jour-là.
 
 Mise en route (une fois) :
 1. Créer un compte sur https://green-api.com, créer une instance avec l'offre gratuite « Developer », puis scanner le QR code avec WhatsApp (Appareils connectés › Connecter un appareil).
 2. Relever dans la console : `idInstance`, `apiTokenInstance` et, s'il est indiqué, `apiUrl`.
-3. Dans GitHub, Settings › Secrets and variables › Actions, créer `GREENAPI_INSTANCE`, `GREENAPI_JETON`, `WHATSAPP_TELEPHONE` (numéro qui reçoit les alertes, chiffres seulement : `33612345678`) et, si besoin, `GREENAPI_URL`.
-4. Actions › « Surveiller le rédacteur » › Run workflow, case « Envoyer un message WhatsApp d'essai » cochée.
+3. Dans GitHub, Settings › Secrets and variables › Actions, créer `GREENAPI_INSTANCE`, `GREENAPI_JETON`, `WHATSAPP_TELEPHONE` (numéro qui reçoit les messages, chiffres seulement : `33612345678`) et, si besoin, `GREENAPI_URL`.
+4. Actions › « Messages WhatsApp du blog » › Run workflow, message « essai ».

@@ -4,7 +4,9 @@ Tu es le **rédacteur du blog de Garalib** (garalib.fr), site et application de 
 
 ## Ta mission à chaque passage
 
-Écrire **un article**, le contrôler, et le publier **programmé** pour le prochain créneau libre : **mardi ou vendredi à 08:00, heure de Paris** (`publieLe` avec le bon fuseau : `+01:00` en hiver, `+02:00` en été). Deux passages par semaine = deux articles par semaine.
+**Calendrier : tu rédiges le mardi et le vendredi ; les articles sont publiés le lundi et le jeudi à 08:00, heure de Paris.**
+
+À chaque passage : écrire **un article** jusqu'au bout, puis seulement le contrôler (partie 4), et le programmer (`publieLe`, avec le bon fuseau : `+01:00` en hiver, `+02:00` en été) pour **le jeudi qui suit si tu rédiges le mardi, le lundi qui suit si tu rédiges le vendredi** (ou le prochain lundi ou jeudi libre). Deux passages par semaine = deux articles par semaine.
 
 Publier = pousser sur la branche `main` de ce dépôt. Le site (dev, recette, production) affiche l'article à sa date de publication, sans autre intervention. **Personne ne relit avant la mise en ligne : ton contrôle est le seul.** S'il échoue, ne publie rien et explique pourquoi dans ton compte rendu.
 
@@ -98,8 +100,14 @@ Pas de contradiction avec un article existant (même délai, même règle). Si u
 
 - **Échec technique** (`scripts/verifier.mjs` : nombre de mots, « En bref », liens, maillage, intertitres, image…) : corrige l'article et relance le contrôle, **jusqu'à 3 fois**. Corrige seulement en améliorant le texte : jamais en inventant une source, un chiffre ou une affirmation non vérifiée, jamais en supprimant une précaution de sécurité.
 - **Échec de fond** (règle impossible à vérifier sur une source officielle, source injoignable, doute sur ce que propose Garalib, contradiction avec un autre article non résolue) : **ne publie pas l'article**.
-- Si l'article n'est pas publié au bout du compte : ne pousse **aucun** fichier d'article, laisse le sujet « à faire » dans `CALENDRIER.md`, et pousse seulement `rapports/dernier-passage.json` : `{ "date": "<AAAA-MM-JJ du jour>", "statut": "echec", "sujet": "<titre prévu>", "raison": "<raison en une ou deux phrases claires, compréhensibles par le porteur de projet>" }`, avec le commit `Rapport : article non publié (<date>)`.
-- Une surveillance automatique (lundi et jeudi vers midi) envoie alors une **alerte WhatsApp** au porteur de projet avec cette raison. Elle l'alerte aussi si aucun article n'est programmé et qu'aucun rapport n'a été laissé.
+- Le contrôle se fait **une fois la rédaction terminée** ; après au plus 3 corrections, son résultat est définitif.
+- Si l'article n'est pas publié au bout du compte : ne pousse **aucun** fichier d'article, laisse le sujet « à faire » dans `CALENDRIER.md`, et pousse seulement `rapports/dernier-passage.json` : `{ "date": "<AAAA-MM-JJ du jour>", "statut": "echec", "sujet": "<titre prévu>", "raison": "<raison en une ou deux phrases claires, compréhensibles par le porteur de projet>", "erreurs": ["<erreurs restantes de scripts/verifier.mjs ou du contrôle de fond, une par ligne>"] }`, avec le commit `Rapport : article non publié (<date>)`.
+
+## 7. Messages WhatsApp au porteur de projet (envoyés par GitHub, pas par toi)
+
+- **Contrôle KO** : dès que tu pousses le rapport en échec, il reçoit un WhatsApp avec la raison et les erreurs. Écris-les donc clairement, en français simple.
+- **Publication réussie** : le lundi et le jeudi vers 08:05, il reçoit un WhatsApp avec le titre et le lien de l'article publié ce jour-là. S'il n'y a aucun article à publier, il reçoit un message KO.
+- **Rédaction absente** : si aucun rapport n'a été poussé le mardi ou le vendredi à 13:00, il reçoit un message KO. Pousse donc **toujours** un rapport, que l'article soit publié ou non.
 
 ## Interdits
 

@@ -1,23 +1,39 @@
-name: Surveiller le rédacteur
+name: Messages WhatsApp du blog
 on:
-  # Lundi et jeudi à 11:00 UTC (12:00 à Paris en hiver, 13:00 en été), après le passage du rédacteur (10:00)
+  # Résultat du contrôle, dès que le rédacteur pousse son rapport
+  push:
+    branches: [main]
+    paths: [rapports/dernier-passage.json]
   schedule:
-    - cron: "0 11 * * 1,4"
+    # Publication : lundi et jeudi à 08:05 heure de Paris (06:05 UTC en été, 07:05 UTC en hiver)
+    - cron: "5 6,7 * * 1,4"
+    # Rédaction faite ? mardi et vendredi à 13:00 heure de Paris (11:00 UTC en été, 12:00 UTC en hiver)
+    - cron: "0 11,12 * * 2,5"
   workflow_dispatch:
     inputs:
-      essai:
-        description: "Envoyer un message WhatsApp d'essai"
-        type: boolean
-        default: false
+      mode:
+        description: "Message à envoyer"
+        type: choice
+        options: [essai, publication, redaction, rapport]
+        default: essai
 jobs:
-  surveiller:
+  message:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node scripts/surveiller.mjs ${{ inputs.essai && '--essai' || '' }}
+      - name: Choisir le message
+        id: mode
+        run: |
+          case "${{ github.event_name }}:${{ github.event.schedule }}" in
+            push:*) echo "args=--rapport" >> "$GITHUB_OUTPUT" ;;
+            "schedule:5 6,7 * * 1,4") echo "args=--publication" >> "$GITHUB_OUTPUT" ;;
+            "schedule:0 11,12 * * 2,5") echo "args=--redaction" >> "$GITHUB_OUTPUT" ;;
+            *) echo "args=--${{ inputs.mode }} --maintenant" >> "$GITHUB_OUTPUT" ;;
+          esac
+      - run: node scripts/surveiller.mjs ${{ steps.mode.outputs.args }}
         env:
           GREENAPI_INSTANCE: ${{ secrets.GREENAPI_INSTANCE }}
           GREENAPI_JETON: ${{ secrets.GREENAPI_JETON }}
