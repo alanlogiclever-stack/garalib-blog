@@ -10,7 +10,6 @@
     "alt": "Gros plan sur un devis de garage : vidange, filtre à huile, plaquettes de frein, main-d’œuvre et totaux.",
     "type": "photo"
   },
-  "resume": "Un devis de garage détaille la main-d’œuvre (temps prévu multiplié par le taux horaire), les pièces (désignation, quantité, prix), la TVA et le total TTC, ainsi que sa durée de validité. Une fois signé, il engage le garage sur le prix et les travaux décrits : toute réparation supplémentaire doit recevoir votre accord avant d’être faite.",
   "enBref": [
     "Un devis détaille la main-d’œuvre, les pièces, la TVA et le total TTC à payer.",
     "Chaque garage doit afficher ses taux horaires TTC et ses prix forfaitaires.",

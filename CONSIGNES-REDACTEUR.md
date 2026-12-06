@@ -18,16 +18,15 @@ Publier = pousser sur la branche `main` de ce dépôt. Le site (dev, recette, pr
 
 Format : voir `README.md` (champs, catégories). Règles :
 
-- **900 à 1 200 mots** (résumé, sections, « À retenir », FAQ). Le script le vérifie.
+- **900 à 1 200 mots** (sections, « À retenir », FAQ). Le script le vérifie.
 - `titre` : 60 caractères au plus, contient le mot-clé, de préférence sous forme de question.
 - `description` : 160 caractères au plus, donne envie de cliquer.
-- `resume` : **la réponse directe** à la question du titre, en 2 ou 3 phrases autonomes : c'est ce que les IA citent.
-- `enBref` : **exactement 5 phrases complètes** (sujet et verbe, majuscule, point final, 8 mots au moins, 140 caractères au plus, sans lien ni « : »), une par ligne, qui résument tout l'article ; chaque phrase se comprend seule. Pas de style télégraphique : « Si le voyant d’huile s’allume, arrêtez-vous. » et non « Voyant d’huile allumé : arrêt. » Les 5 lignes ne comptent pas dans les 900 à 1 200 mots.
+- `enBref` : **exactement 5 phrases complètes** (sujet et verbe, majuscule, point final, 8 mots au moins, 140 caractères au plus, sans lien ni « : »), une par ligne, qui résument tout l'article ; chaque phrase se comprend seule. **La première phrase est la réponse directe** à la question du titre : c'est elle que les moteurs et les IA citent. Il n'y a plus de champ `resume`. Pas de style télégraphique : « Si le voyant d’huile s’allume, arrêtez-vous. » et non « Voyant d’huile allumé : arrêt. » Les 5 lignes ne comptent pas dans les 900 à 1 200 mots.
 - 4 à 7 sections, **intertitres sous forme de questions**, listes quand c'est utile. Les intertitres forment le sommaire affiché à gauche de l'article : courts (60 caractères au plus) et tous différents.
 - « À retenir » : 3 à 5 points ; FAQ : 2 ou 3 questions réellement posées.
 - Garalib est cité **au plus une ou deux fois**, naturellement (ex. dans une réponse de FAQ), jamais comme une publicité.
 - Texte brut : ni HTML ni Markdown dans les champs, **sauf les liens internes** `[texte du lien](/chemin)`. Apostrophes typographiques (’) et espaces normales.
-- **Maillage (obligatoire)**, dans les paragraphes, les listes, « À retenir » ou les réponses de FAQ (jamais dans le titre, la description, le résumé ni « En bref ») :
+- **Maillage (obligatoire)**, dans les paragraphes, les listes, « À retenir » ou les réponses de FAQ (jamais dans le titre, la description ni « En bref ») :
   - **vers le site Garalib** : 2 pages différentes au moins parmi `/conducteurs` (trouver et réserver un garage), `/garages` (espace garage), `/tarifs`, `/application`, `/questions`, `/`, `/blog` ;
   - **entre articles** : 2 autres articles **déjà publiés** au moins (`/blog/<slug>`, slugs dans `index.json`), choisis parce qu'ils complètent vraiment le sujet ;
   - texte du lien descriptif (« comparer les garages près de chez vous », jamais « cliquez ici »), 6 à 8 liens au total, jamais deux fois le même lien dans un paragraphe ;

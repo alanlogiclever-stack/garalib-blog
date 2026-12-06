@@ -27,12 +27,12 @@ const LIEN = /\[([^\]]+)\]\(([^)\s]+)\)/g;
 export const PAGES_SITE = ["/", "/conducteurs", "/garages", "/tarifs", "/application", "/questions", "/blog"];
 const sansLiens = (t) => t.replace(LIEN, "$1");
 const liensDe = (t) => [...t.matchAll(LIEN)].map((m) => m[2]);
-// Textes où les liens sont permis (pas le résumé ni « En bref », cités tels quels par les IA)
+// Textes où les liens sont permis (pas « En bref », cité tel quel par les IA)
 const textesAvecLiens = (a) => [...a.sections.flatMap((s) => [...s.paragraphes, ...(s.liste ?? [])]), ...a.aRetenir, ...a.faq.map((f) => f.r)];
 
-// Mots comptés : résumé, sections, « À retenir » et FAQ (pas le titre, « En bref » ni les sources)
+// Mots comptés : sections, « À retenir » et FAQ (pas le titre, « En bref » ni les sources)
 export function compterMots(a) {
-  const morceaux = [a.resume, ...a.sections.flatMap((s) => [s.titre, ...s.paragraphes, ...(s.liste ?? [])]), ...a.aRetenir, ...a.faq.flatMap((f) => [f.q, f.r])];
+  const morceaux = [...a.sections.flatMap((s) => [s.titre, ...s.paragraphes, ...(s.liste ?? [])]), ...a.aRetenir, ...a.faq.flatMap((f) => [f.q, f.r])];
   return sansLiens(morceaux.join(" ")).split(/\s+/).filter((m) => /[\p{L}\p{N}]/u.test(m)).length;
 }
 
@@ -53,7 +53,7 @@ function verifier(fichier) {
   if (!texte(a.motCle)) erreur(slugFichier, "motCle obligatoire (la recherche visée)");
   if (!DATE.test(a.publieLe ?? "") || Number.isNaN(Date.parse(a.publieLe))) erreur(slugFichier, "publieLe : date et heure ISO avec fuseau, ex. 2026-12-08T08:00:00+01:00");
   if (a.misAJourLe !== undefined && (!DATE.test(a.misAJourLe) || Date.parse(a.misAJourLe) < Date.parse(a.publieLe))) erreur(slugFichier, "misAJourLe invalide ou antérieur à publieLe");
-  if (!texte(a.resume) || a.resume.length < 120) erreur(slugFichier, "résumé obligatoire (réponse directe, 2 ou 3 phrases)");
+  if (a.resume !== undefined) erreur(slugFichier, "le champ « resume » n'existe plus : « En bref » le remplace");
   if (!Array.isArray(a.sections) || a.sections.length < 4) erreur(slugFichier, "4 sections au moins");
   else a.sections.forEach((s, i) => {
     if (!texte(s.titre) || !listeDeTextes(s.paragraphes) || (s.liste !== undefined && !listeDeTextes(s.liste))) erreur(slugFichier, `section ${i + 1} invalide`);
@@ -65,7 +65,7 @@ function verifier(fichier) {
     if (!/^[A-ZÀÂÉÈÊÎÔÛÇ0-9]/.test(l) || !/[.!?]$/.test(l) || l.split(/\s+/).length < 8 || / : /.test(l))
       erreur(slugFichier, `« En bref » : « ${l} » n'est pas une phrase complète (majuscule, 8 mots au moins, point final, sans « : »)`);
   }
-  if ([a.resume, a.titre, a.description].some((t) => typeof t === "string" && liensDe(t).length)) erreur(slugFichier, "pas de lien dans le titre, la description ni le résumé");
+  if ([a.titre, a.description].some((t) => typeof t === "string" && liensDe(t).length)) erreur(slugFichier, "pas de lien dans le titre ni la description");
   if (!Array.isArray(a.faq) || a.faq.length < 2 || !a.faq.every((f) => texte(f.q) && texte(f.r))) erreur(slugFichier, "FAQ : 2 questions au moins");
   if (!Array.isArray(a.sources) || !a.sources.every((s) => texte(s.titre) && /^https:\/\//.test(s.url ?? ""))) erreur(slugFichier, "sources : liste de { titre, url en https }");
   const img = a.image ?? {};

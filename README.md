@@ -22,14 +22,13 @@ Pour retirer un article : supprimer son fichier, relancer le script, pousser.
 | `motCle` | la recherche visée |
 | `publieLe` / `misAJourLe` | ISO avec fuseau, ex. `2026-12-08T08:00:00+01:00` |
 | `image` | `{ fichier, alt, type }` : `bibliotheque/<fichier>` et `photo` (de préférence), ou `images/<slug>.svg` et `illustration` ; 1200 × 630 |
-| `resume` | la réponse directe, 2 ou 3 phrases |
 | `enBref` | exactement 5 phrases complètes (majuscule, point final, 8 mots au moins, 140 caractères au plus, sans lien ni « : ») qui résument l'article |
 | `sections` | 4 au moins : `{ titre, paragraphes[], liste? }`, titres sous forme de questions |
 | `aRetenir` | 3 points au moins |
 | `faq` | 2 questions au moins : `{ q, r }` |
 | `sources` | `{ titre, url }` officielles (Service-Public, DGCCRF, Légifrance…) |
 
-**Longueur : 900 à 1 200 mots** (résumé, sections, « À retenir » et FAQ), contrôlée par le script et par GitHub Actions.
+**Longueur : 900 à 1 200 mots** (sections, « À retenir » et FAQ ; pas « En bref »), contrôlée par le script et par GitHub Actions.
 
 Texte brut (pas de HTML ni de Markdown), à une exception : les **liens internes** `[texte](/chemin)` dans les paragraphes, les listes, « À retenir » et les réponses de FAQ.
 
