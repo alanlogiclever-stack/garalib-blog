@@ -21,16 +21,16 @@
       "categorie": "Entretien",
       "publieLe": "2026-12-06T08:00:00+01:00",
       "image": {
-        "fichier": "bibliotheque/huile-ab8d365e.webp",
-        "alt": "Compartiment moteur d’une voiture, avec la poignée jaune de la jauge à huile au premier plan.",
+        "fichier": "bibliotheque/atelier-8c648401.webp",
+        "alt": "Compartiment moteur d’une voiture, avec au premier plan le bouchon de remplissage d’huile.",
         "type": "photo",
         "credit": {
-          "auteur": "TireZoo",
-          "auteurUrl": "https://www.flickr.com/photos/48722259@N02",
-          "licence": "CC BY 2.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "auteur": "comedy_nose",
+          "auteurUrl": "https://www.flickr.com/photos/23408922@N07",
+          "licence": "Domaine public",
+          "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
           "source": "flickr",
-          "sourceUrl": "https://www.flickr.com/photos/48722259@N02/5641085400"
+          "sourceUrl": "https://www.flickr.com/photos/23408922@N07/20693834991"
         }
       },
       "tempsLecture": 5
@@ -42,16 +42,15 @@
       "categorie": "Contrôle technique",
       "publieLe": "2026-12-06T08:00:00+01:00",
       "image": {
-        "fichier": "bibliotheque/pneu-9e6df6df.webp",
-        "alt": "Gros plan sur la bande de roulement d’un pneu de voiture, avec ses rainures et ses lamelles.",
+        "fichier": "bibliotheque/phare-86a9a7b4.webp",
+        "alt": "Phare avant de voiture en gros plan : clignotant orange et deux optiques, à vérifier avant le contrôle technique.",
         "type": "photo",
         "credit": {
-          "auteur": "TireZoo",
-          "auteurUrl": "https://www.flickr.com/photos/48722259@N02",
-          "licence": "CC BY 2.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
-          "source": "flickr",
-          "sourceUrl": "https://www.flickr.com/photos/48722259@N02/5690529503"
+          "auteur": "Auteur inconnu",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source": "rawpixel",
+          "sourceUrl": "https://www.rawpixel.com/image/6035582/photo-image-light-public-domain-free"
         }
       },
       "tempsLecture": 4

@@ -9,7 +9,10 @@
  *       → candidats dans .candidats/ (recadrés 1200 × 630) + planche de vignettes à contrôler à l'œil
  *   node scripts/images.mjs collecter            → toutes les requêtes de THEMES (collecte en masse)
  *   node scripts/images.mjs ajouter <id> [<id>…] → copie les candidats retenus dans bibliotheque/ et les catalogue
- *   node scripts/images.mjs trouver <mot> [<mot>…] → images du catalogue correspondant aux mots, les moins utilisées d'abord
+ *   node scripts/images.mjs trouver <mot> [<mot>…] → images du catalogue correspondant aux mots :
+ *       sans crédit (CC0, domaine public) d'abord, puis les plus pertinentes, puis les moins utilisées
+ *   Par défaut, chercher et collecter prennent d'abord les photos sans crédit (CC0, domaine public) et ne
+ *   complètent avec CC BY / CC BY-SA que s'il en manque ; --sans-credit : jamais de photo à créditer.
  *
  * Toujours regarder les planches avant d'ajouter : refuser toute personne reconnaissable, plaque
  * d'immatriculation lisible, logo ou marque en évidence, image floue, sans rapport ou choquante.
@@ -78,7 +81,7 @@ async function openverse(requete, page = 1, licences = "cc0,pdm,by,by-sa") {
 
 const sansPersonne = (r) => !(r.tags ?? []).some((t) => PERSONNES.test(t.name ?? ""));
 
-async function chercher(requete, theme, motsCles, nombre = 12, licences) {
+async function chercherAvec(requete, theme, motsCles, nombre, licences) {
   mkdirSync(join(CANDIDATS, "images"), { recursive: true });
   const dejaVus = new Set(catalogue().images.map((i) => i.openverseId));
   const index = lire(join(CANDIDATS, "candidats.json"), {});
@@ -116,8 +119,19 @@ async function chercher(requete, theme, motsCles, nombre = 12, licences) {
     }
   }
   writeFileSync(join(CANDIDATS, "candidats.json"), `${JSON.stringify(index, null, 2)}\n`);
-  console.log(`« ${requete} » : ${retenus.length} candidat(s)`);
+  console.log(`« ${requete} » (${licences === SANS_CREDIT ? "sans crédit" : "avec crédit"}) : ${retenus.length} candidat(s)`);
   return retenus;
+}
+
+// Par défaut, d'abord les photos qui n'obligent pas à citer l'auteur (CC0, domaine public) ;
+// les photos CC BY / CC BY-SA ne complètent que s'il en manque (jamais avec --sans-credit).
+const SANS_CREDIT = "cc0,pdm";
+const sansCredit = (licence) => ["CC0 1.0", "Domaine public"].includes(licence);
+async function chercher(requete, theme, motsCles, nombre = 12, sansCreditSeul = false) {
+  const libres = await chercherAvec(requete, theme, motsCles, nombre, SANS_CREDIT);
+  if (sansCreditSeul || libres.length >= nombre) return libres;
+  await pause(1500);
+  return [...libres, ...(await chercherAvec(requete, theme, motsCles, nombre - libres.length, "by,by-sa"))];
 }
 
 // Planches de 20 vignettes numérotées, pour le contrôle à l'œil
@@ -171,8 +185,10 @@ function trouver(mots) {
   const resultats = catalogue()
     .images.map((i) => ({ i, score: m.filter((x) => [i.theme, ...i.motsCles].some((k) => norm(k).includes(x))).length, usage: utilisations(i.fichier) }))
     .filter((r) => r.score > 0)
-    .sort((a, b) => b.score - a.score || a.usage - b.usage);
-  for (const r of resultats.slice(0, 15)) console.log(`${r.i.fichier}  (score ${r.score}, utilisée ${r.usage} fois) — ${r.i.titre}`);
+    // Les photos sans crédit d'abord, puis les plus pertinentes, puis les moins utilisées
+    .sort((a, b) => Number(sansCredit(b.i.licence)) - Number(sansCredit(a.i.licence)) || b.score - a.score || a.usage - b.usage);
+  for (const r of resultats.slice(0, 15))
+    console.log(`${r.i.fichier}  [${sansCredit(r.i.licence) ? "sans crédit" : `crédit obligatoire, ${r.i.licence}`}] (score ${r.score}, utilisée ${r.usage} fois) — ${r.i.titre}`);
   if (!resultats.length) console.log("Aucune image : chercher puis ajouter de nouveaux candidats.");
 }
 
@@ -180,17 +196,19 @@ const [commande, ...args] = process.argv.slice(2);
 if (commande === "chercher") {
   // node scripts/images.mjs chercher "<requête>" [nombre] [--theme devis] [--mots "devis,facture,garage"] [--sans-credit]
   // --sans-credit : CC0 et domaine public seulement (fonds des photos créées, qui ne portent aucun crédit)
-  const sansCredit = args.includes("--sans-credit") && args.splice(args.indexOf("--sans-credit"), 1);
+  const seulementSansCredit = args.includes("--sans-credit") && !!args.splice(args.indexOf("--sans-credit"), 1);
   const option = (nom) => { const i = args.indexOf(nom); return i >= 0 ? args.splice(i, 2)[1] : undefined; };
   const theme = option("--theme");
   const mots = option("--mots");
   const [requete, nombre] = args;
   const nomTheme = (theme ?? requete).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 24);
-  await chercher(requete, nomTheme, mots ? mots.split(",").map((m) => m.trim()) : requete.split(/\s+/), Number(nombre) || 12, sansCredit ? "cc0,pdm" : undefined);
+  await chercher(requete, nomTheme, mots ? mots.split(",").map((m) => m.trim()) : requete.split(/\s+/), Number(nombre) || 12, seulementSansCredit);
   await planches();
 } else if (commande === "collecter") {
+  // node scripts/images.mjs collecter [nombre] [--sans-credit]
+  const seulementSansCredit = args.includes("--sans-credit") && !!args.splice(args.indexOf("--sans-credit"), 1);
   for (const [requete, theme, motsCles] of THEMES) {
-    try { await chercher(requete, theme, motsCles, Number(args[0]) || 10); } catch (e) { console.error(e.message); }
+    try { await chercher(requete, theme, motsCles, Number(args[0]) || 10, seulementSansCredit); } catch (e) { console.error(e.message); }
     await pause(4000); // limite de débit d'Openverse sans clé
   }
   await planches();

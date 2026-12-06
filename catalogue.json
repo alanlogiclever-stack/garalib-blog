@@ -3,11 +3,13 @@
   "images": [
     {
       "fichier": "atelier-8c648401.webp",
-      "theme": "atelier",
+      "theme": "moteur",
       "motsCles": [
+        "moteur",
+        "compartiment moteur",
+        "entretien",
         "atelier",
-        "garage",
-        "outils"
+        "garage"
       ],
       "titre": "Project 365 #230: 180815 Under The Hood",
       "auteur": "comedy_nose",
@@ -35,6 +37,24 @@
       "source": "flickr",
       "sourceUrl": "https://www.flickr.com/photos/13144581@N00/2819656917",
       "openverseId": "4dc87b02-367c-4ad5-aa2c-f4cd855b4d14",
+      "ajouteLe": "2026-12-06"
+    },
+    {
+      "fichier": "bougie-f9e53d68.webp",
+      "theme": "bougie",
+      "motsCles": [
+        "bougie",
+        "moteur",
+        "allumage"
+      ],
+      "titre": "Retired sparking plug",
+      "auteur": "spongebabyalwaysfull",
+      "auteurUrl": "https://www.flickr.com/photos/73080909@N03",
+      "licence": "Domaine public",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "flickr",
+      "sourceUrl": "https://www.flickr.com/photos/73080909@N03/8140352476",
+      "openverseId": "f9e53d68-ea5c-4fed-95a7-9946238c7735",
       "ajouteLe": "2026-12-06"
     },
     {
@@ -128,6 +148,42 @@
       "ajouteLe": "2026-12-06"
     },
     {
+      "fichier": "compteur-7fe87c7b.webp",
+      "theme": "compteur",
+      "motsCles": [
+        "compteur",
+        "kilométrage",
+        "tableau de bord"
+      ],
+      "titre": "Free car dashboard close image",
+      "auteur": "Auteur inconnu",
+      "auteurUrl": null,
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "rawpixel",
+      "sourceUrl": "https://www.rawpixel.com/image/5927136/photo-image-lights-public-domain-interior",
+      "openverseId": "7fe87c7b-b671-4eff-84f2-ff13b80bae7f",
+      "ajouteLe": "2026-12-06"
+    },
+    {
+      "fichier": "compteur-9a8c9428.webp",
+      "theme": "compteur",
+      "motsCles": [
+        "compteur",
+        "kilométrage",
+        "tableau de bord"
+      ],
+      "titre": "Car dashboard gauges photo",
+      "auteur": "Auteur inconnu",
+      "auteurUrl": null,
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "rawpixel",
+      "sourceUrl": "https://www.rawpixel.com/image/5923418/photo-image-public-domain-free-car",
+      "openverseId": "9a8c9428-b2a4-4d30-9701-ff15e5909413",
+      "ajouteLe": "2026-12-06"
+    },
+    {
       "fichier": "compteur-aaa7a7d3.webp",
       "theme": "compteur",
       "motsCles": [
@@ -164,6 +220,24 @@
       "ajouteLe": "2026-12-06"
     },
     {
+      "fichier": "compteur-c6d9a639.webp",
+      "theme": "compteur",
+      "motsCles": [
+        "compteur",
+        "kilométrage",
+        "tableau de bord"
+      ],
+      "titre": "Car dashboard",
+      "auteur": "freestocks.org",
+      "auteurUrl": "https://www.flickr.com/photos/135396164@N05",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "flickr",
+      "sourceUrl": "https://www.flickr.com/photos/135396164@N05/22954713844",
+      "openverseId": "c6d9a639-b19a-4cd6-a41e-42c5d57488fd",
+      "ajouteLe": "2026-12-06"
+    },
+    {
       "fichier": "compteur-e0532777.webp",
       "theme": "compteur",
       "motsCles": [
@@ -179,6 +253,42 @@
       "source": "flickr",
       "sourceUrl": "https://www.flickr.com/photos/110671496@N06/14377433173",
       "openverseId": "e0532777-0ac2-4ea4-b987-d970b62b3587",
+      "ajouteLe": "2026-12-06"
+    },
+    {
+      "fichier": "compteur-ff5a44f2.webp",
+      "theme": "compteur",
+      "motsCles": [
+        "compteur",
+        "kilométrage",
+        "tableau de bord"
+      ],
+      "titre": "303 (3008x2000)",
+      "auteur": "Grizzlybear.se",
+      "auteurUrl": "https://www.flickr.com/photos/142693493@N04",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "flickr",
+      "sourceUrl": "https://www.flickr.com/photos/142693493@N04/31939125814",
+      "openverseId": "ff5a44f2-8d02-4a19-8951-4d667426307b",
+      "ajouteLe": "2026-12-06"
+    },
+    {
+      "fichier": "controle-0c0bf6bb.webp",
+      "theme": "controle",
+      "motsCles": [
+        "contrôle technique",
+        "inspection",
+        "sécurité"
+      ],
+      "titre": "Vehicle inspections, motor mechanic",
+      "auteur": "Auteur inconnu",
+      "auteurUrl": null,
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "rawpixel",
+      "sourceUrl": "https://www.rawpixel.com/image/10995869/vehicle-inspections-motor-mechanic",
+      "openverseId": "0c0bf6bb-ff09-4fb4-a4d6-a4ba61d74b9b",
       "ajouteLe": "2026-12-06"
     },
     {
@@ -251,6 +361,24 @@
       "source": "flickr",
       "sourceUrl": "https://www.flickr.com/photos/93437779@N00/339419133",
       "openverseId": "0d890fc0-cb99-490b-b5f6-869cad115ad0",
+      "ajouteLe": "2026-12-06"
+    },
+    {
+      "fichier": "echappement-2e567e70.webp",
+      "theme": "echappement",
+      "motsCles": [
+        "échappement",
+        "pollution",
+        "contrôle technique"
+      ],
+      "titre": "IMG_2796",
+      "auteur": "David Kitto",
+      "auteurUrl": "https://www.flickr.com/photos/43371449@N00",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "flickr",
+      "sourceUrl": "https://www.flickr.com/photos/43371449@N00/54543101812",
+      "openverseId": "2e567e70-56ea-4ca5-8b84-34533460edf4",
       "ajouteLe": "2026-12-06"
     },
     {
@@ -431,6 +559,24 @@
       "source": "flickr",
       "sourceUrl": "https://www.flickr.com/photos/19714819@N00/1310405972",
       "openverseId": "2335fef2-159b-4843-9084-ed312cafa032",
+      "ajouteLe": "2026-12-06"
+    },
+    {
+      "fichier": "essuie-glace-4bb6dd99.webp",
+      "theme": "essuie-glace",
+      "motsCles": [
+        "essuie-glace",
+        "pare-brise",
+        "visibilité"
+      ],
+      "titre": "Frosty windshield wiper Nordfjordeid, Norway",
+      "auteur": "Auteur inconnu",
+      "auteurUrl": null,
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "rawpixel",
+      "sourceUrl": "https://www.rawpixel.com/image/3284416/free-photo-image-wiper-car-cc0",
+      "openverseId": "4bb6dd99-502b-4fa2-95d6-6b6da4c3e6c1",
       "ajouteLe": "2026-12-06"
     },
     {
@@ -674,6 +820,43 @@
       "ajouteLe": "2026-12-06"
     },
     {
+      "fichier": "moteur-8c50cfe2.webp",
+      "theme": "moteur",
+      "motsCles": [
+        "moteur",
+        "entretien",
+        "capot"
+      ],
+      "titre": "1930 Ford Model A - Engine Bay",
+      "auteur": "Serjio Zenkov",
+      "auteurUrl": "https://www.flickr.com/photos/143014812@N05",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "flickr",
+      "sourceUrl": "https://www.flickr.com/photos/143014812@N05/28042668041",
+      "openverseId": "8c50cfe2-fae9-43f1-92be-139c042649b2",
+      "ajouteLe": "2026-12-06"
+    },
+    {
+      "fichier": "moteur-c20003dc.webp",
+      "theme": "volant",
+      "motsCles": [
+        "habitacle",
+        "commodo",
+        "tableau de bord",
+        "conduite"
+      ],
+      "titre": "Project 365 #102: 120413 Just Cruising",
+      "auteur": "comedy_nose",
+      "auteurUrl": "https://www.flickr.com/photos/23408922@N07",
+      "licence": "Domaine public",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "flickr",
+      "sourceUrl": "https://www.flickr.com/photos/23408922@N07/8643949660",
+      "openverseId": "c20003dc-c7e9-4766-9608-59cf1432ac10",
+      "ajouteLe": "2026-12-06"
+    },
+    {
       "fichier": "moteur-f4faf1bf.webp",
       "theme": "moteur",
       "motsCles": [
@@ -689,6 +872,25 @@
       "source": "flickr",
       "sourceUrl": "https://www.flickr.com/photos/30863942@N00/533638544",
       "openverseId": "f4faf1bf-3667-4bf7-bd70-b30dbfb6bbf7",
+      "ajouteLe": "2026-12-06"
+    },
+    {
+      "fichier": "outils-a09dc01a.webp",
+      "theme": "outils",
+      "motsCles": [
+        "outils",
+        "clé",
+        "garage",
+        "réparation"
+      ],
+      "titre": "Train Mechanic Wrenches And Tools",
+      "auteur": "Jennifer Bourn",
+      "auteurUrl": "https://jenniferbourn.com",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "wordpress",
+      "sourceUrl": "https://wordpress.org/photos/photo/395634db9b/",
+      "openverseId": "a09dc01a-4a95-4f66-b81f-5408a0cf4b6f",
       "ajouteLe": "2026-12-06"
     },
     {
@@ -711,6 +913,44 @@
       "ajouteLe": "2026-12-06"
     },
     {
+      "fichier": "outils-ed2bf971.webp",
+      "theme": "outils",
+      "motsCles": [
+        "outils",
+        "clé",
+        "garage",
+        "réparation"
+      ],
+      "titre": "",
+      "auteur": "Auteur inconnu",
+      "auteurUrl": null,
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "rawpixel",
+      "sourceUrl": "https://www.rawpixel.com/image/5946339/free-public-domain-cc0-photo",
+      "openverseId": "ed2bf971-0034-44a5-97a8-115f15075622",
+      "ajouteLe": "2026-12-06"
+    },
+    {
+      "fichier": "outils-efe202c4.webp",
+      "theme": "outils",
+      "motsCles": [
+        "outils",
+        "clé",
+        "garage",
+        "réparation"
+      ],
+      "titre": "Free tools wood floor photo",
+      "auteur": "Auteur inconnu",
+      "auteurUrl": null,
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "rawpixel",
+      "sourceUrl": "https://www.rawpixel.com/image/5920740/photo-image-public-domain-free-metal",
+      "openverseId": "efe202c4-501e-43c5-aac8-706a76fb5ddd",
+      "ajouteLe": "2026-12-06"
+    },
+    {
       "fichier": "phare-2f67046d.webp",
       "theme": "phare",
       "motsCles": [
@@ -726,6 +966,60 @@
       "source": "flickr",
       "sourceUrl": "https://www.flickr.com/photos/14529257@N03/6999075132",
       "openverseId": "2f67046d-677b-49e5-8850-574bf1bc464d",
+      "ajouteLe": "2026-12-06"
+    },
+    {
+      "fichier": "phare-86a9a7b4.webp",
+      "theme": "phare",
+      "motsCles": [
+        "phare",
+        "éclairage",
+        "contrôle technique"
+      ],
+      "titre": "Car headlight closeup",
+      "auteur": "Auteur inconnu",
+      "auteurUrl": null,
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "rawpixel",
+      "sourceUrl": "https://www.rawpixel.com/image/6035582/photo-image-light-public-domain-free",
+      "openverseId": "86a9a7b4-44ff-4918-9a55-d751a8e1f3d6",
+      "ajouteLe": "2026-12-06"
+    },
+    {
+      "fichier": "phare-a7d02f5d.webp",
+      "theme": "phare",
+      "motsCles": [
+        "phare",
+        "éclairage",
+        "contrôle technique"
+      ],
+      "titre": "Car headlight",
+      "auteur": "Auteur inconnu",
+      "auteurUrl": null,
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "rawpixel",
+      "sourceUrl": "https://www.rawpixel.com/image/6040328/car-headlight-free-public-domain-cc0-photo",
+      "openverseId": "a7d02f5d-d595-44a6-b8a5-dc9317d831c4",
+      "ajouteLe": "2026-12-06"
+    },
+    {
+      "fichier": "phare-e839ceac.webp",
+      "theme": "phare",
+      "motsCles": [
+        "phare",
+        "éclairage",
+        "contrôle technique"
+      ],
+      "titre": "Car headlight",
+      "auteur": "Auteur inconnu",
+      "auteurUrl": null,
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "rawpixel",
+      "sourceUrl": "https://www.rawpixel.com/image/6040044/car-headlight-free-public-domain-cc0-photo",
+      "openverseId": "e839ceac-50d8-4109-b34d-90d56a0f3d04",
       "ajouteLe": "2026-12-06"
     },
     {
@@ -780,6 +1074,24 @@
       "source": "flickr",
       "sourceUrl": "https://www.flickr.com/photos/18090920@N07/5484583021",
       "openverseId": "21b70824-cdd4-4756-9384-eee554144ee4",
+      "ajouteLe": "2026-12-06"
+    },
+    {
+      "fichier": "pneu-235f79c1.webp",
+      "theme": "pneu",
+      "motsCles": [
+        "pneu",
+        "usure",
+        "sécurité"
+      ],
+      "titre": "Frozen spiderweb next to a very large truck tire on a lime green pickup truck",
+      "auteur": "developerjustin",
+      "auteurUrl": "https://ferrell.rocks",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "wordpress",
+      "sourceUrl": "https://wordpress.org/photos/photo/3406372462/",
+      "openverseId": "235f79c1-043a-4425-9b2e-1901f8990d22",
       "ajouteLe": "2026-12-06"
     },
     {
@@ -891,6 +1203,25 @@
       "ajouteLe": "2026-12-06"
     },
     {
+      "fichier": "pneu-hiver-2d93ec5f.webp",
+      "theme": "pneu-hiver",
+      "motsCles": [
+        "pneu",
+        "hiver",
+        "neige",
+        "montagne"
+      ],
+      "titre": "Snow Highway",
+      "auteur": "cogdogblog",
+      "auteurUrl": "https://www.flickr.com/photos/37996646802@N01",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "flickr",
+      "sourceUrl": "https://www.flickr.com/photos/37996646802@N01/3155578772",
+      "openverseId": "2d93ec5f-4f3b-444e-b3c1-58effcd64c55",
+      "ajouteLe": "2026-12-06"
+    },
+    {
       "fichier": "pneu-hiver-6d78a983.webp",
       "theme": "pneu-hiver",
       "motsCles": [
@@ -926,6 +1257,25 @@
       "source": "flickr",
       "sourceUrl": "https://www.flickr.com/photos/73569497@N00/3308974893",
       "openverseId": "9fc4f8e2-1bd5-4383-a8e5-946c7aa6c642",
+      "ajouteLe": "2026-12-06"
+    },
+    {
+      "fichier": "pneu-hiver-ad8a0c28.webp",
+      "theme": "pneu-hiver",
+      "motsCles": [
+        "pneu",
+        "hiver",
+        "neige",
+        "montagne"
+      ],
+      "titre": "Auto im Schnee",
+      "auteur": "deczak",
+      "auteurUrl": "https://www.flickr.com/photos/159675085@N03",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "flickr",
+      "sourceUrl": "https://www.flickr.com/photos/159675085@N03/41754703110",
+      "openverseId": "ad8a0c28-9e22-4c1e-b4cb-cf541ccef3b8",
       "ajouteLe": "2026-12-06"
     },
     {
@@ -1056,6 +1406,24 @@
       "ajouteLe": "2026-12-06"
     },
     {
+      "fichier": "route-5fc44eb9.webp",
+      "theme": "route",
+      "motsCles": [
+        "route",
+        "trajet",
+        "voyage"
+      ],
+      "titre": "Cars on road with trees",
+      "auteur": "D Coetzee",
+      "auteurUrl": "https://www.flickr.com/photos/29507259@N02",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "flickr",
+      "sourceUrl": "https://www.flickr.com/photos/29507259@N02/3615199717",
+      "openverseId": "5fc44eb9-61f1-492d-b2be-66b1cded7f08",
+      "ajouteLe": "2026-12-06"
+    },
+    {
       "fichier": "route-88ab395f.webp",
       "theme": "route",
       "motsCles": [
@@ -1183,6 +1551,24 @@
       "ajouteLe": "2026-12-06"
     },
     {
+      "fichier": "volant-13f67842.webp",
+      "theme": "volant",
+      "motsCles": [
+        "volant",
+        "habitacle",
+        "conduite"
+      ],
+      "titre": "Car interior, steering wheel photo",
+      "auteur": "Auteur inconnu",
+      "auteurUrl": null,
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "rawpixel",
+      "sourceUrl": "https://www.rawpixel.com/image/5905108/photo-image-public-domain-vintage-interior",
+      "openverseId": "13f67842-a9f5-4772-9832-d65532aab5e9",
+      "ajouteLe": "2026-12-06"
+    },
+    {
       "fichier": "volant-3bed06b2.webp",
       "theme": "volant",
       "motsCles": [
@@ -1198,6 +1584,24 @@
       "source": "rawpixel",
       "sourceUrl": "https://www.rawpixel.com/image/5920678/photo-image-public-domain-vintage-interior",
       "openverseId": "3bed06b2-6a2d-4a33-8395-0d9468705bb7",
+      "ajouteLe": "2026-12-06"
+    },
+    {
+      "fichier": "volant-41689ea0.webp",
+      "theme": "volant",
+      "motsCles": [
+        "volant",
+        "habitacle",
+        "conduite"
+      ],
+      "titre": "Free close car interior image",
+      "auteur": "Auteur inconnu",
+      "auteurUrl": null,
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "rawpixel",
+      "sourceUrl": "https://www.rawpixel.com/image/5926994/photo-image-lights-public-domain-interior",
+      "openverseId": "41689ea0-70b4-4b68-92ba-f57c821aca8b",
       "ajouteLe": "2026-12-06"
     },
     {
@@ -1234,6 +1638,24 @@
       "source": "flickr",
       "sourceUrl": "https://www.flickr.com/photos/69661184@N00/3179197370",
       "openverseId": "00466bb4-fe51-492e-b4ae-6bbd5acf715f",
+      "ajouteLe": "2026-12-06"
+    },
+    {
+      "fichier": "voyant-0447ef97.webp",
+      "theme": "voyant",
+      "motsCles": [
+        "voyant",
+        "tableau de bord",
+        "panne"
+      ],
+      "titre": "Car interior",
+      "auteur": "Auteur inconnu",
+      "auteurUrl": null,
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "rawpixel",
+      "sourceUrl": "https://www.rawpixel.com/image/6040330/car-interior-free-public-domain-cc0-photo",
+      "openverseId": "0447ef97-1f1a-4cd8-aa9e-1b5649b7b697",
       "ajouteLe": "2026-12-06"
     },
     {
