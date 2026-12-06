@@ -59,16 +59,9 @@ function verifier(fichier) {
   if (a.resume !== undefined) erreur(slugFichier, "le champ « resume » n'existe plus : « En bref » le remplace");
   if (!Array.isArray(a.sections) || a.sections.length < 4 || a.sections.length > 7) erreur(slugFichier, "4 à 7 sections");
   // Les intertitres forment le sommaire affiché à gauche : courts, tous différents, sans lien
-  else {
-    const vus = new Set();
-    for (const s of a.sections) {
-      if (!texte(s.titre)) continue;
-      if (s.titre.length > 70 || liensDe(s.titre).length) erreur(slugFichier, `intertitre « ${s.titre} » : 70 caractères au plus, sans lien (il s'affiche dans le sommaire)`);
-      if (vus.has(s.titre.toLowerCase())) erreur(slugFichier, `intertitre en double : « ${s.titre} »`);
-      vus.add(s.titre.toLowerCase());
-    }
-  }
-  else a.sections.forEach((s, i) => {
+  else if (new Set(a.sections.map((s) => String(s.titre).toLowerCase())).size !== a.sections.length) erreur(slugFichier, "intertitres en double (ils forment le sommaire)");
+  if (Array.isArray(a.sections)) a.sections.forEach((s, i) => {
+    if (texte(s.titre) && (s.titre.length > 70 || liensDe(s.titre).length)) erreur(slugFichier, `intertitre « ${s.titre} » : 70 caractères au plus, sans lien (il s'affiche dans le sommaire)`);
     if (!texte(s.titre) || !listeDeTextes(s.paragraphes) || (s.liste !== undefined && !listeDeTextes(s.liste))) erreur(slugFichier, `section ${i + 1} invalide`);
   });
   if (!listeDeTextes(a.aRetenir) || a.aRetenir.length < 3) erreur(slugFichier, "« À retenir » : 3 points au moins");
