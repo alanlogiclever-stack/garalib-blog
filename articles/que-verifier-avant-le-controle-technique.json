@@ -11,6 +11,13 @@
     "type": "photo"
   },
   "resume": "Avant le contrôle technique, vérifiez l’éclairage, les pneus, les essuie-glaces et le lave-glace, les rétroviseurs, les ceintures, le klaxon, les plaques et l’absence de voyant de défaut au tableau de bord. Ces points simples évitent une partie des contre-visites. Pour les freins, la direction ou la pollution, un passage au garage avant le contrôle peut être utile.",
+  "enBref": [
+    "Premier contrôle dans les six mois avant les 4 ans de la voiture, puis tous les 2 ans.",
+    "Vérifiez vous-même feux, pneus, essuie-glaces, rétroviseurs, ceintures et voyants.",
+    "Freins, direction ou suspension douteux : passez au garage avant le contrôle.",
+    "Défaillance majeure : contre-visite dans les deux mois qui suivent le contrôle.",
+    "Défaillance critique : la voiture ne circule que jusqu’à minuit le jour même."
+  ],
   "sections": [
     {
       "titre": "Quand faut-il passer le contrôle technique ?",
@@ -43,7 +50,7 @@
       "paragraphes": [
         "Le contrôle porte aussi sur des éléments difficiles à vérifier soi-même : freins, direction, suspension, liaisons au sol, châssis et émissions polluantes. Le contrôleur mesure par exemple l’efficacité et l’équilibre du freinage sur un banc, et contrôle l’état des disques, plaquettes et flexibles.",
         "Si vous avez un doute, faites-les contrôler avant le rendez-vous : bruit ou vibration au freinage, voiture qui tire d’un côté, pédale de frein molle, jeu dans le volant, bruits de suspension sur les bosses, fumée inhabituelle à l’échappement.",
-        "Une révision quelques semaines avant le contrôle est une bonne occasion de traiter ces points. Votre garage peut aussi vérifier la géométrie, les rotules et les silentblocs, qui s’usent sans prévenir."
+        "Une révision quelques semaines avant le contrôle, avec par exemple [la vidange](/blog/quand-faire-la-vidange), est une bonne occasion de traiter ces points. Sur Garalib, vous pouvez [trouver un garage près de chez vous](/conducteurs) et réserver un créneau en ligne. Votre garage peut aussi vérifier la géométrie, les rotules et les silentblocs, qui s’usent sans prévenir."
       ]
     },
     {
@@ -51,7 +58,7 @@
       "paragraphes": [
         "Le contrôleur classe chaque défaut relevé en défaillance mineure, majeure ou critique. Une défaillance mineure doit être réparée, mais n’impose pas de contre-visite.",
         "Une défaillance majeure impose une contre-visite, à passer dans les deux mois qui suivent le contrôle, après réparation. Une défaillance critique impose aussi une contre-visite dans les deux mois, mais la voiture ne peut circuler que jusqu’à minuit le jour du contrôle : prévoyez la réparation rapidement.",
-        "Le procès-verbal remis à la fin du contrôle détaille chaque défaut. Montrez-le à votre garage : il saura exactement quoi réparer, et vous éviterez des travaux inutiles."
+        "Le procès-verbal remis à la fin du contrôle détaille chaque défaut. Montrez-le à votre garage : il saura exactement quoi réparer, et vous éviterez des travaux inutiles. Demandez-lui un devis écrit, et vérifiez-le avec notre guide [pour lire un devis de garage](/blog/comment-lire-un-devis-de-garage)."
       ]
     },
     {
@@ -87,7 +94,7 @@
   "faq": [
     {
       "q": "Un garage peut-il faire le contrôle technique ?",
-      "r": "Le contrôle technique est réalisé par un centre agréé, indépendant des activités de réparation. Votre garage peut en revanche préparer la voiture avant le contrôle et réparer ensuite les défauts relevés."
+      "r": "Le contrôle technique est réalisé par un centre agréé, indépendant des activités de réparation. Votre garage peut en revanche préparer la voiture avant le contrôle et réparer ensuite les défauts relevés. Les garages présents sur Garalib sont vérifiés : voir [nos questions fréquentes](/questions)."
     },
     {
       "q": "Combien de temps dure le contrôle technique ?",

@@ -11,6 +11,13 @@
     "type": "photo"
   },
   "resume": "La vidange se fait à l’intervalle prévu par le constructeur, indiqué dans le carnet d’entretien : selon le moteur, c’est le plus souvent entre 10 000 et 30 000 km, et au moins une fois tous les un à deux ans, même en roulant peu. Le premier des deux seuils atteint, kilomètres ou temps, déclenche la vidange.",
+  "enBref": [
+    "La vidange remplace l’huile usée du moteur et, en général, le filtre à huile.",
+    "L’intervalle exact figure dans le carnet d’entretien de votre voiture.",
+    "Le plus souvent, c’est entre 10 000 et 30 000 km, et au moins tous les un à deux ans.",
+    "Rouler peu ne dispense pas de vidange : l’huile vieillit aussi avec le temps.",
+    "Voyant d’huile allumé : arrêtez-vous en sécurité et faites contrôler la voiture."
+  ],
   "sections": [
     {
       "titre": "À quoi sert la vidange ?",
@@ -55,14 +62,14 @@
       "paragraphes": [
         "Contrôler le niveau entre deux vidanges est simple et prend deux minutes. Garez la voiture sur un sol plat, moteur arrêté depuis quelques minutes pour que l’huile redescende. Sortez la jauge, essuyez-la avec un chiffon, replongez-la à fond, puis ressortez-la : le niveau doit se situer entre les repères minimum et maximum.",
         "Sur certaines voitures récentes, il n’y a plus de jauge : le niveau se consulte dans un menu du tableau de bord. Le manuel du véhicule explique la marche à suivre.",
-        "Si le niveau est bas, faites l’appoint avec une huile de la norme indiquée dans le carnet, sans dépasser le repère maximum : trop d’huile est aussi néfaste que pas assez. Un contrôle par mois, et avant un long trajet, est une bonne habitude."
+        "Si le niveau est bas, faites l’appoint avec une huile de la norme indiquée dans le carnet, sans dépasser le repère maximum : trop d’huile est aussi néfaste que pas assez. Un contrôle par mois, avant un long trajet et avant [le contrôle technique](/blog/que-verifier-avant-le-controle-technique), est une bonne habitude."
       ]
     },
     {
       "titre": "Combien de temps dure une vidange au garage ?",
       "paragraphes": [
-        "C’est une intervention courte, souvent moins d’une heure, que la plupart des garages réalisent sur rendez-vous. Elle est souvent couplée à une révision, qui comprend d’autres contrôles et remplacements prévus par le constructeur : filtres, liquides, freins, pneus, éclairage.",
-        "Le prix dépend de la quantité et du type d’huile exigés par votre moteur, du filtre à remplacer et du temps de main-d’œuvre. Demandez le détail : un garage doit afficher ses taux horaires et ses prix forfaitaires, et vous remettre un devis si vous le demandez.",
+        "C’est une intervention courte, souvent moins d’une heure, que la plupart des garages réalisent sur rendez-vous. Sur Garalib, les garages affichent un prix indicatif et une durée pour chaque prestation : vous pouvez [comparer les garages près de chez vous](/conducteurs) avant de réserver. Elle est souvent couplée à une révision, qui comprend d’autres contrôles et remplacements prévus par le constructeur : filtres, liquides, freins, pneus, éclairage.",
+        "Le prix dépend de la quantité et du type d’huile exigés par votre moteur, du filtre à remplacer et du temps de main-d’œuvre. Demandez le détail : un garage doit afficher ses taux horaires et ses prix forfaitaires. Pour savoir ce qu’un devis doit indiquer, lisez notre guide [pour lire un devis de garage](/blog/comment-lire-un-devis-de-garage).",
         "Gardez la facture : elle prouve que l’entretien a été fait dans les règles, ce qui compte pour la garantie et pour la revente."
       ]
     },
@@ -92,7 +99,7 @@
     },
     {
       "q": "Que faire si j’ai dépassé la date de vidange ?",
-      "r": "Prenez rendez-vous rapidement, sans paniquer : un léger dépassement n’abîme pas le moteur du jour au lendemain. En attendant, vérifiez le niveau d’huile et évitez les longs trajets à vive allure."
+      "r": "Prenez rendez-vous rapidement, sans paniquer : un léger dépassement n’abîme pas le moteur du jour au lendemain. Réserver sur Garalib est gratuit pour les conducteurs (voir [nos questions fréquentes](/questions)). En attendant, vérifiez le niveau d’huile et évitez les longs trajets à vive allure."
     }
   ],
   "sources": []

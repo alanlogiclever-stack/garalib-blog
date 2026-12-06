@@ -22,10 +22,18 @@ const erreur = (slug, message) => erreurs.push(`${slug} : ${message}`);
 const texte = (v) => typeof v === "string" && v.trim().length > 0;
 const listeDeTextes = (v) => Array.isArray(v) && v.length > 0 && v.every(texte);
 
-// Mots comptés : résumé, sections, « À retenir » et FAQ (pas le titre ni les sources)
+// Liens dans le texte : [texte](/chemin), vers une page du site ou un autre article du blog
+const LIEN = /\[([^\]]+)\]\(([^)\s]+)\)/g;
+export const PAGES_SITE = ["/", "/conducteurs", "/garages", "/tarifs", "/application", "/questions", "/blog"];
+const sansLiens = (t) => t.replace(LIEN, "$1");
+const liensDe = (t) => [...t.matchAll(LIEN)].map((m) => m[2]);
+// Textes où les liens sont permis (pas le résumé ni « En bref », cités tels quels par les IA)
+const textesAvecLiens = (a) => [...a.sections.flatMap((s) => [...s.paragraphes, ...(s.liste ?? [])]), ...a.aRetenir, ...a.faq.map((f) => f.r)];
+
+// Mots comptés : résumé, sections, « À retenir » et FAQ (pas le titre, « En bref » ni les sources)
 export function compterMots(a) {
   const morceaux = [a.resume, ...a.sections.flatMap((s) => [s.titre, ...s.paragraphes, ...(s.liste ?? [])]), ...a.aRetenir, ...a.faq.flatMap((f) => [f.q, f.r])];
-  return morceaux.join(" ").split(/\s+/).filter((m) => /[\p{L}\p{N}]/u.test(m)).length;
+  return sansLiens(morceaux.join(" ")).split(/\s+/).filter((m) => /[\p{L}\p{N}]/u.test(m)).length;
 }
 
 function verifier(fichier) {
@@ -51,6 +59,8 @@ function verifier(fichier) {
     if (!texte(s.titre) || !listeDeTextes(s.paragraphes) || (s.liste !== undefined && !listeDeTextes(s.liste))) erreur(slugFichier, `section ${i + 1} invalide`);
   });
   if (!listeDeTextes(a.aRetenir) || a.aRetenir.length < 3) erreur(slugFichier, "« À retenir » : 3 points au moins");
+  if (!listeDeTextes(a.enBref) || a.enBref.length !== 5 || a.enBref.some((l) => l.length > 140 || liensDe(l).length > 0)) erreur(slugFichier, "« En bref » : exactement 5 lignes de 140 caractères au plus, sans lien");
+  if ([a.resume, a.titre, a.description].some((t) => typeof t === "string" && liensDe(t).length)) erreur(slugFichier, "pas de lien dans le titre, la description ni le résumé");
   if (!Array.isArray(a.faq) || a.faq.length < 2 || !a.faq.every((f) => texte(f.q) && texte(f.r))) erreur(slugFichier, "FAQ : 2 questions au moins");
   if (!Array.isArray(a.sources) || !a.sources.every((s) => texte(s.titre) && /^https:\/\//.test(s.url ?? ""))) erreur(slugFichier, "sources : liste de { titre, url en https }");
   const img = a.image ?? {};
@@ -68,6 +78,25 @@ function verifier(fichier) {
 }
 
 const articles = readdirSync(join(RACINE, "articles")).filter((f) => f.endsWith(".json")).sort().map(verifier).filter(Boolean);
+
+// Maillage : 2 pages différentes du site au moins, et 2 autres articles au moins (ou tous ceux publiés avant
+// ou en même temps, s'il y en a moins), uniquement vers des articles existants déjà publiés à sa date
+for (const a of articles) {
+  const liens = textesAvecLiens(a).flatMap(liensDe);
+  const publiesAvant = articles.filter((b) => b.slug !== a.slug && Date.parse(b.publieLe) <= Date.parse(a.publieLe));
+  const versSite = new Set(), versArticles = new Set();
+  for (const lien of liens) {
+    const article = lien.match(/^\/blog\/([a-z0-9-]+)$/);
+    if (PAGES_SITE.includes(lien)) versSite.add(lien);
+    else if (article && publiesAvant.some((b) => b.slug === article[1])) versArticles.add(article[1]);
+    else if (article && article[1] === a.slug) erreur(a.slug, `lien vers lui-même : ${lien}`);
+    else if (article) erreur(a.slug, `lien vers un article absent ou publié après lui : ${lien}`);
+    else erreur(a.slug, `lien non autorisé : ${lien} (pages permises : ${PAGES_SITE.join(", ")}, ou /blog/<article>)`);
+  }
+  if (versSite.size < 2) erreur(a.slug, `maillage vers le site : ${versSite.size} page(s) différente(s), il en faut 2 au moins`);
+  const attendus = Math.min(2, publiesAvant.length);
+  if (versArticles.size < attendus) erreur(a.slug, `maillage entre articles : ${versArticles.size} article(s) lié(s), il en faut ${attendus}`);
+}
 const titres = new Map();
 for (const a of articles) {
   const cle = a.titre.toLowerCase();

@@ -23,6 +23,7 @@ Pour retirer un article : supprimer son fichier, relancer le script, pousser.
 | `publieLe` / `misAJourLe` | ISO avec fuseau, ex. `2026-12-08T08:00:00+01:00` |
 | `image` | `{ fichier, alt, type }` : `bibliotheque/<fichier>` et `photo` (de préférence), ou `images/<slug>.svg` et `illustration` ; 1200 × 630 |
 | `resume` | la réponse directe, 2 ou 3 phrases |
+| `enBref` | exactement 5 lignes (140 caractères au plus chacune, sans lien) qui résument l'article |
 | `sections` | 4 au moins : `{ titre, paragraphes[], liste? }`, titres sous forme de questions |
 | `aRetenir` | 3 points au moins |
 | `faq` | 2 questions au moins : `{ q, r }` |
@@ -30,7 +31,11 @@ Pour retirer un article : supprimer son fichier, relancer le script, pousser.
 
 **Longueur : 900 à 1 200 mots** (résumé, sections, « À retenir » et FAQ), contrôlée par le script et par GitHub Actions.
 
-Texte brut uniquement (pas de HTML ni de Markdown) : le site l'affiche tel quel.
+Texte brut (pas de HTML ni de Markdown), à une exception : les **liens internes** `[texte](/chemin)` dans les paragraphes, les listes, « À retenir » et les réponses de FAQ.
+
+Chemins autorisés : `/`, `/conducteurs`, `/garages`, `/tarifs`, `/application`, `/questions`, `/blog` et `/blog/<slug>` d'un article déjà publié. Tout autre lien est refusé par `scripts/verifier.mjs` (et affiché comme simple texte par le site). Maillage exigé : 2 pages du site différentes au moins, et 2 autres articles au moins (dès qu'ils existent).
+
+Le site affiche à gauche un sommaire construit à partir des intertitres, qui suit le défilement.
 
 ## Bibliothèque d'images libres
 

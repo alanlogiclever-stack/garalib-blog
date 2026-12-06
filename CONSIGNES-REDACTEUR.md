@@ -22,10 +22,16 @@ Format : voir `README.md` (champs, catégories). Règles :
 - `titre` : 60 caractères au plus, contient le mot-clé, de préférence sous forme de question.
 - `description` : 160 caractères au plus, donne envie de cliquer.
 - `resume` : **la réponse directe** à la question du titre, en 2 ou 3 phrases autonomes : c'est ce que les IA citent.
-- 4 à 7 sections, **intertitres sous forme de questions**, listes quand c'est utile.
+- `enBref` : **exactement 5 lignes** (140 caractères au plus chacune, sans lien) qui résument tout l'article ; chaque ligne est une phrase complète et compréhensible seule. Les 5 lignes ne comptent pas dans les 900 à 1 200 mots.
+- 4 à 7 sections, **intertitres sous forme de questions**, listes quand c'est utile. Les intertitres forment le sommaire affiché à gauche de l'article : courts (60 caractères au plus) et tous différents.
 - « À retenir » : 3 à 5 points ; FAQ : 2 ou 3 questions réellement posées.
 - Garalib est cité **au plus une ou deux fois**, naturellement (ex. dans une réponse de FAQ), jamais comme une publicité.
-- Texte brut uniquement : ni HTML ni Markdown dans les champs. Apostrophes typographiques (’) et espaces normales.
+- Texte brut : ni HTML ni Markdown dans les champs, **sauf les liens internes** `[texte du lien](/chemin)`. Apostrophes typographiques (’) et espaces normales.
+- **Maillage (obligatoire)**, dans les paragraphes, les listes, « À retenir » ou les réponses de FAQ (jamais dans le titre, la description, le résumé ni « En bref ») :
+  - **vers le site Garalib** : 2 pages différentes au moins parmi `/conducteurs` (trouver et réserver un garage), `/garages` (espace garage), `/tarifs`, `/application`, `/questions`, `/`, `/blog` ;
+  - **entre articles** : 2 autres articles **déjà publiés** au moins (`/blog/<slug>`, slugs dans `index.json`), choisis parce qu'ils complètent vraiment le sujet ;
+  - texte du lien descriptif (« comparer les garages près de chez vous », jamais « cliquez ici »), 6 à 8 liens au total, jamais deux fois le même lien dans un paragraphe ;
+  - quand un nouvel article répond à une question laissée ouverte par un ancien, ajoute aussi un lien depuis l'ancien vers le nouveau (et renseigne son `misAJourLe`).
 
 ## 3. Illustrer : la bibliothèque d'images libres d'abord
 
@@ -61,7 +67,7 @@ N'affirme rien sur Garalib qui n'y figure pas (fonction, prix, délai, garantie,
 Pas de contradiction avec un article existant (même délai, même règle). Si un ancien article est devenu faux, corrige-le aussi et renseigne son `misAJourLe`.
 
 ### d. Technique
-`node scripts/verifier.mjs` doit réussir (il régénère `index.json`). Vérifie que ton SVG s'ouvre (balise `<svg>` valide, `viewBox="0 0 1200 630"`).
+`node scripts/verifier.mjs` doit réussir (il régénère `index.json` et contrôle « En bref » et le maillage : liens autorisés, articles cibles existants et déjà publiés). Vérifie que ton SVG s'ouvre (balise `<svg>` valide, `viewBox="0 0 1200 630"`).
 
 ## 5. Publier
 

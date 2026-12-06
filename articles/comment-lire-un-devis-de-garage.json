@@ -11,12 +11,19 @@
     "type": "photo"
   },
   "resume": "Un devis de garage détaille la main-d’œuvre (temps prévu multiplié par le taux horaire), les pièces (désignation, quantité, prix), la TVA et le total TTC, ainsi que sa durée de validité. Une fois signé, il engage le garage sur le prix et les travaux décrits : toute réparation supplémentaire doit recevoir votre accord avant d’être faite.",
+  "enBref": [
+    "Un devis détaille la main-d’œuvre, les pièces, la TVA et le total TTC.",
+    "Les garages doivent afficher leurs taux horaires TTC et leurs forfaits.",
+    "Une fois signé, le devis engage le garage sur le prix et les travaux.",
+    "Toute réparation en plus doit recevoir votre accord avant d’être faite.",
+    "Comparez la facture finale avec le devis, ligne par ligne."
+  ],
   "sections": [
     {
       "titre": "Pourquoi demander un devis avant les travaux ?",
       "paragraphes": [
         "Le devis est une proposition écrite et chiffrée. Il vous permet de savoir exactement ce que le garage va faire et combien cela coûtera, avant de vous engager. Il sert aussi à comparer plusieurs garages pour une même intervention, et à vérifier ensuite que la facture correspond à ce qui était prévu.",
-        "Pour un simple entretien au forfait, l’affichage des prix au garage suffit souvent. Mais dès que l’intervention est importante ou mal définie, par exemple après un bruit suspect ou un voyant allumé, demandez un devis écrit."
+        "Pour un simple entretien au forfait, comme [une vidange](/blog/quand-faire-la-vidange), l’affichage des prix au garage suffit souvent. Mais dès que l’intervention est importante ou mal définie, par exemple après un bruit suspect, un voyant allumé ou une [contre-visite au contrôle technique](/blog/que-verifier-avant-le-controle-technique), demandez un devis écrit."
       ]
     },
     {
@@ -95,11 +102,11 @@
     },
     {
       "q": "Puis-je valider un devis à distance ?",
-      "r": "Oui, si le garage le propose. Sur Garalib, le garage peut vous envoyer son devis dans la messagerie : vous l’acceptez ou le refusez en ligne, et il est prévenu aussitôt."
+      "r": "Oui, si le garage le propose. Sur Garalib, le garage peut vous envoyer son devis dans la messagerie : vous l’acceptez ou le refusez en ligne, et il est prévenu aussitôt. Voir [ce que Garalib propose aux conducteurs](/conducteurs)."
     },
     {
       "q": "Le prix final peut-il dépasser le devis ?",
-      "r": "Pas pour les travaux décrits dans le devis signé. Un dépassement n’est possible que pour des travaux supplémentaires que vous avez acceptés au préalable."
+      "r": "Pas pour les travaux décrits dans le devis signé. Un dépassement n’est possible que pour des travaux supplémentaires que vous avez acceptés au préalable. Côté garage, les devis s’envoient en PDF depuis [l’espace garage de Garalib](/garages)."
     }
   ],
   "sources": [
