@@ -23,7 +23,7 @@ Pour retirer un article : supprimer son fichier, relancer le script, pousser.
 | `publieLe` / `misAJourLe` | ISO avec fuseau, ex. `2026-12-08T08:00:00+01:00` |
 | `image` | `{ fichier, alt, type }` : `bibliotheque/<fichier>` et `photo` (de préférence), ou `images/<slug>.svg` et `illustration` ; 1200 × 630 |
 | `resume` | la réponse directe, 2 ou 3 phrases |
-| `enBref` | exactement 5 lignes (140 caractères au plus chacune, sans lien) qui résument l'article |
+| `enBref` | exactement 5 phrases complètes (majuscule, point final, 8 mots au moins, 140 caractères au plus, sans lien ni « : ») qui résument l'article |
 | `sections` | 4 au moins : `{ titre, paragraphes[], liste? }`, titres sous forme de questions |
 | `aRetenir` | 3 points au moins |
 | `faq` | 2 questions au moins : `{ q, r }` |

@@ -12,11 +12,11 @@
   },
   "resume": "Un devis de garage détaille la main-d’œuvre (temps prévu multiplié par le taux horaire), les pièces (désignation, quantité, prix), la TVA et le total TTC, ainsi que sa durée de validité. Une fois signé, il engage le garage sur le prix et les travaux décrits : toute réparation supplémentaire doit recevoir votre accord avant d’être faite.",
   "enBref": [
-    "Un devis détaille la main-d’œuvre, les pièces, la TVA et le total TTC.",
-    "Les garages doivent afficher leurs taux horaires TTC et leurs forfaits.",
-    "Une fois signé, le devis engage le garage sur le prix et les travaux.",
-    "Toute réparation en plus doit recevoir votre accord avant d’être faite.",
-    "Comparez la facture finale avec le devis, ligne par ligne."
+    "Un devis détaille la main-d’œuvre, les pièces, la TVA et le total TTC à payer.",
+    "Chaque garage doit afficher ses taux horaires TTC et ses prix forfaitaires.",
+    "Une fois signé, le devis engage le garage sur le prix et sur les travaux prévus.",
+    "Toute réparation supplémentaire doit recevoir votre accord avant d’être réalisée.",
+    "À la fin des travaux, comparez la facture avec le devis, ligne par ligne."
   ],
   "sections": [
     {

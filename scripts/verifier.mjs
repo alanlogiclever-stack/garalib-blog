@@ -60,6 +60,11 @@ function verifier(fichier) {
   });
   if (!listeDeTextes(a.aRetenir) || a.aRetenir.length < 3) erreur(slugFichier, "« À retenir » : 3 points au moins");
   if (!listeDeTextes(a.enBref) || a.enBref.length !== 5 || a.enBref.some((l) => l.length > 140 || liensDe(l).length > 0)) erreur(slugFichier, "« En bref » : exactement 5 lignes de 140 caractères au plus, sans lien");
+  // Chaque ligne est une phrase complète : majuscule, au moins 8 mots, point final, pas de style télégraphique « X : Y »
+  else for (const l of a.enBref) {
+    if (!/^[A-ZÀÂÉÈÊÎÔÛÇ0-9]/.test(l) || !/[.!?]$/.test(l) || l.split(/\s+/).length < 8 || / : /.test(l))
+      erreur(slugFichier, `« En bref » : « ${l} » n'est pas une phrase complète (majuscule, 8 mots au moins, point final, sans « : »)`);
+  }
   if ([a.resume, a.titre, a.description].some((t) => typeof t === "string" && liensDe(t).length)) erreur(slugFichier, "pas de lien dans le titre, la description ni le résumé");
   if (!Array.isArray(a.faq) || a.faq.length < 2 || !a.faq.every((f) => texte(f.q) && texte(f.r))) erreur(slugFichier, "FAQ : 2 questions au moins");
   if (!Array.isArray(a.sources) || !a.sources.every((s) => texte(s.titre) && /^https:\/\//.test(s.url ?? ""))) erreur(slugFichier, "sources : liste de { titre, url en https }");
