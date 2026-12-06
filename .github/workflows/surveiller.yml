@@ -19,5 +19,7 @@ jobs:
           node-version: 22
       - run: node scripts/surveiller.mjs ${{ inputs.essai && '--essai' || '' }}
         env:
+          GREENAPI_INSTANCE: ${{ secrets.GREENAPI_INSTANCE }}
+          GREENAPI_JETON: ${{ secrets.GREENAPI_JETON }}
+          GREENAPI_URL: ${{ secrets.GREENAPI_URL }}
           WHATSAPP_TELEPHONE: ${{ secrets.WHATSAPP_TELEPHONE }}
-          WHATSAPP_CLE: ${{ secrets.WHATSAPP_CLE }}

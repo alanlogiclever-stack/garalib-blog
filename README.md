@@ -54,9 +54,10 @@ Fond `#F0FDFA`, formes `#CCFBF1`, canard `#0F766E` / `#115E59`, nuit `#0F172A`, 
 
 ## Alertes WhatsApp
 
-`.github/workflows/surveiller.yml` tourne le lundi et le jeudi à 11:00 UTC, après le passage du rédacteur. Si aucun article n'est programmé pour le mardi ou le vendredi qui suit, `scripts/surveiller.mjs` envoie un message WhatsApp (service CallMeBot) avec la raison écrite par le rédacteur dans `rapports/dernier-passage.json`.
+`.github/workflows/surveiller.yml` tourne le lundi et le jeudi à 11:00 UTC, après le passage du rédacteur. Si aucun article n'est programmé pour le mardi ou le vendredi qui suit, `scripts/surveiller.mjs` envoie un message WhatsApp (service Green-API) avec la raison écrite par le rédacteur dans `rapports/dernier-passage.json`.
 
 Mise en route (une fois) :
-1. Sur WhatsApp, envoyer « I allow callmebot to send me messages » au numéro indiqué sur https://www.callmebot.com/blog/free-api-whatsapp-messages/ ; une clé est renvoyée.
-2. Dans GitHub, Settings › Secrets and variables › Actions, créer `WHATSAPP_TELEPHONE` (ex. `+33612345678`) et `WHATSAPP_CLE` (la clé reçue).
-3. Actions › « Surveiller le rédacteur » › Run workflow, case « Envoyer un message WhatsApp d'essai » cochée.
+1. Créer un compte sur https://green-api.com, créer une instance avec l'offre gratuite « Developer », puis scanner le QR code avec WhatsApp (Appareils connectés › Connecter un appareil).
+2. Relever dans la console : `idInstance`, `apiTokenInstance` et, s'il est indiqué, `apiUrl`.
+3. Dans GitHub, Settings › Secrets and variables › Actions, créer `GREENAPI_INSTANCE`, `GREENAPI_JETON`, `WHATSAPP_TELEPHONE` (numéro qui reçoit les alertes, chiffres seulement : `33612345678`) et, si besoin, `GREENAPI_URL`.
+4. Actions › « Surveiller le rédacteur » › Run workflow, case « Envoyer un message WhatsApp d'essai » cochée.
