@@ -57,7 +57,17 @@ function verifier(fichier) {
   if (!DATE.test(a.publieLe ?? "") || Number.isNaN(Date.parse(a.publieLe))) erreur(slugFichier, "publieLe : date et heure ISO avec fuseau, ex. 2026-12-08T08:00:00+01:00");
   if (a.misAJourLe !== undefined && (!DATE.test(a.misAJourLe) || Date.parse(a.misAJourLe) < Date.parse(a.publieLe))) erreur(slugFichier, "misAJourLe invalide ou antérieur à publieLe");
   if (a.resume !== undefined) erreur(slugFichier, "le champ « resume » n'existe plus : « En bref » le remplace");
-  if (!Array.isArray(a.sections) || a.sections.length < 4) erreur(slugFichier, "4 sections au moins");
+  if (!Array.isArray(a.sections) || a.sections.length < 4 || a.sections.length > 7) erreur(slugFichier, "4 à 7 sections");
+  // Les intertitres forment le sommaire affiché à gauche : courts, tous différents, sans lien
+  else {
+    const vus = new Set();
+    for (const s of a.sections) {
+      if (!texte(s.titre)) continue;
+      if (s.titre.length > 70 || liensDe(s.titre).length) erreur(slugFichier, `intertitre « ${s.titre} » : 70 caractères au plus, sans lien (il s'affiche dans le sommaire)`);
+      if (vus.has(s.titre.toLowerCase())) erreur(slugFichier, `intertitre en double : « ${s.titre} »`);
+      vus.add(s.titre.toLowerCase());
+    }
+  }
   else a.sections.forEach((s, i) => {
     if (!texte(s.titre) || !listeDeTextes(s.paragraphes) || (s.liste !== undefined && !listeDeTextes(s.liste))) erreur(slugFichier, `section ${i + 1} invalide`);
   });

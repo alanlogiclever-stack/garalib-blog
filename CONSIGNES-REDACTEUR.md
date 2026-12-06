@@ -32,6 +32,22 @@ Format : voir `README.md` (champs, catégories). Règles :
   - texte du lien descriptif (« comparer les garages près de chez vous », jamais « cliquez ici »), 6 à 8 liens au total, jamais deux fois le même lien dans un paragraphe ;
   - quand un nouvel article répond à une question laissée ouverte par un ancien, ajoute aussi un lien depuis l'ancien vers le nouveau (et renseigne son `misAJourLe`).
 
+## Format des articles (à garder pour tous les articles)
+
+Le site met chaque article en page tout seul, toujours de la même façon. Tu n'écris ni HTML ni mise en page : tu remplis les champs, et c'est leur qualité qui fait le rendu. L'ordre affiché :
+
+1. fil d'Ariane, **catégorie**, **titre** et infos (date, temps de lecture), centrés ;
+2. **la photo**, sur toute la largeur (sans crédit de préférence : voir la partie 3) ;
+3. à gauche, le **sommaire**, construit à partir des intertitres, qui suit le défilement ; à droite :
+   - **« En bref »** : 5 phrases complètes ; la première répond à la question du titre. **Les deux premières phrases servent aussi d'accroche** dans les cartes « À lire aussi » des autres articles (environ 150 caractères visibles) : elles doivent donner envie de lire, sans dire « dans cet article » ;
+   - les **parties** (4 à 7, intertitres en questions, 70 caractères au plus, tous différents), avec les liens du maillage ;
+   - **« À retenir »** (3 à 5 points, affichés avec une coche verte) ;
+   - le bloc « Besoin d'un garage près de chez vous ? » (ajouté par le site, ne l'écris pas) ;
+   - les **questions fréquentes** (2 ou 3) puis les **sources** ;
+4. **« À lire aussi »** : 3 autres articles, avec leur photo et le début de leur « En bref » (ajouté par le site).
+
+Ne change jamais ce format, n'ajoute pas de champ qui n'est pas dans `README.md`, et ne mets pas de texte de mise en page dans les champs. `scripts/verifier.mjs` refuse un article qui s'en écarte.
+
 ## 3. Illustrer : la bibliothèque d'images libres d'abord
 
 Chaque article a **une image** qui illustre son titre, liée à la voiture, au garage ou à l'entretien. Ordre de préférence :
