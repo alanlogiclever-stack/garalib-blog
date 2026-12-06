@@ -68,9 +68,9 @@ const catalogue = () => lire(CATALOGUE, { version: 1, images: [] });
 
 const AGENT = "blog-image-curator/1.0";
 
-async function openverse(requete, page = 1) {
+async function openverse(requete, page = 1, licences = "cc0,pdm,by,by-sa") {
   const url = new URL("https://api.openverse.org/v1/images/");
-  url.search = new URLSearchParams({ q: requete, license: "cc0,pdm,by,by-sa", excluded_source: "wikimedia", mature: "false", page_size: "20", page: String(page) });
+  url.search = new URLSearchParams({ q: requete, license: licences, excluded_source: "wikimedia", mature: "false", page_size: "20", page: String(page) });
   const reponse = await fetch(url, { headers: { "User-Agent": AGENT } });
   if (!reponse.ok) throw new Error(`Openverse ${reponse.status} pour « ${requete} »`);
   return (await reponse.json()).results ?? [];
@@ -78,11 +78,11 @@ async function openverse(requete, page = 1) {
 
 const sansPersonne = (r) => !(r.tags ?? []).some((t) => PERSONNES.test(t.name ?? ""));
 
-async function chercher(requete, theme, motsCles, nombre = 12) {
+async function chercher(requete, theme, motsCles, nombre = 12, licences) {
   mkdirSync(join(CANDIDATS, "images"), { recursive: true });
   const dejaVus = new Set(catalogue().images.map((i) => i.openverseId));
   const index = lire(join(CANDIDATS, "candidats.json"), {});
-  const bruts = [...(await openverse(requete, 1)), ...(await pause(1500), await openverse(requete, 2))];
+  const bruts = [...(await openverse(requete, 1, licences)), ...(await pause(1500), await openverse(requete, 2, licences))];
   const resultats = bruts.filter((r) => LICENCES[r.license] && sansPersonne(r) && !dejaVus.has(r.id) && !index[r.id]);
   const retenus = [];
   for (const r of resultats) {
@@ -178,13 +178,15 @@ function trouver(mots) {
 
 const [commande, ...args] = process.argv.slice(2);
 if (commande === "chercher") {
-  // node scripts/images.mjs chercher "<requête>" [nombre] [--theme devis] [--mots "devis,facture,garage"]
+  // node scripts/images.mjs chercher "<requête>" [nombre] [--theme devis] [--mots "devis,facture,garage"] [--sans-credit]
+  // --sans-credit : CC0 et domaine public seulement (fonds des photos créées, qui ne portent aucun crédit)
+  const sansCredit = args.includes("--sans-credit") && args.splice(args.indexOf("--sans-credit"), 1);
   const option = (nom) => { const i = args.indexOf(nom); return i >= 0 ? args.splice(i, 2)[1] : undefined; };
   const theme = option("--theme");
   const mots = option("--mots");
   const [requete, nombre] = args;
   const nomTheme = (theme ?? requete).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 24);
-  await chercher(requete, nomTheme, mots ? mots.split(",").map((m) => m.trim()) : requete.split(/\s+/), Number(nombre) || 12);
+  await chercher(requete, nomTheme, mots ? mots.split(",").map((m) => m.trim()) : requete.split(/\s+/), Number(nombre) || 12, sansCredit ? "cc0,pdm" : undefined);
   await planches();
 } else if (commande === "collecter") {
   for (const [requete, theme, motsCles] of THEMES) {

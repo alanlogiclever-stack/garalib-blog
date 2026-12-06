@@ -44,7 +44,7 @@ Le site affiche à gauche un sommaire construit à partir des intertitres, qui s
 - `node scripts/images.mjs chercher "brake pads" 12` : nouveaux candidats dans `.candidats/` (planche de vignettes à contrôler) ;
 - `node scripts/images.mjs ajouter <fichier>…` : ajouter les candidats retenus.
 
-Photos de devis : `node scripts/montage-devis.mjs` pose un devis fictif (sans marque ni donnée personnelle) sur une photo d'atelier CC BY ; le crédit mentionne le montage.
+Photos créées (ex. devis) : `node scripts/montage-devis.mjs` pose un devis fictif (sans marque ni donnée personnelle) sur une photo de la bibliothèque **en CC0 ou dans le domaine public uniquement**. Le résultat va dans `images/` et `creations.json` et **ne porte aucun crédit**. Un fond CC BY ou CC BY-SA est refusé : il imposerait un crédit.
 
 Refusées : personnes reconnaissables, plaques lisibles, logos et marques, noms d'entreprises réelles, scènes sans rapport.
 

@@ -6,8 +6,8 @@
   "motCle": "devis garage",
   "publieLe": "2026-12-06T08:00:00+01:00",
   "image": {
-    "fichier": "bibliotheque/devis-montage-5.webp",
-    "alt": "Gros plan sur un devis de garage : vidange, filtre à huile, plaquettes de frein, main-d’œuvre et totaux.",
+    "fichier": "devis-vidange.webp",
+    "alt": "Gros plan sur un devis de garage : vidange, filtre à huile, plaquettes de frein, main-d’œuvre et total TTC.",
     "type": "photo"
   },
   "enBref": [

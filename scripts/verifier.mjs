@@ -15,9 +15,12 @@ const CATEGORIES = ["Entretien", "Pannes et voyants", "Devis et factures", "Cont
 const SLUG = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const DATE = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(Z|[+-]\d{2}:\d{2})$/;
 const IMAGE = /^(bibliotheque\/)?[a-z0-9-]+\.(svg|webp|jpg|png)$/;
+const CREATIONS = existsSync(join(RACINE, "creations.json")) ? JSON.parse(readFileSync(join(RACINE, "creations.json"), "utf8")).images : [];
 const CATALOGUE = existsSync(join(RACINE, "catalogue.json")) ? JSON.parse(readFileSync(join(RACINE, "catalogue.json"), "utf8")).images : [];
 
 const erreurs = [];
+// Une photo créée ne porte aucun crédit : son fond doit être en CC0 ou dans le domaine public
+for (const c of CREATIONS) if (!["CC0 1.0", "Domaine public"].includes(c.fond?.licence)) erreurs.push(`creations.json : ${c.fichier} a un fond soumis à crédit (${c.fond?.licence})`);
 const erreur = (slug, message) => erreurs.push(`${slug} : ${message}`);
 const texte = (v) => typeof v === "string" && v.trim().length > 0;
 const listeDeTextes = (v) => Array.isArray(v) && v.length > 0 && v.every(texte);
@@ -72,7 +75,9 @@ function verifier(fichier) {
   const cheminImage = (img.fichier ?? "").startsWith("bibliotheque/") ? join(RACINE, img.fichier) : join(RACINE, "images", img.fichier ?? "-");
   if (!IMAGE.test(img.fichier ?? "") || !existsSync(cheminImage)) erreur(slugFichier, "image.fichier introuvable : « bibliotheque/<fichier> » (photo du catalogue) ou fichier du dossier images/");
   if ((img.fichier ?? "").startsWith("bibliotheque/") && !CATALOGUE.some((i) => `bibliotheque/${i.fichier}` === img.fichier)) erreur(slugFichier, "photo absente de catalogue.json");
-  if (img.type === "photo" && !(img.fichier ?? "").startsWith("bibliotheque/")) erreur(slugFichier, "une photo doit venir de la bibliothèque (crédit et licence connus)");
+  // Une photo vient de la bibliothèque (avec crédit) ou est une création Garalib listée dans creations.json (sans crédit)
+  if (img.type === "photo" && !(img.fichier ?? "").startsWith("bibliotheque/") && !CREATIONS.some((c) => c.fichier === img.fichier))
+    erreur(slugFichier, "une photo doit venir de la bibliothèque ou de creations.json (photo créée sur un fond CC0 ou domaine public)");
   if (!texte(img.alt) || img.alt.length > 180) erreur(slugFichier, "image.alt obligatoire, 180 caractères au plus");
   if (!["illustration", "photo"].includes(img.type)) erreur(slugFichier, "image.type : illustration ou photo");
   if (erreurs.length > n) return null;

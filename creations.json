@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "images": [
+    {
+      "fichier": "devis-courroie.webp",
+      "alt": "Gros plan sur un devis de garage pour un kit de courroie de distribution, une pompe à eau et la main-d’œuvre.",
+      "devis": "2026-0187",
+      "fond": {
+        "fichier": "atelier-8c648401.webp",
+        "licence": "Domaine public",
+        "sourceUrl": "https://www.flickr.com/photos/23408922@N07/20693834991"
+      },
+      "creeLe": "2026-12-06"
+    },
+    {
+      "fichier": "devis-vidange.webp",
+      "alt": "Gros plan sur un devis de garage : vidange, filtre à huile, plaquettes de frein, main-d’œuvre et total TTC.",
+      "devis": "2026-0142",
+      "fond": {
+        "fichier": "atelier-8c648401.webp",
+        "licence": "Domaine public",
+        "sourceUrl": "https://www.flickr.com/photos/23408922@N07/20693834991"
+      },
+      "creeLe": "2026-12-06"
+    }
+  ]
+}

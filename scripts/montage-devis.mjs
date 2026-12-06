@@ -1,16 +1,19 @@
 #!/usr/bin/env node
 /*
- * Photos de devis de garage par montage : un devis FICTIF (« Garage de l'exemple », sans marque ni donnée
- * personnelle, adresse en 00000) posé sur une photo d'atelier de la bibliothèque, sous licence CC BY.
- * Le résultat garde la licence et le crédit de la photo de fond, avec la mention du montage.
+ * Photos de devis créées par Garalib : un devis FICTIF (« Garage de l'exemple », sans marque ni donnée
+ * personnelle, adresse en 00000) posé sur une photo de la bibliothèque.
+ * Règle : une photo créée n'affiche AUCUN crédit, donc le fond est obligatoirement en CC0 ou dans le domaine
+ * public (jamais CC BY ni CC BY-SA, qui imposent un crédit). Le résultat va dans images/ et dans creations.json
+ * (fond d'origine noté pour la traçabilité, jamais affiché).
  *   node scripts/montage-devis.mjs
  */
-import { readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import sharp from "sharp";
 
 const RACINE = new URL("..", import.meta.url).pathname;
 const CATALOGUE = join(RACINE, "catalogue.json");
+const CREATIONS = join(RACINE, "creations.json");
 
 const DEVIS = [
   {
@@ -72,64 +75,45 @@ function feuille(d) {
 </svg>`;
 }
 
-// fond (photo CC BY de la bibliothèque), devis, position, angle, texte alternatif
+// fond (photo CC0 ou domaine public de la bibliothèque), devis, nom du fichier créé, angle, texte alternatif
 const MONTAGES = [
-  ["pont-927b9cf9.webp", 0, 640, -6, "Devis de garage détaillé posé au premier plan, dans un atelier avec une voiture sur le pont élévateur."],
-  ["cric-6b5c10ca.webp", 1, 120, 5, "Devis de garage posé au sol à côté d’un cric rouge, d’une clé en croix et de pneus."],
-  ["outils-ed246019.webp", 1, 660, -4, "Devis de garage pour un changement de courroie de distribution, posé sur des clés et des douilles."],
-  ["moteur-874f35f9.webp", 0, 110, 7, "Devis de garage pour une vidange et des plaquettes de frein, devant un compartiment moteur ouvert."],
-  // Gros plan : la feuille remplit l'image (x = "gros-plan")
-  ["cric-6b5c10ca.webp", 0, "gros-plan", -4, "Gros plan sur un devis de garage : vidange, filtre à huile, plaquettes de frein, main-d’œuvre et total TTC."],
+  ["atelier-8c648401.webp", 0, "devis-vidange", -4, "Gros plan sur un devis de garage : vidange, filtre à huile, plaquettes de frein, main-d’œuvre et total TTC."],
+  ["atelier-8c648401.webp", 1, "devis-courroie", 3, "Gros plan sur un devis de garage pour un kit de courroie de distribution, une pompe à eau et la main-d’œuvre."],
 ];
+const SANS_CREDIT = ["CC0 1.0", "Domaine public"];
 
 // Lumière douce en haut à gauche et vignettage, pour un rendu de photo
 const LUMIERE = Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630"><defs><radialGradient id="v" cx="35%" cy="30%" r="85%"><stop offset="0%" stop-color="#fff8e7" stop-opacity="0.12"/><stop offset="60%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity="0.45"/></radialGradient></defs><rect width="1200" height="630" fill="url(#v)"/></svg>`);
 
 const catalogue = JSON.parse(readFileSync(CATALOGUE, "utf8"));
-for (const [i, [fond, numDevis, x, angle, alt]] of MONTAGES.entries()) {
+const creations = existsSync(CREATIONS) ? JSON.parse(readFileSync(CREATIONS, "utf8")) : { version: 1, images: [] };
+for (const [fond, numDevis, nom, angle, alt] of MONTAGES) {
   const source = catalogue.images.find((img) => img.fichier === fond);
-  if (!source || !source.licence.startsWith("CC BY ") || source.licence.startsWith("CC BY-SA")) throw new Error(`${fond} : fond absent ou pas en CC BY`);
-  const grosPlan = x === "gros-plan";
+  if (!source || !SANS_CREDIT.includes(source.licence)) throw new Error(`${fond} : fond absent ou soumis à crédit (${source?.licence}) : CC0 ou domaine public uniquement`);
   // Gros plan : feuille de 700 px de large, cadrée de l'en-tête au total TTC
-  const taille = grosPlan ? { width: 700 } : { height: 560 };
-  const papierEntier = await sharp(Buffer.from(feuille(DEVIS[numDevis]))).resize(taille).rotate(angle, { background: { r: 0, g: 0, b: 0, alpha: 0 } }).png().toBuffer();
-  const papier = grosPlan ? await sharp(papierEntier).extract({ left: 0, top: 40, width: (await sharp(papierEntier).metadata()).width, height: 760 }).png().toBuffer() : papierEntier;
-  const { width: lp, height: hp } = await sharp(papier).metadata();
-  const ombre = await sharp(papier).ensureAlpha().linear([0, 0, 0, grosPlan ? 0.6 : 0.55], [0, 0, 0, 0]).blur(grosPlan ? 22 : 14).png().toBuffer();
-  const [px, py] = grosPlan ? [240, -20] : [x, Math.round((630 - hp) / 2)];
-  const fichier = `devis-montage-${i + 1}.webp`;
-  const fondTraite = await sharp(join(RACINE, "bibliotheque", fond)).blur(grosPlan ? 6 : 2.5).modulate({ brightness: grosPlan ? 0.7 : 0.85 }).toBuffer();
-  // Le papier déborde du cadre en gros plan : on compose sur une toile agrandie, puis on recadre en 1200 × 630
+  const papierEntier = await sharp(Buffer.from(feuille(DEVIS[numDevis]))).resize({ width: 700 }).rotate(angle, { background: { r: 0, g: 0, b: 0, alpha: 0 } }).png().toBuffer();
+  const { width: le } = await sharp(papierEntier).metadata();
+  const papier = await sharp(papierEntier).extract({ left: 0, top: 40, width: le, height: 760 }).png().toBuffer();
+  const ombre = await sharp(papier).ensureAlpha().linear([0, 0, 0, 0.6], [0, 0, 0, 0]).blur(22).png().toBuffer();
+  const [px, py] = [240, -20];
+  const fichier = `${nom}.webp`;
+  const fondTraite = await sharp(join(RACINE, "bibliotheque", fond)).blur(6).modulate({ brightness: 0.7 }).toBuffer();
+  // Le papier déborde du cadre : on compose sur une toile agrandie, puis on recadre en 1200 × 630
   const marge = 200;
-  await sharp({ create: { width: 1200 + 2 * marge, height: 630 + 2 * marge, channels: 3, background: "#222" } })
+  const toile = await sharp({ create: { width: 1200 + 2 * marge, height: 630 + 2 * marge, channels: 3, background: "#222" } })
     .composite([
       { input: fondTraite, left: marge, top: marge },
-      { input: ombre, left: marge + px + (grosPlan ? 30 : 14), top: marge + py + (grosPlan ? 30 : 16) },
+      { input: ombre, left: marge + px + 30, top: marge + py + 30 },
       { input: papier, left: marge + px, top: marge + py },
     ])
     .png()
-    .toBuffer()
-    // Recadrage dans un second temps : sharp recadre avant de superposer dans une même chaîne
-    .then((toile) => sharp(toile).extract({ left: marge, top: marge, width: 1200, height: 630 }).png().toBuffer())
-    .then((b) => sharp(b).composite(grosPlan ? [{ input: LUMIERE, left: 0, top: 0 }] : []).webp({ quality: grosPlan ? 85 : 82 }).toFile(join(RACINE, "bibliotheque", fichier)));
-  const entree = {
-    fichier,
-    theme: "devis",
-    motsCles: ["devis", "facture", "garage", "budget", "réparation", "prix"],
-    titre: `Devis de garage fictif (montage sur « ${source.titre} »)`,
-    auteur: source.auteur,
-    ...(source.auteurUrl ? { auteurUrl: source.auteurUrl } : {}),
-    licence: source.licence,
-    licenceUrl: source.licenceUrl,
-    source: source.source,
-    sourceUrl: source.sourceUrl,
-    openverseId: null,
-    modification: "montage : devis fictif ajouté",
-    alt,
-    ajouteLe: new Date().toISOString().slice(0, 10),
-  };
-  catalogue.images = catalogue.images.filter((img) => img.fichier !== fichier).concat(entree);
-  console.log(`✓ ${fichier} (fond ${fond}, ${lp}×${hp})`);
+    .toBuffer();
+  // Recadrage dans un second temps : sharp recadre avant de superposer dans une même chaîne
+  const cadre = await sharp(toile).extract({ left: marge, top: marge, width: 1200, height: 630 }).png().toBuffer();
+  await sharp(cadre).composite([{ input: LUMIERE, left: 0, top: 0 }]).webp({ quality: 85 }).toFile(join(RACINE, "images", fichier));
+  const entree = { fichier, alt, devis: DEVIS[numDevis].numero, fond: { fichier: fond, licence: source.licence, sourceUrl: source.sourceUrl }, creeLe: new Date().toISOString().slice(0, 10) };
+  creations.images = creations.images.filter((img) => img.fichier !== fichier).concat(entree);
+  console.log(`✓ images/${fichier} (fond ${fond}, ${source.licence})`);
 }
-catalogue.images.sort((a, b) => a.fichier.localeCompare(b.fichier));
-writeFileSync(CATALOGUE, `${JSON.stringify(catalogue, null, 2)}\n`);
+creations.images.sort((a, b) => a.fichier.localeCompare(b.fichier));
+writeFileSync(CREATIONS, `${JSON.stringify(creations, null, 2)}\n`);

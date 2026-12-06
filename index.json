@@ -8,18 +8,9 @@
       "categorie": "Devis et factures",
       "publieLe": "2026-12-06T08:00:00+01:00",
       "image": {
-        "fichier": "bibliotheque/devis-montage-5.webp",
-        "alt": "Gros plan sur un devis de garage : vidange, filtre à huile, plaquettes de frein, main-d’œuvre et totaux.",
-        "type": "photo",
-        "credit": {
-          "auteur": "Ivan Radic",
-          "auteurUrl": "https://www.flickr.com/photos/26344495@N05",
-          "licence": "CC BY 2.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
-          "source": "flickr",
-          "sourceUrl": "https://www.flickr.com/photos/26344495@N05/49999201361",
-          "modification": "montage : devis fictif ajouté"
-        }
+        "fichier": "devis-vidange.webp",
+        "alt": "Gros plan sur un devis de garage : vidange, filtre à huile, plaquettes de frein, main-d’œuvre et total TTC.",
+        "type": "photo"
       },
       "tempsLecture": 4
     },

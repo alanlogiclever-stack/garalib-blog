@@ -2,6 +2,24 @@
   "version": 1,
   "images": [
     {
+      "fichier": "atelier-8c648401.webp",
+      "theme": "atelier",
+      "motsCles": [
+        "atelier",
+        "garage",
+        "outils"
+      ],
+      "titre": "Project 365 #230: 180815 Under The Hood",
+      "auteur": "comedy_nose",
+      "auteurUrl": "https://www.flickr.com/photos/23408922@N07",
+      "licence": "Domaine public",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "flickr",
+      "sourceUrl": "https://www.flickr.com/photos/23408922@N07/20693834991",
+      "openverseId": "8c648401-badd-4c49-ac7c-34532c780f0f",
+      "ajouteLe": "2026-12-06"
+    },
+    {
       "fichier": "bougie-4dc87b02.webp",
       "theme": "bougie",
       "motsCles": [
@@ -215,121 +233,6 @@
       "source": "flickr",
       "sourceUrl": "https://www.flickr.com/photos/26344495@N05/49999201361",
       "openverseId": "6b5c10ca-a4d8-42e1-b19f-bc258e12410d",
-      "ajouteLe": "2026-12-06"
-    },
-    {
-      "fichier": "devis-montage-1.webp",
-      "theme": "devis",
-      "motsCles": [
-        "devis",
-        "facture",
-        "garage",
-        "budget",
-        "réparation",
-        "prix"
-      ],
-      "titre": "Devis de garage fictif (montage sur « Close-up of car lift controls »)",
-      "auteur": "Ivan Radic",
-      "auteurUrl": "https://www.flickr.com/photos/26344495@N05",
-      "licence": "CC BY 2.0",
-      "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
-      "source": "flickr",
-      "sourceUrl": "https://www.flickr.com/photos/26344495@N05/51316529244",
-      "openverseId": null,
-      "modification": "montage : devis fictif ajouté",
-      "alt": "Devis de garage détaillé posé au premier plan, dans un atelier avec une voiture sur le pont élévateur.",
-      "ajouteLe": "2026-12-06"
-    },
-    {
-      "fichier": "devis-montage-2.webp",
-      "theme": "devis",
-      "motsCles": [
-        "devis",
-        "facture",
-        "garage",
-        "budget",
-        "réparation",
-        "prix"
-      ],
-      "titre": "Devis de garage fictif (montage sur « Car jack, 4-way lug wrench and tires. Changing out winter tires for summer tires »)",
-      "auteur": "Ivan Radic",
-      "auteurUrl": "https://www.flickr.com/photos/26344495@N05",
-      "licence": "CC BY 2.0",
-      "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
-      "source": "flickr",
-      "sourceUrl": "https://www.flickr.com/photos/26344495@N05/49999201361",
-      "openverseId": null,
-      "modification": "montage : devis fictif ajouté",
-      "alt": "Devis de garage posé au sol à côté d’un cric rouge, d’une clé en croix et de pneus.",
-      "ajouteLe": "2026-12-06"
-    },
-    {
-      "fichier": "devis-montage-3.webp",
-      "theme": "devis",
-      "motsCles": [
-        "devis",
-        "facture",
-        "garage",
-        "budget",
-        "réparation",
-        "prix"
-      ],
-      "titre": "Devis de garage fictif (montage sur « Wrenches »)",
-      "auteur": "LadyDragonflyCC - >;<",
-      "auteurUrl": "https://www.flickr.com/photos/19646481@N06",
-      "licence": "CC BY 2.0",
-      "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
-      "source": "flickr",
-      "sourceUrl": "https://www.flickr.com/photos/19646481@N06/4299545622",
-      "openverseId": null,
-      "modification": "montage : devis fictif ajouté",
-      "alt": "Devis de garage pour un changement de courroie de distribution, posé sur des clés et des douilles.",
-      "ajouteLe": "2026-12-06"
-    },
-    {
-      "fichier": "devis-montage-4.webp",
-      "theme": "devis",
-      "motsCles": [
-        "devis",
-        "facture",
-        "garage",
-        "budget",
-        "réparation",
-        "prix"
-      ],
-      "titre": "Devis de garage fictif (montage sur « Summer Project Car - Engine Bay »)",
-      "auteur": "bradleyolin",
-      "auteurUrl": "https://www.flickr.com/photos/30863942@N00",
-      "licence": "CC BY 2.0",
-      "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
-      "source": "flickr",
-      "sourceUrl": "https://www.flickr.com/photos/30863942@N00/533720157",
-      "openverseId": null,
-      "modification": "montage : devis fictif ajouté",
-      "alt": "Devis de garage pour une vidange et des plaquettes de frein, devant un compartiment moteur ouvert.",
-      "ajouteLe": "2026-12-06"
-    },
-    {
-      "fichier": "devis-montage-5.webp",
-      "theme": "devis",
-      "motsCles": [
-        "devis",
-        "facture",
-        "garage",
-        "budget",
-        "réparation",
-        "prix"
-      ],
-      "titre": "Devis de garage fictif (montage sur « Car jack, 4-way lug wrench and tires. Changing out winter tires for summer tires »)",
-      "auteur": "Ivan Radic",
-      "auteurUrl": "https://www.flickr.com/photos/26344495@N05",
-      "licence": "CC BY 2.0",
-      "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
-      "source": "flickr",
-      "sourceUrl": "https://www.flickr.com/photos/26344495@N05/49999201361",
-      "openverseId": null,
-      "modification": "montage : devis fictif ajouté",
-      "alt": "Gros plan sur un devis de garage : vidange, filtre à huile, plaquettes de frein, main-d’œuvre et total TTC.",
       "ajouteLe": "2026-12-06"
     },
     {
