@@ -78,26 +78,40 @@ const MONTAGES = [
   ["cric-6b5c10ca.webp", 1, 120, 5, "Devis de garage posé au sol à côté d’un cric rouge, d’une clé en croix et de pneus."],
   ["outils-ed246019.webp", 1, 660, -4, "Devis de garage pour un changement de courroie de distribution, posé sur des clés et des douilles."],
   ["moteur-874f35f9.webp", 0, 110, 7, "Devis de garage pour une vidange et des plaquettes de frein, devant un compartiment moteur ouvert."],
+  // Gros plan : la feuille remplit l'image (x = "gros-plan")
+  ["cric-6b5c10ca.webp", 0, "gros-plan", -4, "Gros plan sur un devis de garage : vidange, filtre à huile, plaquettes de frein, main-d’œuvre et total TTC."],
 ];
+
+// Lumière douce en haut à gauche et vignettage, pour un rendu de photo
+const LUMIERE = Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630"><defs><radialGradient id="v" cx="35%" cy="30%" r="85%"><stop offset="0%" stop-color="#fff8e7" stop-opacity="0.12"/><stop offset="60%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity="0.45"/></radialGradient></defs><rect width="1200" height="630" fill="url(#v)"/></svg>`);
 
 const catalogue = JSON.parse(readFileSync(CATALOGUE, "utf8"));
 for (const [i, [fond, numDevis, x, angle, alt]] of MONTAGES.entries()) {
   const source = catalogue.images.find((img) => img.fichier === fond);
   if (!source || !source.licence.startsWith("CC BY ") || source.licence.startsWith("CC BY-SA")) throw new Error(`${fond} : fond absent ou pas en CC BY`);
-  const papier = await sharp(Buffer.from(feuille(DEVIS[numDevis]))).resize({ height: 560 }).rotate(angle, { background: { r: 0, g: 0, b: 0, alpha: 0 } }).png().toBuffer();
+  const grosPlan = x === "gros-plan";
+  // Gros plan : feuille de 700 px de large, cadrée de l'en-tête au total TTC
+  const taille = grosPlan ? { width: 700 } : { height: 560 };
+  const papierEntier = await sharp(Buffer.from(feuille(DEVIS[numDevis]))).resize(taille).rotate(angle, { background: { r: 0, g: 0, b: 0, alpha: 0 } }).png().toBuffer();
+  const papier = grosPlan ? await sharp(papierEntier).extract({ left: 0, top: 40, width: (await sharp(papierEntier).metadata()).width, height: 760 }).png().toBuffer() : papierEntier;
   const { width: lp, height: hp } = await sharp(papier).metadata();
-  const ombre = await sharp(papier).ensureAlpha().linear([0, 0, 0, 0.55], [0, 0, 0, 0]).blur(14).png().toBuffer();
-  const y = Math.round((630 - hp) / 2);
+  const ombre = await sharp(papier).ensureAlpha().linear([0, 0, 0, grosPlan ? 0.6 : 0.55], [0, 0, 0, 0]).blur(grosPlan ? 22 : 14).png().toBuffer();
+  const [px, py] = grosPlan ? [240, -20] : [x, Math.round((630 - hp) / 2)];
   const fichier = `devis-montage-${i + 1}.webp`;
-  await sharp(join(RACINE, "bibliotheque", fond))
-    .blur(2.5)
-    .modulate({ brightness: 0.85 })
+  const fondTraite = await sharp(join(RACINE, "bibliotheque", fond)).blur(grosPlan ? 6 : 2.5).modulate({ brightness: grosPlan ? 0.7 : 0.85 }).toBuffer();
+  // Le papier déborde du cadre en gros plan : on compose sur une toile agrandie, puis on recadre en 1200 × 630
+  const marge = 200;
+  await sharp({ create: { width: 1200 + 2 * marge, height: 630 + 2 * marge, channels: 3, background: "#222" } })
     .composite([
-      { input: ombre, left: Math.max(0, x + 14), top: Math.max(0, y + 16) },
-      { input: papier, left: x, top: y },
+      { input: fondTraite, left: marge, top: marge },
+      { input: ombre, left: marge + px + (grosPlan ? 30 : 14), top: marge + py + (grosPlan ? 30 : 16) },
+      { input: papier, left: marge + px, top: marge + py },
     ])
-    .webp({ quality: 82 })
-    .toFile(join(RACINE, "bibliotheque", fichier));
+    .png()
+    .toBuffer()
+    // Recadrage dans un second temps : sharp recadre avant de superposer dans une même chaîne
+    .then((toile) => sharp(toile).extract({ left: marge, top: marge, width: 1200, height: 630 }).png().toBuffer())
+    .then((b) => sharp(b).composite(grosPlan ? [{ input: LUMIERE, left: 0, top: 0 }] : []).webp({ quality: grosPlan ? 85 : 82 }).toFile(join(RACINE, "bibliotheque", fichier)));
   const entree = {
     fichier,
     theme: "devis",
