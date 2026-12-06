@@ -21,7 +21,7 @@ Pour retirer un article : supprimer son fichier, relancer le script, pousser.
 | `categorie` | Entretien, Pannes et voyants, Devis et factures, Contrôle technique, Pneus et freins, Budget, Réglementation, Pour les garages |
 | `motCle` | la recherche visée |
 | `publieLe` / `misAJourLe` | ISO avec fuseau, ex. `2026-12-08T08:00:00+01:00` |
-| `image` | `{ fichier, alt, type }` ; `type` = `illustration` (SVG dans la charte) ou `photo` (webp/jpg) ; 1200 × 630 |
+| `image` | `{ fichier, alt, type }` : `bibliotheque/<fichier>` et `photo` (de préférence), ou `images/<slug>.svg` et `illustration` ; 1200 × 630 |
 | `resume` | la réponse directe, 2 ou 3 phrases |
 | `sections` | 4 au moins : `{ titre, paragraphes[], liste? }`, titres sous forme de questions |
 | `aRetenir` | 3 points au moins |
@@ -31,6 +31,16 @@ Pour retirer un article : supprimer son fichier, relancer le script, pousser.
 **Longueur : 900 à 1 200 mots** (résumé, sections, « À retenir » et FAQ), contrôlée par le script et par GitHub Actions.
 
 Texte brut uniquement (pas de HTML ni de Markdown) : le site l'affiche tel quel.
+
+## Bibliothèque d'images libres
+
+`bibliotheque/` contient des photos liées à la voiture, au garage et à l'entretien, sous licence CC0, domaine public, CC BY ou CC BY-SA, trouvées par [Openverse](https://openverse.org) (Wikimedia exclu), recadrées en 1200 × 630 (WebP). `catalogue.json` garde pour chacune l'auteur, la licence, la source et des mots-clés ; le crédit est affiché sous la photo sur le site.
+
+- `npm install` puis `node scripts/images.mjs trouver frein plaquettes` : chercher dans la bibliothèque ;
+- `node scripts/images.mjs chercher "brake pads" 12` : nouveaux candidats dans `.candidats/` (planche de vignettes à contrôler) ;
+- `node scripts/images.mjs ajouter <fichier>…` : ajouter les candidats retenus.
+
+Refusées : personnes reconnaissables, plaques lisibles, logos et marques, noms d'entreprises réelles, scènes sans rapport.
 
 ## Charte des illustrations
 

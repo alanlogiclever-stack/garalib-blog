@@ -6,9 +6,9 @@
   "motCle": "quand faire la vidange",
   "publieLe": "2026-12-06T08:00:00+01:00",
   "image": {
-    "fichier": "quand-faire-la-vidange.svg",
-    "alt": "Illustration : bidon d’huile moteur versant une goutte, à côté d’un compteur kilométrique et d’un calendrier.",
-    "type": "illustration"
+    "fichier": "bibliotheque/huile-ab8d365e.webp",
+    "alt": "Compartiment moteur d’une voiture, avec la poignée jaune de la jauge à huile au premier plan.",
+    "type": "photo"
   },
   "resume": "La vidange se fait à l’intervalle prévu par le constructeur, indiqué dans le carnet d’entretien : selon le moteur, c’est le plus souvent entre 10 000 et 30 000 km, et au moins une fois tous les un à deux ans, même en roulant peu. Le premier des deux seuils atteint, kilomètres ou temps, déclenche la vidange.",
   "sections": [

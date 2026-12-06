@@ -6,9 +6,9 @@
   "motCle": "que vérifier avant le contrôle technique",
   "publieLe": "2026-12-06T08:00:00+01:00",
   "image": {
-    "fichier": "que-verifier-avant-le-controle-technique.svg",
-    "alt": "Illustration : voiture vue de face avec une liste de contrôle cochée, un phare allumé et un pneu.",
-    "type": "illustration"
+    "fichier": "bibliotheque/pneu-9e6df6df.webp",
+    "alt": "Gros plan sur la bande de roulement d’un pneu de voiture, avec ses rainures et ses lamelles.",
+    "type": "photo"
   },
   "resume": "Avant le contrôle technique, vérifiez l’éclairage, les pneus, les essuie-glaces et le lave-glace, les rétroviseurs, les ceintures, le klaxon, les plaques et l’absence de voyant de défaut au tableau de bord. Ces points simples évitent une partie des contre-visites. Pour les freins, la direction ou la pollution, un passage au garage avant le contrôle peut être utile.",
   "sections": [
@@ -99,6 +99,9 @@
     }
   ],
   "sources": [
-    { "titre": "Service-Public : contrôle technique d’une voiture (catégorie M1)", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2878" }
+    {
+      "titre": "Service-Public : contrôle technique d’une voiture (catégorie M1)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2878"
+    }
   ]
 }

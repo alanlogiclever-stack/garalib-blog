@@ -8,9 +8,17 @@
       "categorie": "Devis et factures",
       "publieLe": "2026-12-06T08:00:00+01:00",
       "image": {
-        "fichier": "comment-lire-un-devis-de-garage.svg",
-        "alt": "Illustration : devis de garage détaillé avec des lignes de main-d’œuvre et de pièces, une loupe et une clé plate.",
-        "type": "illustration"
+        "fichier": "bibliotheque/cric-19a538f7.webp",
+        "alt": "Outils d’atelier posés au sol devant des pneus : cric rouge, gants, clé en croix et gonfleur à manomètre.",
+        "type": "photo",
+        "credit": {
+          "auteur": "Ivan Radic",
+          "auteurUrl": "https://www.flickr.com/photos/26344495@N05",
+          "licence": "CC BY 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "source": "flickr",
+          "sourceUrl": "https://www.flickr.com/photos/26344495@N05/49964221066"
+        }
       },
       "tempsLecture": 4
     },
@@ -21,9 +29,17 @@
       "categorie": "Entretien",
       "publieLe": "2026-12-06T08:00:00+01:00",
       "image": {
-        "fichier": "quand-faire-la-vidange.svg",
-        "alt": "Illustration : bidon d’huile moteur versant une goutte, à côté d’un compteur kilométrique et d’un calendrier.",
-        "type": "illustration"
+        "fichier": "bibliotheque/huile-ab8d365e.webp",
+        "alt": "Compartiment moteur d’une voiture, avec la poignée jaune de la jauge à huile au premier plan.",
+        "type": "photo",
+        "credit": {
+          "auteur": "TireZoo",
+          "auteurUrl": "https://www.flickr.com/photos/48722259@N02",
+          "licence": "CC BY 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "source": "flickr",
+          "sourceUrl": "https://www.flickr.com/photos/48722259@N02/5641085400"
+        }
       },
       "tempsLecture": 5
     },
@@ -34,9 +50,17 @@
       "categorie": "Contrôle technique",
       "publieLe": "2026-12-06T08:00:00+01:00",
       "image": {
-        "fichier": "que-verifier-avant-le-controle-technique.svg",
-        "alt": "Illustration : voiture vue de face avec une liste de contrôle cochée, un phare allumé et un pneu.",
-        "type": "illustration"
+        "fichier": "bibliotheque/pneu-9e6df6df.webp",
+        "alt": "Gros plan sur la bande de roulement d’un pneu de voiture, avec ses rainures et ses lamelles.",
+        "type": "photo",
+        "credit": {
+          "auteur": "TireZoo",
+          "auteurUrl": "https://www.flickr.com/photos/48722259@N02",
+          "licence": "CC BY 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "source": "flickr",
+          "sourceUrl": "https://www.flickr.com/photos/48722259@N02/5690529503"
+        }
       },
       "tempsLecture": 4
     }

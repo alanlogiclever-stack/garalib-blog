@@ -27,13 +27,18 @@ Format : voir `README.md` (champs, catégories). Règles :
 - Garalib est cité **au plus une ou deux fois**, naturellement (ex. dans une réponse de FAQ), jamais comme une publicité.
 - Texte brut uniquement : ni HTML ni Markdown dans les champs. Apostrophes typographiques (’) et espaces normales.
 
-## 3. Illustrer
+## 3. Illustrer : la bibliothèque d'images libres d'abord
 
-Chaque article a **une image** qui illustre son titre, au format **1200 × 630**, enregistrée dans `images/<slug>.svg` (ou `.webp` / `.jpg` pour une photo).
+Chaque article a **une image** qui illustre son titre, liée à la voiture, au garage ou à l'entretien. Ordre de préférence :
 
-- **Illustration** (par défaut) : SVG dessiné à la main dans la charte Garalib, style plat, sans dégradé ni texte long, lisible en vignette. Couleurs : fond `#F0FDFA`, formes `#CCFBF1`, canard `#0F766E` / `#115E59`, nuit `#0F172A`, turquoise `#5EEAD4`, accent jaune `#FACC15` avec parcimonie. Inspire-toi des SVG existants. **Jamais** de `<script>`, de lien externe, de police téléchargée ni d'image intégrée.
-- **Photo réaliste** : seulement si un service de génération d'images est configuré (variable ou consigne ajoutée ici). Jamais de photo trouvée sur Internet. Jamais de logo de marque, de plaque d'immatriculation lisible ni de personne reconnaissable.
-- `image.alt` décrit l'image en une phrase (180 caractères au plus).
+1. **Une photo de la bibliothèque** (`bibliotheque/` + `catalogue.json`). Lance `npm install` une fois, puis `node scripts/images.mjs trouver <mot> [<mot>…]` (mots-clés français : vidange, frein, pneu, voyant, batterie…) : les images les moins utilisées sortent en premier. **Ouvre l'image et regarde-la** avant de la choisir : elle doit vraiment illustrer le sujet. Évite une image déjà utilisée par un autre article.
+   Dans l'article : `"image": { "fichier": "bibliotheque/<fichier>", "alt": "<description de ce que montre vraiment la photo>", "type": "photo" }`. Le crédit (auteur, licence, source) est ajouté automatiquement par `scripts/verifier.mjs` et affiché sous la photo.
+2. **Sinon, une nouvelle photo libre** : `node scripts/images.mjs chercher "<requête en anglais>" 12` (Openverse, sans Wikimedia, licences CC0, domaine public, CC BY et CC BY-SA uniquement), **regarde la planche** dans `.candidats/`, puis `node scripts/images.mjs ajouter <fichier>` pour chaque image retenue. Profites-en pour ajouter 3 à 5 bonnes images du même thème : la bibliothèque s'enrichit à chaque passage.
+3. **En dernier recours, une illustration** SVG 1200 × 630 dessinée dans la charte (fond `#F0FDFA`, formes `#CCFBF1`, canard `#0F766E` / `#115E59`, nuit `#0F172A`, turquoise `#5EEAD4`), dans `images/<slug>.svg`, `"type": "illustration"`. Jamais de `<script>`, de lien externe ni d'image intégrée.
+
+**Refuse toute image** montrant : une personne reconnaissable, une plaque d'immatriculation lisible, un logo ou un nom de marque lisible (voiture, pièces, outils, enseigne), le nom d'une entreprise réelle, un véhicule militaire ou de police, un accident ou une scène choquante, ou sans rapport avec l'automobile. Jamais de photo prise ailleurs que par ce script (pas de banque d'images, pas de recherche Google). Jamais d'image générée qui imite une photo réelle.
+
+`image.alt` décrit ce que montre réellement l'image, en une phrase (180 caractères au plus).
 
 ## 4. Contrôle de cohérence (bloquant)
 
@@ -66,7 +71,7 @@ Pas de contradiction avec un article existant (même délai, même règle). Si u
 
 ## Interdits
 
-Inventer un chiffre, une étude, un témoignage, un avis ou une source ; copier un texte existant ; dénigrer un garage, une marque ou un concurrent ; citer une marque de voiture ou de pièces en mal ; promettre un prix ; donner un avis juridique personnalisé ; modifier autre chose que `articles/`, `images/`, `index.json` et `CALENDRIER.md` ; toucher au dépôt `Garalib` (lecture seule).
+Inventer un chiffre, une étude, un témoignage, un avis ou une source ; copier un texte existant ; dénigrer un garage, une marque ou un concurrent ; citer une marque de voiture ou de pièces en mal ; promettre un prix ; donner un avis juridique personnalisé ; modifier autre chose que `articles/`, `images/`, `bibliotheque/`, `catalogue.json`, `index.json` et `CALENDRIER.md` ; toucher au dépôt `Garalib` (lecture seule).
 
 ## Compte rendu
 

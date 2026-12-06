@@ -14,7 +14,8 @@ const MOTS_MAX = 1200;
 const CATEGORIES = ["Entretien", "Pannes et voyants", "Devis et factures", "Contrôle technique", "Pneus et freins", "Budget", "Réglementation", "Pour les garages"];
 const SLUG = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const DATE = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(Z|[+-]\d{2}:\d{2})$/;
-const IMAGE = /^[a-z0-9-]+\.(svg|webp|jpg|png)$/;
+const IMAGE = /^(bibliotheque\/)?[a-z0-9-]+\.(svg|webp|jpg|png)$/;
+const CATALOGUE = existsSync(join(RACINE, "catalogue.json")) ? JSON.parse(readFileSync(join(RACINE, "catalogue.json"), "utf8")).images : [];
 
 const erreurs = [];
 const erreur = (slug, message) => erreurs.push(`${slug} : ${message}`);
@@ -53,7 +54,10 @@ function verifier(fichier) {
   if (!Array.isArray(a.faq) || a.faq.length < 2 || !a.faq.every((f) => texte(f.q) && texte(f.r))) erreur(slugFichier, "FAQ : 2 questions au moins");
   if (!Array.isArray(a.sources) || !a.sources.every((s) => texte(s.titre) && /^https:\/\//.test(s.url ?? ""))) erreur(slugFichier, "sources : liste de { titre, url en https }");
   const img = a.image ?? {};
-  if (!IMAGE.test(img.fichier ?? "") || !existsSync(join(RACINE, "images", img.fichier ?? "-"))) erreur(slugFichier, "image.fichier absent du dossier images/ (svg, webp, jpg ou png)");
+  const cheminImage = (img.fichier ?? "").startsWith("bibliotheque/") ? join(RACINE, img.fichier) : join(RACINE, "images", img.fichier ?? "-");
+  if (!IMAGE.test(img.fichier ?? "") || !existsSync(cheminImage)) erreur(slugFichier, "image.fichier introuvable : « bibliotheque/<fichier> » (photo du catalogue) ou fichier du dossier images/");
+  if ((img.fichier ?? "").startsWith("bibliotheque/") && !CATALOGUE.some((i) => `bibliotheque/${i.fichier}` === img.fichier)) erreur(slugFichier, "photo absente de catalogue.json");
+  if (img.type === "photo" && !(img.fichier ?? "").startsWith("bibliotheque/")) erreur(slugFichier, "une photo doit venir de la bibliothèque (crédit et licence connus)");
   if (!texte(img.alt) || img.alt.length > 180) erreur(slugFichier, "image.alt obligatoire, 180 caractères au plus");
   if (!["illustration", "photo"].includes(img.type)) erreur(slugFichier, "image.type : illustration ou photo");
   if (erreurs.length > n) return null;
@@ -76,12 +80,20 @@ if (erreurs.length) {
   process.exit(1);
 }
 
+// Crédit des photos de la bibliothèque (obligatoire pour CC BY et CC BY-SA), repris du catalogue
+function avecCredit(image) {
+  const photo = CATALOGUE.find((i) => `bibliotheque/${i.fichier}` === image.fichier);
+  if (!photo) return image;
+  const { auteur, auteurUrl, licence, licenceUrl, source, sourceUrl } = photo;
+  return { ...image, credit: { auteur, ...(auteurUrl ? { auteurUrl } : {}), licence, licenceUrl, source, sourceUrl } };
+}
+
 // Index lu par le site : du plus récent au plus ancien, articles programmés compris (le site masque ceux à venir)
 const index = {
   version: 1,
   articles: articles
     .sort((x, y) => Date.parse(y.publieLe) - Date.parse(x.publieLe))
-    .map(({ slug, titre, description, categorie, publieLe, misAJourLe, image, mots }) => ({ slug, titre, description, categorie, publieLe, ...(misAJourLe ? { misAJourLe } : {}), image, tempsLecture: Math.max(1, Math.round(mots / 220)) })),
+    .map(({ slug, titre, description, categorie, publieLe, misAJourLe, image, mots }) => ({ slug, titre, description, categorie, publieLe, ...(misAJourLe ? { misAJourLe } : {}), image: avecCredit(image), tempsLecture: Math.max(1, Math.round(mots / 220)) })),
 };
 const contenu = `${JSON.stringify(index, null, 2)}\n`;
 const chemin = join(RACINE, "index.json");

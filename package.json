@@ -1,0 +1,12 @@
+{
+  "name": "garalib-blog",
+  "private": true,
+  "type": "module",
+  "description": "Contenu du blog garalib.fr : articles, images et bibliothèque d'images libres",
+  "scripts": {
+    "verifier": "node scripts/verifier.mjs"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.5"
+  }
+}
