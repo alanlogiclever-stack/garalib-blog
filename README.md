@@ -27,6 +27,7 @@ Pour retirer un article : supprimer son fichier, relancer le script, pousser.
 | `aRetenir` | 3 points au moins |
 | `faq` | 2 questions au moins : `{ q, r }` |
 | `sources` | `{ titre, url }` officielles (Service-Public, DGCCRF, Légifrance…) |
+| `auteur` | facultatif : `{ nom, fonction?, url? }`, une vraie personne de l'équipe Garalib qui signe l'article (jamais un nom inventé) ; absent : « l'équipe Garalib » |
 
 **Longueur : 900 à 1 200 mots** (sections, « À retenir » et FAQ ; pas « En bref »), contrôlée par le script et par GitHub Actions.
 

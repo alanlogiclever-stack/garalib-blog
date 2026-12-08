@@ -5,6 +5,7 @@
   "categorie": "Entretien",
   "motCle": "quand faire la vidange",
   "publieLe": "2026-12-06T08:00:00+01:00",
+  "misAJourLe": "2026-12-08T20:00:00+01:00",
   "image": {
     "fichier": "bibliotheque/atelier-8c648401.webp",
     "alt": "Compartiment moteur d’une voiture, avec au premier plan le bouchon de remplissage d’huile.",
@@ -101,5 +102,18 @@
       "r": "Prenez rendez-vous rapidement, sans paniquer : un léger dépassement n’abîme pas le moteur du jour au lendemain. Réserver sur Garalib est gratuit pour les conducteurs (voir [nos questions fréquentes](/questions)). En attendant, vérifiez le niveau d’huile et évitez les longs trajets à vive allure."
     }
   ],
-  "sources": []
+  "sources": [
+    {
+      "titre": "DGCCRF : véhicule automobile, l’ordre de réparation (affichage des taux horaires et des forfaits)",
+      "url": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques-et-les-faq/vehicule-automobile-lordre-de-reparation-decrit-la-nature"
+    },
+    {
+      "titre": "DGCCRF : achat d’un véhicule neuf, garantie et carnet d’entretien",
+      "url": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/achat-dun-vehicule-neuf-quelles-sont-les-obligations-du-vendeur"
+    },
+    {
+      "titre": "Ministère de la Transition écologique : huiles usagées, des déchets dangereux",
+      "url": "https://www.ecologie.gouv.fr/politiques-publiques/huiles-minerales-synthetiques"
+    }
+  ]
 }
