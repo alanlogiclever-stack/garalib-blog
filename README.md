@@ -53,9 +53,9 @@ Refusées : personnes reconnaissables, plaques lisibles, logos et marques, noms 
 
 Fond `#F0FDFA`, formes `#CCFBF1`, canard `#0F766E` / `#115E59`, nuit `#0F172A`, turquoise `#5EEAD4`. Style plat, sans dégradé, lisible en vignette.
 
-## En pause jusqu'à la mise en production du site de présentation
+## En service
 
-Le rédacteur automatique (tâche cloud « Rédacteur blog Garalib ») et les messages WhatsApp (workflow « Messages WhatsApp du blog ») sont **désactivés**. Ils seront réactivés le jour où le site de présentation et le blog passeront en production.
+Le site de présentation et le blog sont en production depuis le 10 décembre 2026 : le rédacteur automatique (tâche cloud « Rédacteur blog Garalib ») et les messages WhatsApp (workflow « Messages WhatsApp du blog ») sont actifs.
 
 ## Messages WhatsApp
 
