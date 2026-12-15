@@ -1,13 +1,12 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-15",
   "statut": "echec",
   "sujet": "Voyant moteur orange allumé : que faire ?",
-  "raison": "L’article est rédigé et passe le contrôle technique, mais il n’a pas pu être vérifié sur les sites officiels : le réseau de la session de rédaction bloque service-public.gouv.fr, legifrance.gouv.fr et securite-routiere.gouv.fr. Sans cette vérification, les consignes interdisent de publier. Il faut autoriser ces sites dans les réglages réseau de l’environnement cloud du rédacteur.",
+  "raison": "Aucun article n’a pu être publié : le réseau de la session de rédaction bloque toujours les sites officiels (service-public.gouv.fr, legifrance.gouv.fr, securite-routiere.gouv.fr, economie.gouv.fr, ecologie.gouv.fr), comme le 11 décembre. Sans vérification des règles et des sources, les consignes interdisent de publier. Il faut autoriser ces domaines (et api.openverse.org) dans les réglages réseau de l’environnement cloud du rédacteur.",
   "erreurs": [
-    "Source injoignable : https://www.service-public.gouv.fr/particuliers/vosdroits/F2878 (accès refusé par le réseau de la session, erreur 403)",
-    "Règle non vérifiée sur une source officielle : voyant de défaut allumé relevé au contrôle technique (legifrance.gouv.fr bloqué aussi)",
-    "securite-routiere.gouv.fr bloqué : impossible de vérifier ce que signifient les couleurs des voyants",
-    "api.openverse.org bloqué : impossible de chercher une photo montrant le voyant moteur (photo de tableau de bord CC0 retenue par défaut)",
-    "Contrôle technique (scripts/verifier.mjs) : réussi, 1021 mots ; cohérence avec le site Garalib et avec les articles existants : réussie"
+    "Source injoignable : https://www.service-public.gouv.fr/particuliers/vosdroits/F2878 (refusé par le réseau de la session, erreur 403)",
+    "legifrance.gouv.fr, securite-routiere.gouv.fr, economie.gouv.fr et ecologie.gouv.fr refusés par le réseau de la session (erreur 403)",
+    "Règles du sujet impossibles à vérifier sur une source officielle (voyants, contrôle technique)",
+    "api.openverse.org refusé : impossible de chercher une nouvelle photo"
   ]
 }
