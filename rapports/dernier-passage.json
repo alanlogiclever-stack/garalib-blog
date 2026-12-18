@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-18",
   "statut": "echec",
   "sujet": "Voyant moteur orange allumé : que faire ?",
-  "raison": "Aucun article n’a pu être publié : le réseau de la session de rédaction bloque toujours les sites officiels (service-public.gouv.fr, legifrance.gouv.fr, securite-routiere.gouv.fr, economie.gouv.fr, ecologie.gouv.fr), comme le 11 décembre. Sans vérification des règles et des sources, les consignes interdisent de publier. Il faut autoriser ces domaines (et api.openverse.org) dans les réglages réseau de l’environnement cloud du rédacteur.",
+  "raison": "Aucun article n’a pu être publié, pour la troisième fois de suite (11, 15 et 18 décembre) : le réseau de la session de rédaction bloque toujours les sites officiels et Openverse. Sans vérification des règles et des sources, les consignes interdisent de publier. Il faut autoriser ces domaines dans les réglages réseau de l’environnement cloud du rédacteur.",
   "erreurs": [
     "Source injoignable : https://www.service-public.gouv.fr/particuliers/vosdroits/F2878 (refusé par le réseau de la session, erreur 403)",
     "legifrance.gouv.fr, securite-routiere.gouv.fr, economie.gouv.fr et ecologie.gouv.fr refusés par le réseau de la session (erreur 403)",
