@@ -2,6 +2,26 @@
   "version": 1,
   "articles": [
     {
+      "slug": "voyant-moteur-orange-allume",
+      "titre": "Voyant moteur orange allumé : que faire ?",
+      "description": "Voyant moteur orange fixe ou clignotant : ce qu’il signale, quand s’arrêter, quand passer au garage et pourquoi ne pas attendre le contrôle technique.",
+      "categorie": "Pannes et voyants",
+      "publieLe": "2026-12-24T08:00:00+01:00",
+      "image": {
+        "fichier": "bibliotheque/compteur-7fe87c7b.webp",
+        "alt": "Tableau de bord de voiture en gros plan, avec le compteur de vitesse et le compte-tours éclairés.",
+        "type": "photo",
+        "credit": {
+          "auteur": "Auteur inconnu",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source": "rawpixel",
+          "sourceUrl": "https://www.rawpixel.com/image/5927136/photo-image-lights-public-domain-interior"
+        }
+      },
+      "tempsLecture": 5
+    },
+    {
       "slug": "comment-lire-un-devis-de-garage",
       "titre": "Devis de garage : ce qu’il doit contenir",
       "description": "Main-d’œuvre, pièces, TVA, validité : ce qu’un devis de garage doit contenir et les points à vérifier avant de dire oui.",

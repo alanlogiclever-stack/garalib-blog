@@ -1,0 +1,112 @@
+{
+  "slug": "voyant-moteur-orange-allume",
+  "titre": "Voyant moteur orange allumé : que faire ?",
+  "description": "Voyant moteur orange fixe ou clignotant : ce qu’il signale, quand s’arrêter, quand passer au garage et pourquoi ne pas attendre le contrôle technique.",
+  "categorie": "Pannes et voyants",
+  "motCle": "voyant moteur orange allumé",
+  "publieLe": "2026-12-24T08:00:00+01:00",
+  "image": {
+    "fichier": "bibliotheque/compteur-7fe87c7b.webp",
+    "alt": "Tableau de bord de voiture en gros plan, avec le compteur de vitesse et le compte-tours éclairés.",
+    "type": "photo"
+  },
+  "enBref": [
+    "Un voyant moteur orange fixe signale un défaut à faire diagnostiquer rapidement, sans danger immédiat dans la plupart des cas.",
+    "S’il clignote ou si la voiture perd de la puissance, roulez doucement et arrêtez-vous dès que vous pouvez le faire en sécurité.",
+    "Ce voyant concerne le plus souvent la gestion du moteur et le système antipollution, comme une sonde ou une bougie.",
+    "Seule une lecture des codes défaut avec un outil de diagnostic permet de connaître la vraie cause de l’alerte.",
+    "Faites réparer le défaut avant le contrôle technique et demandez un devis écrit avant les travaux."
+  ],
+  "sections": [
+    {
+      "titre": "Que signifie le voyant moteur orange ?",
+      "paragraphes": [
+        "Le voyant moteur orange, souvent dessiné comme la silhouette d’un moteur, s’allume quand l’électronique de la voiture détecte un défaut dans la gestion du moteur ou dans le système antipollution. On l’appelle aussi voyant de dépollution ou voyant d’autodiagnostic. Son nom et son dessin exacts figurent dans la notice de votre véhicule : prenez l’habitude de la consulter.",
+        "Sur le tableau de bord, la couleur donne le niveau d’urgence. Un voyant orange signale en général une anomalie à traiter sans trop tarder. Un voyant rouge demande le plus souvent de s’arrêter dès que possible. Au démarrage, il est normal que de nombreux voyants s’allument quelques secondes, puis s’éteignent : c’est un test.",
+        "Ce qui doit vous alerter, c’est un voyant qui reste allumé une fois le moteur lancé, ou qui s’allume en roulant."
+      ]
+    },
+    {
+      "titre": "Voyant fixe ou clignotant : quelle différence ?",
+      "paragraphes": [
+        "La façon dont le voyant s’allume compte autant que sa couleur. Les constructeurs distinguent souvent deux cas, décrits dans la notice :"
+      ],
+      "liste": [
+        "voyant fixe : un défaut a été enregistré, mais la voiture peut en général continuer à rouler normalement jusqu’au garage, sans attendre des semaines ;",
+        "voyant clignotant : sur beaucoup de voitures, il signale des ratés d’allumage importants, qui peuvent abîmer le catalyseur ; réduisez l’allure et arrêtez-vous dès que possible en sécurité ;",
+        "voiture qui perd de la puissance : le moteur peut passer en mode dégradé pour se protéger ; roulez doucement et consultez un professionnel rapidement ;",
+        "voyant orange accompagné d’un voyant rouge, d’une fumée, d’une odeur de brûlé ou d’un bruit anormal : arrêtez-vous dès que possible et coupez le moteur."
+      ]
+    },
+    {
+      "titre": "Que faire tout de suite quand il s’allume ?",
+      "paragraphes": [
+        "Gardez votre calme et observez la voiture. Le comportement du moteur vous dira plus que le voyant seul :"
+      ],
+      "liste": [
+        "regardez si le voyant est fixe ou clignotant, et si d’autres voyants sont allumés ;",
+        "notez si le moteur tremble, cale, manque de puissance ou fait un bruit nouveau ;",
+        "en cas de doute, arrêtez-vous dans un endroit sûr, allumez les feux de détresse et consultez la notice ;",
+        "si un voyant rouge s’ajoute, ne repartez pas et faites appel à une assistance ou à un dépanneur ;",
+        "si tout semble normal, roulez avec souplesse et prenez rendez-vous au garage dans les jours qui suivent."
+      ]
+    },
+    {
+      "titre": "Quelles sont les causes les plus fréquentes ?",
+      "paragraphes": [
+        "Les causes possibles sont nombreuses, de la plus anodine à la plus sérieuse. Parmi les plus courantes, on trouve en général une sonde ou un capteur défaillant, comme la sonde lambda qui mesure l’oxygène dans les gaz d’échappement, des bougies ou des bobines d’allumage usées, une vanne EGR encrassée, ou encore un filtre à particules qui se colmate sur un moteur diesel.",
+        "Parfois, la cause est très simple, comme un bouchon de réservoir mal fermé sur certains modèles. Un entretien en retard peut aussi jouer : [une vidange faite à temps](/blog/quand-faire-la-vidange) et des filtres changés selon le carnet limitent le risque d’encrassement.",
+        "Impossible pourtant de deviner la cause à l’œil nu. Le même voyant peut s’allumer pour des dizaines de défauts différents, d’où l’importance du diagnostic."
+      ]
+    },
+    {
+      "titre": "Comment le garage trouve-t-il la panne ?",
+      "paragraphes": [
+        "Le garage branche un outil de diagnostic sur la prise prévue à cet effet, en général sous le volant. L’outil lit les codes défaut enregistrés par le calculateur du moteur. Ces codes orientent la recherche, mais le mécanicien doit ensuite vérifier la pièce en cause : un code indique où chercher, pas toujours quelle pièce remplacer.",
+        "Méfiez-vous des solutions qui se contentent d’effacer le code. Le voyant s’éteint, mais si le défaut n’est pas réparé, il se rallume tôt ou tard. Avant d’accepter des travaux, demandez un devis écrit détaillé et vérifiez-le avec notre guide pour [lire un devis de garage](/blog/comment-lire-un-devis-de-garage).",
+        "Le prix de la réparation dépend entièrement de la cause trouvée. Le diagnostic lui-même est souvent facturé à part : demandez son prix avant de le lancer."
+      ]
+    },
+    {
+      "titre": "Peut-on passer le contrôle technique avec ce voyant ?",
+      "paragraphes": [
+        "Le contrôle technique vérifie notamment le freinage, l’éclairage, les équipements électriques et la pollution émise par la voiture. Or le voyant moteur orange signale souvent un défaut de la gestion du moteur ou du système antipollution. Ne prenez pas de risque : faites réparer le défaut avant le rendez-vous, comme nous le conseillons dans notre liste des [vérifications à faire avant le contrôle technique](/blog/que-verifier-avant-le-controle-technique).",
+        "Si le résultat est défavorable pour une défaillance majeure ou critique, une contre-visite doit être passée dans les deux mois qui suivent le contrôle, après réparation. En cas de défaillance critique, la validité du contrôle est limitée au jour même : faites réparer sans attendre."
+      ]
+    },
+    {
+      "titre": "Pourquoi ne faut-il pas attendre pour réparer ?",
+      "paragraphes": [
+        "Un voyant orange ignoré peut coûter cher. Un défaut d’allumage qui dure peut endommager le catalyseur, une pièce coûteuse, et une sonde défaillante peut faire grimper la consommation de carburant. Tant que le voyant reste allumé, un nouveau défaut peut aussi passer inaperçu, puisque le voyant est déjà là.",
+        "Le plus simple est de prendre rendez-vous rapidement. Vous pouvez [comparer les garages près de chez vous](/conducteurs), avec la distance, les prochains créneaux libres et un prix indicatif par prestation, puis réserver en ligne."
+      ]
+    }
+  ],
+  "aRetenir": [
+    "Orange fixe : défaut à faire diagnostiquer rapidement, la voiture roule en général normalement.",
+    "Orange clignotant ou perte de puissance : roulez doucement et arrêtez-vous dès que possible en sécurité.",
+    "Un voyant rouge, une fumée ou une odeur de brûlé en plus : arrêtez-vous et coupez le moteur.",
+    "Seul un diagnostic permet de connaître la cause ; effacer le code ne répare rien.",
+    "Faites réparer avant le contrôle technique et demandez toujours un devis écrit."
+  ],
+  "faq": [
+    {
+      "q": "Le voyant moteur s’est éteint tout seul : faut-il quand même consulter ?",
+      "r": "Oui, c’est conseillé. Le défaut reste en général enregistré dans la mémoire du calculateur, et un problème intermittent peut revenir. Signalez-le à votre garage lors de votre prochain passage, ou plus tôt si le voyant se rallume."
+    },
+    {
+      "q": "Puis-je montrer le voyant à mon garage avant de venir ?",
+      "r": "Oui, prenez une photo du tableau de bord avec le voyant allumé. Sur Garalib, la messagerie permet d’envoyer une question et la photo d’un voyant à votre garage. Les réponses aux autres questions sont dans [nos questions fréquentes](/questions)."
+    },
+    {
+      "q": "Peut-on faire un long trajet avec le voyant moteur allumé ?",
+      "r": "Ce n’est pas recommandé. Même si la voiture semble rouler normalement, faites d’abord lire les codes défaut par un professionnel. Le défaut peut s’aggraver en route, loin de votre garage habituel. Avant de partir, [trouvez un garage près de chez vous](/conducteurs) qui a un créneau libre."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Service-Public : contrôle technique d’une voiture (catégorie M1)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2878"
+    }
+  ]
+}

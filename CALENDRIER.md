@@ -6,7 +6,6 @@ Le rédacteur prend le premier sujet « à faire », puis le passe en « publié
 
 | Sujet (titre de travail) | Recherche visée | Catégorie |
 |---|---|---|
-| Voyant moteur orange allumé : que faire ? | voyant moteur orange allumé | Pannes et voyants |
 | Plaquettes de frein : quand les changer ? | quand changer plaquettes de frein | Pneus et freins |
 | Courroie de distribution : quand la changer ? | changement courroie de distribution | Entretien |
 | Prix d’une vidange : de quoi dépend le tarif ? | prix vidange | Budget |
@@ -27,6 +26,7 @@ Le rédacteur prend le premier sujet « à faire », puis le passe en « publié
 
 | Sujet | Publié le |
 |---|---|
+| Voyant moteur orange allumé : que faire ? | 24/12/2026 |
 | Vidange : tous les combien de km et de mois ? | 06/12/2026 |
 | Devis de garage : ce qu’il doit contenir | 06/12/2026 |
 | Contrôle technique : les points à vérifier avant | 06/12/2026 |
