@@ -2,6 +2,27 @@
   "version": 1,
   "articles": [
     {
+      "slug": "quand-changer-plaquettes-de-frein",
+      "titre": "Plaquettes de frein : quand faut-il les changer ?",
+      "description": "Bruit, voyant, pédale qui change : les signes qui montrent qu’il est temps de changer vos plaquettes de frein, et pourquoi il ne faut pas attendre.",
+      "categorie": "Pneus et freins",
+      "publieLe": "2026-12-28T08:00:00+01:00",
+      "image": {
+        "fichier": "bibliotheque/brake-disc-caliper-bc6936e8.webp",
+        "alt": "Roue de voiture démontée laissant voir le disque de frein, l’étrier et le moyeu, sous un véhicule levé sur un sol pavé.",
+        "type": "photo",
+        "credit": {
+          "auteur": "Stephen Dumba",
+          "auteurUrl": "http://restlessteacher.com",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source": "wordpress",
+          "sourceUrl": "https://wordpress.org/photos/photo/34869495e5/"
+        }
+      },
+      "tempsLecture": 5
+    },
+    {
       "slug": "voyant-moteur-orange-allume",
       "titre": "Voyant moteur orange allumé : que faire ?",
       "description": "Voyant moteur orange fixe ou clignotant : ce qu’il signale, quand s’arrêter, quand passer au garage et pourquoi ne pas attendre le contrôle technique.",

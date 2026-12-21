@@ -58,6 +58,28 @@
       "ajouteLe": "2026-12-06"
     },
     {
+      "fichier": "brake-disc-caliper-bc6936e8.webp",
+      "theme": "brake-disc-caliper",
+      "motsCles": [
+        "brake",
+        "disc",
+        "caliper",
+        "frein",
+        "disque",
+        "étrier",
+        "plaquettes"
+      ],
+      "titre": "A close-up view of a vehicle’s brake system, featuring a rusted brake disc and caliper.",
+      "auteur": "Stephen Dumba",
+      "auteurUrl": "http://restlessteacher.com",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "wordpress",
+      "sourceUrl": "https://wordpress.org/photos/photo/34869495e5/",
+      "openverseId": "bc6936e8-57d1-40e2-bc1f-53b3fab9b260",
+      "ajouteLe": "2026-12-21"
+    },
+    {
       "fichier": "cles-a05ad2ac.webp",
       "theme": "cles",
       "motsCles": [
