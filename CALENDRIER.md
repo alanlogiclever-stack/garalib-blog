@@ -6,7 +6,6 @@ Le rédacteur prend le premier sujet « à faire », puis le passe en « publié
 
 | Sujet (titre de travail) | Recherche visée | Catégorie |
 |---|---|---|
-| Courroie de distribution : quand la changer ? | changement courroie de distribution | Entretien |
 | Prix d’une vidange : de quoi dépend le tarif ? | prix vidange | Budget |
 | Pneus : comment lire le témoin d’usure ? | témoin d’usure pneu | Pneus et freins |
 | Révision ou vidange : quelle différence ? | différence révision vidange | Entretien |
@@ -25,6 +24,7 @@ Le rédacteur prend le premier sujet « à faire », puis le passe en « publié
 
 | Sujet | Publié le |
 |---|---|
+| Courroie de distribution : quand la changer ? | 31/12/2026 |
 | Plaquettes de frein : quand faut-il les changer ? | 28/12/2026 |
 | Voyant moteur orange allumé : que faire ? | 24/12/2026 |
 | Vidange : tous les combien de km et de mois ? | 06/12/2026 |

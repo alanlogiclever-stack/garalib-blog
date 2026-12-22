@@ -2,6 +2,19 @@
   "version": 1,
   "articles": [
     {
+      "slug": "quand-changer-courroie-de-distribution",
+      "titre": "Courroie de distribution : quand la changer ?",
+      "description": "Kilomètres, années, signes d’usure, kit complet : comment savoir quand changer la courroie de distribution, et pourquoi il ne faut jamais la laisser casser.",
+      "categorie": "Entretien",
+      "publieLe": "2026-12-31T08:00:00+01:00",
+      "image": {
+        "fichier": "devis-courroie.webp",
+        "alt": "Gros plan sur un devis de garage pour un kit de courroie de distribution, une pompe à eau et la main-d’œuvre.",
+        "type": "photo"
+      },
+      "tempsLecture": 5
+    },
+    {
       "slug": "quand-changer-plaquettes-de-frein",
       "titre": "Plaquettes de frein : quand faut-il les changer ?",
       "description": "Bruit, voyant, pédale qui change : les signes qui montrent qu’il est temps de changer vos plaquettes de frein, et pourquoi il ne faut pas attendre.",
