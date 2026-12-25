@@ -2,6 +2,27 @@
   "version": 1,
   "articles": [
     {
+      "slug": "prix-vidange-de-quoi-depend-le-tarif",
+      "titre": "Prix d’une vidange : de quoi dépend le tarif ?",
+      "description": "Huile, filtre, main-d’œuvre, forfait : ce qui fait varier le prix d’une vidange, ce que le garage doit afficher et comment comparer sans mauvaise surprise.",
+      "categorie": "Budget",
+      "publieLe": "2027-01-04T08:00:00+01:00",
+      "image": {
+        "fichier": "bibliotheque/filtre-1e180102.webp",
+        "alt": "Gros plan sur la face d’un filtre à huile neuf, avec son joint en caoutchouc et ses orifices de passage de l’huile.",
+        "type": "photo",
+        "credit": {
+          "auteur": "Razor512",
+          "auteurUrl": "https://www.flickr.com/photos/13144581@N00",
+          "licence": "CC BY 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "source": "flickr",
+          "sourceUrl": "https://www.flickr.com/photos/13144581@N00/2652562115"
+        }
+      },
+      "tempsLecture": 5
+    },
+    {
       "slug": "quand-changer-courroie-de-distribution",
       "titre": "Courroie de distribution : quand la changer ?",
       "description": "Kilomètres, années, signes d’usure, kit complet : comment savoir quand changer la courroie de distribution, et pourquoi il ne faut jamais la laisser casser.",

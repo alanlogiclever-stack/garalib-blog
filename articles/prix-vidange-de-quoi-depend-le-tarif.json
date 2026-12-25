@@ -1,0 +1,116 @@
+{
+  "slug": "prix-vidange-de-quoi-depend-le-tarif",
+  "titre": "Prix d’une vidange : de quoi dépend le tarif ?",
+  "description": "Huile, filtre, main-d’œuvre, forfait : ce qui fait varier le prix d’une vidange, ce que le garage doit afficher et comment comparer sans mauvaise surprise.",
+  "categorie": "Budget",
+  "motCle": "prix vidange",
+  "publieLe": "2027-01-04T08:00:00+01:00",
+  "image": {
+    "fichier": "bibliotheque/filtre-1e180102.webp",
+    "alt": "Gros plan sur la face d’un filtre à huile neuf, avec son joint en caoutchouc et ses orifices de passage de l’huile.",
+    "type": "photo"
+  },
+  "enBref": [
+    "Le prix d’une vidange dépend surtout de l’huile, du filtre et de la main-d’œuvre.",
+    "Deux voitures peuvent donc payer des montants très différents pour une vidange qui porte le même nom.",
+    "La quantité et la norme d’huile exigées par votre moteur sont indiquées dans le carnet d’entretien.",
+    "Le garage doit afficher ses prix toutes taxes comprises à l’entrée de l’atelier et à l’accueil.",
+    "Pour comparer deux garages, vérifiez ce que chaque forfait comprend plutôt que le seul prix affiché."
+  ],
+  "sections": [
+    {
+      "titre": "Qu’est-ce qui compose le prix d’une vidange ?",
+      "paragraphes": [
+        "Une vidange semble être une opération simple : on vide l’huile usagée du moteur et on la remplace par une huile neuve. Pourtant, son prix peut varier nettement d’une voiture à l’autre et d’un garage à l’autre. La raison est simple : le montant final additionne plusieurs éléments, qui ne sont pas les mêmes pour tous les moteurs.",
+        "Sur une facture de vidange, on retrouve en général :"
+      ],
+      "liste": [
+        "l’huile moteur, facturée au litre ou incluse dans un forfait ;",
+        "le filtre à huile, remplacé le plus souvent à chaque vidange ;",
+        "le joint ou le bouchon de vidange, quand il doit être changé ;",
+        "la main-d’œuvre, au temps passé ou comprise dans le forfait ;",
+        "parfois, d’autres filtres (air, habitacle, carburant) ou des contrôles, si la vidange est couplée à une révision."
+      ]
+    },
+    {
+      "titre": "Pourquoi le prix de l’huile varie-t-il autant ?",
+      "paragraphes": [
+        "L’huile représente souvent une bonne part de la facture. Deux critères font varier son coût : la quantité et la qualité. La contenance du circuit d’huile dépend de la taille et de la conception du moteur : un petit moteur de citadine en demande moins qu’un gros moteur de SUV ou d’utilitaire.",
+        "La qualité compte encore davantage. Chaque constructeur impose une viscosité et une norme précises, indiquées dans le carnet d’entretien. Beaucoup de moteurs récents exigent une huile de synthèse répondant à une norme particulière, en général plus chère qu’une huile courante. Utiliser une huile qui ne respecte pas cette norme pour économiser quelques euros est une mauvaise idée : le moteur risque d’être moins bien protégé, et l’entretien peut ne plus être conforme aux préconisations.",
+        "Avant de demander un prix, notez donc la norme d’huile et la contenance indiquées dans votre carnet : vous pourrez comparer les offres à huile équivalente."
+      ]
+    },
+    {
+      "titre": "Forfait ou main-d’œuvre : comment se calcule le tarif ?",
+      "paragraphes": [
+        "Beaucoup de garages proposent la vidange au forfait : un prix global, pour un type de véhicule, qui comprend une quantité d’huile, le filtre et la main-d’œuvre. C’est pratique, mais le contenu d’un forfait varie d’un garage à l’autre. Certains forfaits prévoient une quantité d’huile limitée et facturent les litres supplémentaires à part ; d’autres n’incluent pas le filtre ou ne comprennent qu’une huile d’entrée de gamme.",
+        "D’autres garages facturent la vidange au détail : l’huile au litre, le filtre au prix de la pièce et la main-d’œuvre selon leur taux horaire. Le temps de travail dépend du véhicule : sur certains modèles, il faut déposer un cache sous le moteur ou accéder à un filtre peu accessible, ce qui allonge l’intervention.",
+        "Dans les deux cas, demandez ce qui est compris. Si la vidange est faite avec une [révision complète](/blog/quand-faire-la-vidange), le prix inclut d’autres opérations prévues par le constructeur : il ne peut pas se comparer directement à celui d’une vidange seule."
+      ]
+    },
+    {
+      "titre": "Que doit afficher le garage avant l’intervention ?",
+      "paragraphes": [
+        "Les garages qui assurent l’entretien et la réparation des véhicules doivent afficher les prix qu’ils pratiquent, toutes taxes comprises. Cet affichage doit être placé à l’entrée de l’atelier ou du garage et à l’accueil, de manière lisible et visible pour les clients. Vous pouvez donc connaître le prix d’une prestation courante comme la vidange avant de confier votre voiture.",
+        "Lorsque le prix ne peut pas être calculé à l’avance, le professionnel doit fournir, si vous le demandez, le mode de calcul ou un devis suffisamment détaillé. S’il fait payer ce devis, il doit vous prévenir avant de l’établir. Le garagiste n’est pas obligé d’établir un devis, mais il est conseillé de rédiger un ordre de réparation avant l’intervention, avec une estimation du coût.",
+        "Après le passage, le garage remet une facture pour toute somme supérieure à 25 €, ou si vous la demandez. Elle indique notamment le kilométrage, le détail de chaque prestation avec le prix des pièces ou la quantité de produits utilisés, la nature des pièces et les totaux hors taxes et TTC. Pour savoir lire ces lignes, consultez notre guide [pour comprendre un devis de garage](/blog/comment-lire-un-devis-de-garage)."
+      ]
+    },
+    {
+      "titre": "Comment comparer les prix sans mauvaise surprise ?",
+      "paragraphes": [
+        "Pour comparer des vidanges entre elles, il faut comparer ce qui est comparable. Posez les mêmes questions à chaque garage :"
+      ],
+      "liste": [
+        "quelle huile est utilisée, et respecte-t-elle la norme de votre carnet d’entretien ?",
+        "combien de litres sont compris, et à quel prix sont facturés les litres en plus ?",
+        "le filtre à huile et le joint de vidange sont-ils inclus ?",
+        "la remise à zéro de l’indicateur d’entretien est-elle faite ?",
+        "le prix annoncé est-il bien toutes taxes comprises ?"
+      ]
+    },
+    {
+      "titre": "Faut-il choisir la vidange la moins chère ?",
+      "paragraphes": [
+        "Pas forcément. Le bon prix est celui d’une vidange faite avec l’huile et le filtre prévus par le constructeur, au moment prévu. Une huile inadaptée ou une vidange repoussée trop longtemps peuvent coûter bien plus cher qu’elles ne font économiser, car l’usure du moteur s’accélère. En cas de doute sur le moteur, par exemple si [le voyant moteur reste allumé](/blog/voyant-moteur-orange-allume), parlez-en au garage lors du rendez-vous.",
+        "Pendant la vidange, le garage peut aussi signaler une autre pièce à remplacer, comme des [plaquettes de frein usées](/blog/quand-changer-plaquettes-de-frein). Demandez alors un devis écrit et ne donnez votre accord qu’après l’avoir lu. Pour tout ce qui touche aux freins, aux pneus ou à la direction, suivez l’avis d’un professionnel et ne repoussez pas l’intervention.",
+        "Enfin, une vidange au garage comprend la prise en charge de l’huile usagée. C’est un déchet dangereux, dont le rejet dans l’environnement est interdit : si vous faites la vidange vous-même, rapportez toujours l’huile dans une déchetterie ou un point de collecte qui l’accepte."
+      ]
+    }
+  ],
+  "aRetenir": [
+    "Le prix d’une vidange additionne l’huile, le filtre et la main-d’œuvre : il varie selon le moteur et le garage.",
+    "Respectez la norme et la quantité d’huile indiquées dans le carnet d’entretien, même pour économiser.",
+    "Le garage doit afficher ses prix TTC à l’entrée de l’atelier et à l’accueil.",
+    "Comparez le contenu des forfaits, pas seulement le montant affiché.",
+    "Gardez la facture : elle détaille les produits utilisés et prouve que l’entretien a été fait."
+  ],
+  "faq": [
+    {
+      "q": "Le prix affiché en ligne pour une vidange est-il définitif ?",
+      "r": "Pas toujours. Sur Garalib, les garages indiquent un prix indicatif et une durée pour chaque prestation, ce qui permet de [comparer les garages près de chez vous](/conducteurs). Le prix reste indicatif : si le garage découvre autre chose à faire, il peut vous proposer un devis, que vous restez libre d’accepter ou non."
+    },
+    {
+      "q": "Une vidange coûte-t-elle plus cher sur une voiture diesel ?",
+      "r": "Pas nécessairement. Le prix dépend surtout de la quantité d’huile, de la norme exigée et du temps de travail, qui varient d’un moteur à l’autre, essence ou diesel. Le carnet d’entretien de votre voiture indique ce qui s’applique à votre moteur."
+    },
+    {
+      "q": "Dois-je payer quelque chose pour réserver ma vidange en ligne ?",
+      "r": "Non : la réservation sur Garalib est gratuite pour les conducteurs, et vous réglez la prestation directement à votre garage. Les détails sont dans [nos questions fréquentes](/questions)."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Service-Public Entreprendre : réparateur d’automobiles, affichage des prix, facture et ordre de réparation",
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F39056"
+    },
+    {
+      "titre": "Service-Public : affichage des prix, règles à respecter (mode de calcul, devis payant)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34344"
+    },
+    {
+      "titre": "Ministère de la Transition écologique : huiles usagées, des déchets dangereux",
+      "url": "https://www.ecologie.gouv.fr/politiques-publiques/huiles-minerales-synthetiques"
+    }
+  ]
+}
