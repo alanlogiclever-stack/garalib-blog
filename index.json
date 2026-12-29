@@ -2,6 +2,28 @@
   "version": 1,
   "articles": [
     {
+      "slug": "temoin-usure-pneu-comment-le-lire",
+      "titre": "Pneus : comment lire le témoin d’usure ?",
+      "description": "Petites bosses dans les rainures, limite de 1,6 mm, repère sur le flanc : comment trouver et lire le témoin d’usure de vos pneus, et quand les changer.",
+      "categorie": "Pneus et freins",
+      "publieLe": "2027-01-07T08:00:00+01:00",
+      "image": {
+        "fichier": "bibliotheque/tire-tread-0ea008bb.webp",
+        "alt": "Roue de voiture vue de près, avec un pneu dont les rainures et les sculptures de la bande de roulement sont bien visibles, monté sur une jante blanche.",
+        "type": "photo",
+        "credit": {
+          "auteur": "Dennis S. Hurd",
+          "auteurUrl": "https://www.flickr.com/photos/43296902@N00",
+          "licence": "CC0 1.0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source": "flickr",
+          "sourceUrl": "https://www.flickr.com/photos/43296902@N00/2405379809",
+          "modification": "Recadrée en 1200 × 630, emblème du cache-moyeu flouté"
+        }
+      },
+      "tempsLecture": 5
+    },
+    {
       "slug": "prix-vidange-de-quoi-depend-le-tarif",
       "titre": "Prix d’une vidange : de quoi dépend le tarif ?",
       "description": "Huile, filtre, main-d’œuvre, forfait : ce qui fait varier le prix d’une vidange, ce que le garage doit afficher et comment comparer sans mauvaise surprise.",

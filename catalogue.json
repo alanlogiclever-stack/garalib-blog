@@ -1518,6 +1518,27 @@
       "ajouteLe": "2026-12-06"
     },
     {
+      "fichier": "tire-tread-0ea008bb.webp",
+      "theme": "pneu",
+      "motsCles": [
+        "pneu",
+        "usure",
+        "bande de roulement",
+        "témoin d’usure",
+        "roue"
+      ],
+      "titre": "2008_04_11",
+      "auteur": "Dennis S. Hurd",
+      "auteurUrl": "https://www.flickr.com/photos/43296902@N00",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "flickr",
+      "sourceUrl": "https://www.flickr.com/photos/43296902@N00/2405379809",
+      "openverseId": "0ea008bb-af4f-4ecb-a038-be544f0480d6",
+      "ajouteLe": "2026-12-29",
+      "modification": "Recadrée en 1200 × 630, emblème du cache-moyeu flouté"
+    },
+    {
       "fichier": "vidange-8caf4e31.webp",
       "theme": "vidange",
       "motsCles": [

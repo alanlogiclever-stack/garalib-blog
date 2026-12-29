@@ -6,7 +6,6 @@ Le rédacteur prend le premier sujet « à faire », puis le passe en « publié
 
 | Sujet (titre de travail) | Recherche visée | Catégorie |
 |---|---|---|
-| Pneus : comment lire le témoin d’usure ? | témoin d’usure pneu | Pneus et freins |
 | Révision ou vidange : quelle différence ? | différence révision vidange | Entretien |
 | Batterie de voiture : signes de fin de vie | batterie voiture faible symptômes | Pannes et voyants |
 | Pneus hiver : quelles règles en montagne ? | pneus hiver obligatoire | Réglementation |
@@ -23,6 +22,7 @@ Le rédacteur prend le premier sujet « à faire », puis le passe en « publié
 
 | Sujet | Publié le |
 |---|---|
+| Pneus : comment lire le témoin d’usure ? | 07/01/2027 |
 | Prix d’une vidange : de quoi dépend le tarif ? | 04/01/2027 |
 | Courroie de distribution : quand la changer ? | 31/12/2026 |
 | Plaquettes de frein : quand faut-il les changer ? | 28/12/2026 |
