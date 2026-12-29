@@ -127,7 +127,8 @@ function avecCredit(image) {
   const photo = CATALOGUE.find((i) => `bibliotheque/${i.fichier}` === image.fichier);
   if (!photo) return image;
   const { auteur, auteurUrl, licence, licenceUrl, source, sourceUrl, modification } = photo;
-  return { ...image, credit: { auteur, ...(auteurUrl ? { auteurUrl } : {}), licence, licenceUrl, source, sourceUrl, ...(modification ? { modification } : {}) } };
+  // Le site refuse tout article dont un lien du crédit n'est pas en https : un lien auteur en http est laissé de côté
+  return { ...image, credit: { auteur, ...(/^https:\/\/[^\s"<>]+$/.test(auteurUrl ?? "") ? { auteurUrl } : {}), licence, licenceUrl, source, sourceUrl, ...(modification ? { modification } : {}) } };
 }
 
 // Index lu par le site : du plus récent au plus ancien, articles programmés compris (le site masque ceux à venir)
