@@ -1,0 +1,113 @@
+{
+  "slug": "revision-ou-vidange-quelle-difference",
+  "titre": "Révision ou vidange : quelle différence ?",
+  "description": "Vidange seule ou révision complète : ce que comprend chaque entretien, quand faire l’un ou l’autre et comment savoir ce que votre voiture demande vraiment.",
+  "categorie": "Entretien",
+  "motCle": "différence révision vidange",
+  "publieLe": "2027-01-04T08:00:00+01:00",
+  "image": {
+    "fichier": "bibliotheque/car-engine-40cbb2d5.webp",
+    "alt": "Compartiment moteur d’une voiture ancienne vu de dessus, avec le boîtier du filtre à air, les réservoirs de liquide et les durites.",
+    "type": "photo"
+  },
+  "enBref": [
+    "La vidange remplace l’huile moteur et son filtre, alors que la révision suit tout le programme d’entretien du constructeur.",
+    "Une révision comprend souvent une vidange, mais une vidange seule ne remplace jamais une révision complète.",
+    "Le carnet d’entretien indique à quel kilométrage ou à quelle date chaque opération doit être faite.",
+    "La révision ajoute des contrôles et des remplacements comme les filtres, les liquides, les freins ou les pneus.",
+    "Gardez toutes les factures, car elles prouvent que l’entretien de la voiture a été suivi."
+  ],
+  "sections": [
+    {
+      "titre": "Qu’est-ce qu’une vidange ?",
+      "paragraphes": [
+        "La vidange est une opération précise : le garage vide l’huile usagée du moteur, remplace en général le filtre à huile, puis remet une huile neuve de la norme et dans la quantité prévues par le constructeur. Selon les modèles, il change aussi le joint ou le bouchon de vidange, et remet à zéro l’indicateur d’entretien du tableau de bord.",
+        "Son but est simple : garder un moteur bien lubrifié. Avec le temps et les kilomètres, l’huile s’use, se charge d’impuretés et protège moins bien les pièces en mouvement. Pour savoir à quel rythme la faire, lisez notre article sur [le bon intervalle de vidange, en kilomètres et en mois](/blog/quand-faire-la-vidange).",
+        "Une vidange est rapide, souvent moins d’une heure, et c’est l’entretien le plus courant. Mais elle ne concerne que l’huile et son filtre : elle ne dit rien de l’état des freins, des pneus ou des autres liquides."
+      ]
+    },
+    {
+      "titre": "Que comprend une révision ?",
+      "paragraphes": [
+        "La révision, c’est l’entretien périodique prévu par le constructeur. Elle reprend la vidange et y ajoute une série de contrôles et de remplacements, dont la liste change selon la voiture et selon l’échéance atteinte. Le carnet d’entretien, ou l’application du constructeur, précise ce qui doit être fait à chaque étape.",
+        "Le plus souvent, une révision comprend :"
+      ],
+      "liste": [
+        "la vidange et le remplacement du filtre à huile ;",
+        "selon l’échéance, le remplacement d’autres filtres : filtre à air, filtre d’habitacle, filtre à carburant ;",
+        "le contrôle des niveaux : liquide de frein, liquide de refroidissement, lave-glace, direction assistée s’il y en a ;",
+        "le contrôle des freins, des pneus et de leur pression, des amortisseurs et de l’éclairage ;",
+        "le contrôle de la batterie, des courroies et des essuie-glaces ;",
+        "aux échéances prévues, des opérations plus lourdes, comme le remplacement des bougies ou du liquide de frein ;",
+        "la lecture des éventuels défauts enregistrés par l’électronique et la mise à jour du carnet ou de l’historique d’entretien."
+      ]
+    },
+    {
+      "titre": "Quelle est la vraie différence entre les deux ?",
+      "paragraphes": [
+        "La vidange est une opération ; la révision est un programme. Une révision contient presque toujours une vidange, mais l’inverse n’est pas vrai : faire seulement la vidange quand le carnet prévoit une révision laisse de côté des contrôles et des pièces qui s’usent aussi.",
+        "La différence se voit sur le temps passé et sur la facture. Une révision demande plus de main-d’œuvre et, selon l’échéance, davantage de pièces. Elle coûte donc en général plus cher qu’une vidange seule : les deux prix ne se comparent pas directement. Pour comprendre ce qui fait varier le montant d’une vidange, lisez notre guide sur [le prix d’une vidange et ce qu’il comprend](/blog/prix-vidange-de-quoi-depend-le-tarif).",
+        "Certaines échéances du carnet sont plus importantes que d’autres. C’est le cas, sur les moteurs qui en ont une, du remplacement de [la courroie de distribution](/blog/quand-changer-courroie-de-distribution), prévu à un kilométrage ou à un âge précis : une simple vidange ne s’en occupe pas."
+      ]
+    },
+    {
+      "titre": "Quand faire une révision plutôt qu’une vidange ?",
+      "paragraphes": [
+        "Il n’existe pas de règle unique : c’est le programme d’entretien de votre voiture qui décide. Certains constructeurs prévoient une vidange seule entre deux révisions ; d’autres font de chaque passage une révision, plus ou moins complète selon le kilométrage. Chaque échéance est fixée en kilomètres et en durée : le premier seuil atteint s’applique.",
+        "Sur beaucoup de voitures, l’indicateur d’entretien du tableau de bord annonce la prochaine échéance. Au moment de prendre rendez-vous, indiquez le kilométrage et l’âge du véhicule, et demandez au garage de suivre le programme du constructeur : il saura si c’est une vidange ou une révision qui est due.",
+        "Une révision quelques semaines avant [le contrôle technique](/blog/que-verifier-avant-le-controle-technique) est aussi une bonne idée. Le contrôle technique n’est pas un entretien : il vérifie l’état de la voiture, mais ne remplace rien. Pour une voiture de tourisme, le premier a lieu dans les six mois avant ses 4 ans, puis tous les 2 ans."
+      ]
+    },
+    {
+      "titre": "Comment savoir ce que le garage a vraiment fait ?",
+      "paragraphes": [
+        "Avant l’intervention, demandez ce qui est prévu. Le garage doit afficher ses prix toutes taxes comprises, à l’entrée de l’atelier et à l’accueil. Il n’est pas obligé d’établir un devis, mais il est conseillé de rédiger un ordre de réparation avec une estimation du coût. Si le garage découvre une pièce usée pendant la révision, demandez un devis écrit et ne donnez votre accord qu’après l’avoir lu.",
+        "Après le passage, le garage remet une facture pour toute somme supérieure à 25 €, ou si vous la demandez. Elle indique notamment le kilométrage au compteur, le détail de chaque prestation avec le prix des pièces ou la quantité de produits utilisés, la nature des pièces et les totaux hors taxes et TTC. C’est elle qui permet de savoir si vous avez eu une vidange seule ou une révision complète.",
+        "Gardez ces factures avec le carnet d’entretien : elles prouvent que l’entretien a été suivi, ce qui compte en cas de souci couvert par une garantie et au moment de revendre la voiture."
+      ]
+    },
+    {
+      "titre": "Peut-on se contenter de vidanges ?",
+      "paragraphes": [
+        "C’est tentant pour réduire la facture, mais c’est un mauvais calcul. Des freins usés, un liquide de frein trop ancien, un pneu abîmé ou une courroie fatiguée ne se voient pas forcément au volant. La révision sert justement à les repérer avant qu’ils ne posent un problème de sécurité ou ne provoquent une panne plus chère.",
+        "Entre deux entretiens, restez attentif. Un bruit au freinage, une pédale de frein qui change, un voyant rouge allumé ou une voiture qui tire d’un côté imposent de consulter un professionnel sans attendre la prochaine révision. Si le voyant de pression d’huile s’allume, arrêtez-vous dès que possible en sécurité et coupez le moteur.",
+        "Enfin, si vous faites vous-même une vidange, ne jetez jamais l’huile usagée : c’est un déchet dangereux dont le rejet dans l’environnement est interdit. Rapportez-la dans une déchetterie ou un point de collecte qui l’accepte."
+      ]
+    }
+  ],
+  "aRetenir": [
+    "La vidange remplace l’huile et son filtre ; la révision suit tout le programme d’entretien du constructeur.",
+    "Le carnet d’entretien indique, en kilomètres et en durée, si c’est une vidange ou une révision qui est due.",
+    "Une révision coûte en général plus cher, car elle comprend plus de contrôles et de pièces : comparez à contenu égal.",
+    "Freins, pneus, voyant rouge : consultez un professionnel sans attendre la prochaine révision.",
+    "Gardez toutes les factures d’entretien avec le carnet de la voiture."
+  ],
+  "faq": [
+    {
+      "q": "Une révision peut-elle être faite ailleurs qu’en concession ?",
+      "r": "Oui, un garage indépendant peut faire la révision : demandez-lui de suivre le programme du constructeur, avec des pièces et une huile adaptées. Si votre voiture est encore sous garantie, lisez-en les conditions et gardez les factures. Vous pouvez [comparer les garages près de chez vous](/conducteurs), avec un prix indicatif et une durée pour chaque prestation."
+    },
+    {
+      "q": "Combien de temps dure une révision ?",
+      "r": "Plus longtemps qu’une vidange, car il y a davantage de contrôles et parfois de pièces à remplacer. La durée dépend de la voiture et de l’échéance : demandez-la au garage au moment de réserver. Sur Garalib, la réservation est gratuite pour les conducteurs, et vous réglez la prestation directement au garage (voir [nos questions fréquentes](/questions))."
+    },
+    {
+      "q": "Le contrôle technique remplace-t-il la révision ?",
+      "r": "Non. Le contrôle technique vérifie l’état de la voiture à une date donnée, mais ne fait aucun entretien : il ne change ni l’huile, ni les filtres, ni les pièces usées. Les deux sont complémentaires."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Service-Public Entreprendre : réparateur d’automobiles, affichage des prix, facture et ordre de réparation",
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F39056"
+    },
+    {
+      "titre": "Service-Public : contrôle technique d’une voiture (premier contrôle et périodicité)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2878"
+    },
+    {
+      "titre": "Ministère de la Transition écologique : huiles usagées, des déchets dangereux",
+      "url": "https://www.ecologie.gouv.fr/politiques-publiques/huiles-minerales-synthetiques"
+    }
+  ]
+}

@@ -6,7 +6,6 @@ Le rédacteur prend le premier sujet « à faire », puis le passe en « publié
 
 | Sujet (titre de travail) | Recherche visée | Catégorie |
 |---|---|---|
-| Révision ou vidange : quelle différence ? | différence révision vidange | Entretien |
 | Batterie de voiture : signes de fin de vie | batterie voiture faible symptômes | Pannes et voyants |
 | Pneus hiver : quelles règles en montagne ? | pneus hiver obligatoire | Réglementation |
 | Climatisation auto : quand la recharger ? | recharge climatisation voiture | Entretien |
@@ -22,6 +21,7 @@ Le rédacteur prend le premier sujet « à faire », puis le passe en « publié
 
 | Sujet | Publié le |
 |---|---|
+| Révision ou vidange : quelle différence ? | 04/01/2027 |
 | Pneus : comment lire le témoin d’usure ? | 07/01/2027 |
 | Prix d’une vidange : de quoi dépend le tarif ? | 29/12/2026 |
 | Courroie de distribution : quand la changer ? | 29/12/2026 |

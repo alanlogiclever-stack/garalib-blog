@@ -24,6 +24,27 @@
       "tempsLecture": 5
     },
     {
+      "slug": "revision-ou-vidange-quelle-difference",
+      "titre": "Révision ou vidange : quelle différence ?",
+      "description": "Vidange seule ou révision complète : ce que comprend chaque entretien, quand faire l’un ou l’autre et comment savoir ce que votre voiture demande vraiment.",
+      "categorie": "Entretien",
+      "publieLe": "2027-01-04T08:00:00+01:00",
+      "image": {
+        "fichier": "bibliotheque/car-engine-40cbb2d5.webp",
+        "alt": "Compartiment moteur d’une voiture ancienne vu de dessus, avec le boîtier du filtre à air, les réservoirs de liquide et les durites.",
+        "type": "photo",
+        "credit": {
+          "auteur": "Anothernumber6",
+          "auteurUrl": "https://www.flickr.com/photos/133462939@N07",
+          "licence": "Domaine public",
+          "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "flickr",
+          "sourceUrl": "https://www.flickr.com/photos/133462939@N07/27629093726"
+        }
+      },
+      "tempsLecture": 5
+    },
+    {
       "slug": "prix-vidange-de-quoi-depend-le-tarif",
       "titre": "Prix d’une vidange : de quoi dépend le tarif ?",
       "description": "Huile, filtre, main-d’œuvre, forfait : ce qui fait varier le prix d’une vidange, ce que le garage doit afficher et comment comparer sans mauvaise surprise.",

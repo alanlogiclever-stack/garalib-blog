@@ -79,6 +79,57 @@
       "ajouteLe": "2026-12-21"
     },
     {
+      "fichier": "car-engine-0cb3f25b.webp",
+      "theme": "car-engine",
+      "motsCles": [
+        "car",
+        "engine"
+      ],
+      "titre": "Car engine",
+      "auteur": "Auteur inconnu",
+      "auteurUrl": null,
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "rawpixel",
+      "sourceUrl": "https://www.rawpixel.com/image/5918081/car-engine-free-public-domain-cc0-photo",
+      "openverseId": "0cb3f25b-712b-4504-9f13-046033b90aed",
+      "ajouteLe": "2027-01-01"
+    },
+    {
+      "fichier": "car-engine-2b5c71de.webp",
+      "theme": "car-engine",
+      "motsCles": [
+        "car",
+        "engine"
+      ],
+      "titre": "Vintage US car engine",
+      "auteur": "Markus Spiske",
+      "auteurUrl": null,
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "rawpixel",
+      "sourceUrl": "https://www.rawpixel.com/image/560250/vintage-car-engine",
+      "openverseId": "2b5c71de-76dc-4a32-8714-baf518daa99c",
+      "ajouteLe": "2027-01-01"
+    },
+    {
+      "fichier": "car-engine-40cbb2d5.webp",
+      "theme": "car-engine",
+      "motsCles": [
+        "car",
+        "engine"
+      ],
+      "titre": "Old car engine",
+      "auteur": "Anothernumber6",
+      "auteurUrl": "https://www.flickr.com/photos/133462939@N07",
+      "licence": "Domaine public",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "flickr",
+      "sourceUrl": "https://www.flickr.com/photos/133462939@N07/27629093726",
+      "openverseId": "40cbb2d5-2e14-42e8-9061-ebd7422d7065",
+      "ajouteLe": "2027-01-01"
+    },
+    {
       "fichier": "cles-a05ad2ac.webp",
       "theme": "cles",
       "motsCles": [
